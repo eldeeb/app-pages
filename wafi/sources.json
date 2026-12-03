@@ -1,0 +1,5148 @@
+{
+  "version": 3,
+  "updatedAt": "2026-12-02T22:33:27Z",
+  "categories": [
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "nameAr": "مصر"
+    },
+    {
+      "id": "world",
+      "name": "World",
+      "nameAr": "العالم"
+    },
+    {
+      "id": "middleeast",
+      "name": "Middle East",
+      "nameAr": "الشرق الأوسط"
+    },
+    {
+      "id": "tech",
+      "name": "Technology",
+      "nameAr": "تقنية"
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "nameAr": "اقتصاد وأعمال"
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "nameAr": "كرة القدم"
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "nameAr": "صحة"
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "nameAr": "علوم"
+    },
+    {
+      "id": "culture",
+      "name": "Culture",
+      "nameAr": "ثقافة وفنون"
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "nameAr": "طعام"
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "nameAr": "الفضاء"
+    },
+    {
+      "id": "opinion",
+      "name": "Ideas",
+      "nameAr": "أفكار وآراء"
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc-news",
+      "name": "BBC News",
+      "nameAr": "بي بي سي نيوز",
+      "homepage": "https://www.bbc.com/news",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "world",
+        "tech",
+        "business",
+        "health",
+        "science"
+      ],
+      "region": "uk",
+      "description": "Global news from the BBC.",
+      "descriptionAr": "أخبار العالم من بي بي سي.",
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+          "section": "Middle East"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+          "section": "Technology"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+          "section": "Business"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+          "section": "Health"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+          "section": "Science"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 16.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "bbc-arabic",
+      "name": "BBC Arabic",
+      "nameAr": "بي بي سي عربي",
+      "homepage": "https://www.bbc.com/arabic",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast",
+        "egypt"
+      ],
+      "region": "mena",
+      "description": "BBC news in Arabic.",
+      "descriptionAr": "أخبار بي بي سي باللغة العربية.",
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/arabic/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.85,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "bbc-sport-football",
+      "name": "BBC Sport Football",
+      "nameAr": "بي بي سي سبورت - كرة القدم",
+      "homepage": "https://www.bbc.com/sport/football",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "uk",
+      "description": "Football news, results and transfers.",
+      "descriptionAr": "أخبار كرة القدم والنتائج والانتقالات.",
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "nameAr": "الغارديان",
+      "homepage": "https://www.theguardian.com",
+      "logo": null,
+      "color": "#047857",
+      "language": "en",
+      "categories": [
+        "world",
+        "tech",
+        "business",
+        "science",
+        "culture",
+        "food",
+        "football"
+      ],
+      "region": "uk",
+      "description": "Independent journalism from the UK.",
+      "descriptionAr": "صحافة مستقلة من بريطانيا.",
+      "feeds": [
+        {
+          "url": "https://www.theguardian.com/world/rss",
+          "section": "World"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/rss",
+          "section": "Technology"
+        },
+        {
+          "url": "https://www.theguardian.com/business/rss",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.theguardian.com/science/rss",
+          "section": "Science"
+        },
+        {
+          "url": "https://www.theguardian.com/culture/rss",
+          "section": "Culture"
+        },
+        {
+          "url": "https://www.theguardian.com/food/rss",
+          "section": "Food"
+        },
+        {
+          "url": "https://www.theguardian.com/football/rss",
+          "section": "Football"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 22.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "aljazeera-en",
+      "name": "Al Jazeera English",
+      "nameAr": "الجزيرة الإنجليزية",
+      "homepage": "https://www.aljazeera.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "World news with a focus on the Global South.",
+      "descriptionAr": "أخبار العالم بتركيز على الجنوب العالمي.",
+      "feeds": [
+        {
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "aljazeera-ar",
+      "name": "Al Jazeera Arabic",
+      "nameAr": "الجزيرة نت",
+      "homepage": "https://www.aljazeera.net",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Arabic news from Al Jazeera.",
+      "descriptionAr": "أخبار الجزيرة باللغة العربية.",
+      "feeds": [
+        {
+          "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "npr",
+      "name": "NPR News",
+      "nameAr": "إن بي آر",
+      "homepage": "https://www.npr.org",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "world",
+        "health",
+        "science"
+      ],
+      "region": "us",
+      "description": "US public radio news.",
+      "descriptionAr": "أخبار الإذاعة العامة الأمريكية.",
+      "feeds": [
+        {
+          "url": "https://feeds.npr.org/1001/rss.xml",
+          "section": "News"
+        },
+        {
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://feeds.npr.org/1128/rss.xml",
+          "section": "Health"
+        },
+        {
+          "url": "https://feeds.npr.org/1007/rss.xml",
+          "section": "Science"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 35.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "nameAr": "نيويورك تايمز",
+      "homepage": "https://www.nytimes.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "world",
+        "tech",
+        "business",
+        "science",
+        "health",
+        "culture",
+        "food"
+      ],
+      "region": "us",
+      "description": "US newspaper of record.",
+      "descriptionAr": "الصحيفة الأمريكية الأشهر.",
+      "feeds": [
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
+          "section": "Middle East"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+          "section": "Technology"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+          "section": "Business"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+          "section": "Science"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml",
+          "section": "Health"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
+          "section": "Arts"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml",
+          "section": "Food"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 72.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "dw-en",
+      "name": "DW News",
+      "nameAr": "دويتشه فيله",
+      "homepage": "https://www.dw.com/en",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "world",
+        "business",
+        "science"
+      ],
+      "region": "global",
+      "description": "Germany's international broadcaster.",
+      "descriptionAr": "الإذاعة الدولية الألمانية.",
+      "feeds": [
+        {
+          "url": "https://rss.dw.com/rdf/rss-en-all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 5.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "dw-ar",
+      "name": "DW عربية",
+      "nameAr": "دي دبليو عربية",
+      "homepage": "https://www.dw.com/ar",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "DW news in Arabic.",
+      "descriptionAr": "أخبار دويتشه فيله بالعربية.",
+      "feeds": [
+        {
+          "url": "https://rss.dw.com/rdf/rss-ar-all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.61,
+        "postsPerDay": 0.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "france24-en",
+      "name": "France 24",
+      "nameAr": "فرانس 24",
+      "homepage": "https://www.france24.com/en/",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "International news from France.",
+      "descriptionAr": "أخبار دولية من فرنسا.",
+      "feeds": [
+        {
+          "url": "https://www.france24.com/en/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 84.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "france24-ar",
+      "name": "فرانس 24 عربي",
+      "nameAr": "فرانس 24 عربي",
+      "homepage": "https://www.france24.com/ar/",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "France 24 in Arabic.",
+      "descriptionAr": "فرانس 24 باللغة العربية.",
+      "feeds": [
+        {
+          "url": "https://www.france24.com/ar/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 79.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "euronews-en",
+      "name": "Euronews",
+      "nameAr": "يورونيوز",
+      "homepage": "https://www.euronews.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "European perspective on world news.",
+      "descriptionAr": "منظور أوروبي لأخبار العالم.",
+      "feeds": [
+        {
+          "url": "https://www.euronews.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 114.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "euronews-ar",
+      "name": "يورونيوز عربي",
+      "nameAr": "يورونيوز عربي",
+      "homepage": "https://arabic.euronews.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Euronews in Arabic.",
+      "descriptionAr": "يورونيوز باللغة العربية.",
+      "feeds": [
+        {
+          "url": "https://arabic.euronews.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 99.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "sky-news",
+      "name": "Sky News",
+      "nameAr": "سكاي نيوز",
+      "homepage": "https://news.sky.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "uk",
+      "description": "UK and world news.",
+      "descriptionAr": "أخبار بريطانيا والعالم.",
+      "feeds": [
+        {
+          "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://feeds.skynews.com/feeds/rss/technology.xml",
+          "section": "Technology"
+        }
+      ],
+      "quality": {
+        "score": 0.91,
+        "postsPerDay": 1.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "nameAr": "الإندبندنت",
+      "homepage": "https://www.independent.co.uk",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "uk",
+      "description": "UK news and opinion.",
+      "descriptionAr": "أخبار وآراء بريطانية.",
+      "feeds": [
+        {
+          "url": "https://www.independent.co.uk/news/world/rss",
+          "section": "World"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 87.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "independent-ar",
+      "name": "اندبندنت عربية",
+      "nameAr": "اندبندنت عربية",
+      "homepage": "https://www.independentarabia.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast",
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Independent Arabia news.",
+      "descriptionAr": "أخبار اندبندنت عربية.",
+      "feeds": [
+        {
+          "url": "https://www.independentarabia.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cnn-ar",
+      "name": "CNN بالعربية",
+      "nameAr": "سي إن إن بالعربية",
+      "homepage": "https://arabic.cnn.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast",
+        "business"
+      ],
+      "region": "mena",
+      "description": "CNN news in Arabic.",
+      "descriptionAr": "أخبار سي إن إن بالعربية.",
+      "feeds": [
+        {
+          "url": "https://arabic.cnn.com/api/v1/rss/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 57.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "alarabiya",
+      "name": "العربية",
+      "nameAr": "العربية",
+      "homepage": "https://www.alarabiya.net",
+      "logo": null,
+      "color": "#059669",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Al Arabiya news channel.",
+      "descriptionAr": "قناة العربية الإخبارية.",
+      "feeds": [
+        {
+          "url": "https://www.alarabiya.net/feed/rss2/ar.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "aawsat",
+      "name": "الشرق الأوسط",
+      "nameAr": "الشرق الأوسط",
+      "homepage": "https://aawsat.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world",
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Pan-Arab daily newspaper.",
+      "descriptionAr": "صحيفة العرب الدولية.",
+      "feeds": [
+        {
+          "url": "https://aawsat.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 240.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "skynewsarabia",
+      "name": "سكاي نيوز عربية",
+      "nameAr": "سكاي نيوز عربية",
+      "homepage": "https://www.skynewsarabia.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Sky News Arabia.",
+      "descriptionAr": "سكاي نيوز عربية.",
+      "feeds": [
+        {
+          "url": "https://www.skynewsarabia.com/web/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 95.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "middle-east-eye",
+      "name": "Middle East Eye",
+      "nameAr": "ميدل إيست آي",
+      "homepage": "https://www.middleeasteye.net",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Independent Middle East coverage.",
+      "descriptionAr": "تغطية مستقلة للشرق الأوسط.",
+      "feeds": [
+        {
+          "url": "https://www.middleeasteye.net/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "al-monitor",
+      "name": "Al-Monitor",
+      "nameAr": "المونيتور",
+      "homepage": "https://www.al-monitor.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Middle East news and analysis.",
+      "descriptionAr": "أخبار وتحليلات الشرق الأوسط.",
+      "feeds": [
+        {
+          "url": "https://www.al-monitor.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 88.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-national",
+      "name": "The National",
+      "nameAr": "ذا ناشيونال",
+      "homepage": "https://www.thenationalnews.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "business"
+      ],
+      "region": "mena",
+      "description": "UAE-based English daily.",
+      "descriptionAr": "صحيفة إماراتية باللغة الإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 72.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "arab-news",
+      "name": "Arab News",
+      "nameAr": "عرب نيوز",
+      "homepage": "https://www.arabnews.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi English-language daily.",
+      "descriptionAr": "صحيفة سعودية باللغة الإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.arabnews.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "ahram-online",
+      "name": "Ahram Online",
+      "nameAr": "الأهرام أونلاين",
+      "homepage": "https://english.ahram.org.eg",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egypt's English news from Al-Ahram.",
+      "descriptionAr": "أخبار مصر بالإنجليزية من الأهرام.",
+      "feeds": [
+        {
+          "url": "https://english.ahram.org.eg/rss/1.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "egypt-independent",
+      "name": "Egypt Independent",
+      "nameAr": "إيجيبت إندبندنت",
+      "homepage": "https://www.egyptindependent.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news in English.",
+      "descriptionAr": "أخبار مصر بالإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.egyptindependent.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 48.4,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "daily-news-egypt",
+      "name": "Daily News Egypt",
+      "nameAr": "ديلي نيوز إيجيبت",
+      "homepage": "https://www.dailynewsegypt.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "business"
+      ],
+      "region": "eg",
+      "description": "Egyptian business and politics.",
+      "descriptionAr": "أخبار مصر الاقتصادية والسياسية.",
+      "feeds": [
+        {
+          "url": "https://www.dailynewsegypt.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 240.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "mada-en",
+      "name": "Mada Masr",
+      "nameAr": "مدى مصر",
+      "homepage": "https://www.madamasr.com/en/",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Independent Egyptian journalism.",
+      "descriptionAr": "صحافة مصرية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://www.madamasr.com/en/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "mada-ar",
+      "name": "مدى مصر",
+      "nameAr": "مدى مصر",
+      "homepage": "https://www.madamasr.com/ar/",
+      "logo": null,
+      "color": "#D97706",
+      "language": "ar",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Independent Egyptian journalism in Arabic.",
+      "descriptionAr": "صحافة مصرية مستقلة بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.madamasr.com/ar/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "egyptian-streets",
+      "name": "Egyptian Streets",
+      "nameAr": "إيجيبشن ستريتس",
+      "homepage": "https://egyptianstreets.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Egyptian society, culture and news.",
+      "descriptionAr": "المجتمع والثقافة والأخبار في مصر.",
+      "feeds": [
+        {
+          "url": "https://egyptianstreets.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.74,
+        "postsPerDay": 4.7,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "egypt-today",
+      "name": "Egypt Today",
+      "nameAr": "إيجيبت توداي",
+      "homepage": "https://www.egypttoday.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news in English.",
+      "descriptionAr": "أخبار مصر بالإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.egypttoday.com/RSS/15",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "ahram-gate",
+      "name": "بوابة الأهرام",
+      "nameAr": "بوابة الأهرام",
+      "homepage": "https://gate.ahram.org.eg",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Al-Ahram news portal.",
+      "descriptionAr": "بوابة الأهرام الإخبارية.",
+      "feeds": [
+        {
+          "url": "https://gate.ahram.org.eg/rss/1.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "youm7",
+      "name": "اليوم السابع",
+      "nameAr": "اليوم السابع",
+      "homepage": "https://www.youm7.com",
+      "logo": null,
+      "color": "#059669",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian daily news.",
+      "descriptionAr": "أخبار مصرية يومية.",
+      "feeds": [
+        {
+          "url": "https://www.youm7.com/rss/SectionRss?SectionID=97",
+          "section": "Egypt"
+        },
+        {
+          "url": "https://www.youm7.com/rss/SectionRss?SectionID=65",
+          "section": "Latest"
+        }
+      ],
+      "quality": {
+        "score": 0.6,
+        "postsPerDay": 5.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "masrawy",
+      "name": "مصراوي",
+      "nameAr": "مصراوي",
+      "homepage": "https://www.masrawy.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news portal.",
+      "descriptionAr": "بوابة أخبار مصرية.",
+      "feeds": [
+        {
+          "url": "https://www.masrawy.com/rss/feed/25/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.24,
+        "postsPerDay": 1.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "almasryalyoum",
+      "name": "المصري اليوم",
+      "nameAr": "المصري اليوم",
+      "homepage": "https://www.almasryalyoum.com",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian independent daily.",
+      "descriptionAr": "صحيفة مصرية يومية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://www.almasryalyoum.com/rss/rssfeeds",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 77.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "shorouk",
+      "name": "الشروق",
+      "nameAr": "الشروق",
+      "homepage": "https://www.shorouknews.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Al-Shorouk Egyptian daily.",
+      "descriptionAr": "جريدة الشروق المصرية.",
+      "feeds": [
+        {
+          "url": "https://www.shorouknews.com/rss/news.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "almanassa",
+      "name": "المنصة",
+      "nameAr": "المنصة",
+      "homepage": "https://almanassa.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Independent Egyptian outlet.",
+      "descriptionAr": "منصة مصرية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://almanassa.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "akhbarelyom",
+      "name": "أخبار اليوم",
+      "nameAr": "أخبار اليوم",
+      "homepage": "https://akhbarelyom.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Akhbar El Yom news.",
+      "descriptionAr": "أخبار اليوم.",
+      "feeds": [
+        {
+          "url": "https://akhbarelyom.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "nameAr": "إنتربرايز",
+      "homepage": "https://enterprise.press",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "business"
+      ],
+      "region": "eg",
+      "description": "Egypt business news.",
+      "descriptionAr": "أخبار الأعمال في مصر.",
+      "feeds": [
+        {
+          "url": "https://enterprise.press/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "amwal-alghad",
+      "name": "أموال الغد",
+      "nameAr": "أموال الغد",
+      "homepage": "https://www.amwalalghad.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "business",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian economy news.",
+      "descriptionAr": "أخبار الاقتصاد المصري.",
+      "feeds": [
+        {
+          "url": "https://www.amwalalghad.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "almal",
+      "name": "المال",
+      "nameAr": "المال",
+      "homepage": "https://almalnews.com",
+      "logo": null,
+      "color": "#047857",
+      "language": "ar",
+      "categories": [
+        "business",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian business daily.",
+      "descriptionAr": "جريدة المال الاقتصادية.",
+      "feeds": [
+        {
+          "url": "https://almalnews.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "nameAr": "ذا فيرج",
+      "homepage": "https://www.theverge.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "tech",
+        "culture"
+      ],
+      "region": "us",
+      "description": "Technology, science, art and culture.",
+      "descriptionAr": "التقنية والعلوم والفن والثقافة.",
+      "feeds": [
+        {
+          "url": "https://www.theverge.com/rss/index.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 36.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "nameAr": "آرس تكنيكا",
+      "homepage": "https://arstechnica.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "tech",
+        "science"
+      ],
+      "region": "us",
+      "description": "In-depth technology news.",
+      "descriptionAr": "أخبار تقنية متعمقة.",
+      "feeds": [
+        {
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 15.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "nameAr": "تك كرانش",
+      "homepage": "https://techcrunch.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "tech",
+        "business"
+      ],
+      "region": "us",
+      "description": "Startups and technology news.",
+      "descriptionAr": "أخبار الشركات الناشئة والتقنية.",
+      "feeds": [
+        {
+          "url": "https://techcrunch.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 55.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "nameAr": "وايرد",
+      "homepage": "https://www.wired.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "tech",
+        "science",
+        "culture"
+      ],
+      "region": "us",
+      "description": "How technology changes our lives.",
+      "descriptionAr": "كيف تغير التقنية حياتنا.",
+      "feeds": [
+        {
+          "url": "https://www.wired.com/feed/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 24.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "nameAr": "إنغادجت",
+      "homepage": "https://www.engadget.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Consumer technology news.",
+      "descriptionAr": "أخبار التقنية الاستهلاكية.",
+      "feeds": [
+        {
+          "url": "https://www.engadget.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 21.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Technology Review",
+      "nameAr": "إم آي تي تكنولوجي ريفيو",
+      "homepage": "https://www.technologyreview.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "tech",
+        "science"
+      ],
+      "region": "us",
+      "description": "Emerging technology analysis.",
+      "descriptionAr": "تحليل التقنيات الناشئة.",
+      "feeds": [
+        {
+          "url": "https://www.technologyreview.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 5.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "nameAr": "هاكر نيوز",
+      "homepage": "https://news.ycombinator.com",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Top links from the Hacker News community.",
+      "descriptionAr": "أبرز روابط مجتمع هاكر نيوز.",
+      "feeds": [
+        {
+          "url": "https://hnrss.org/frontpage",
+          "section": "Front page"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 79.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "nameAr": "9to5Google",
+      "homepage": "https://9to5google.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Google and Android news.",
+      "descriptionAr": "أخبار جوجل وأندرويد.",
+      "feeds": [
+        {
+          "url": "https://9to5google.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 16.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "nameAr": "9to5Mac",
+      "homepage": "https://9to5mac.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Apple news.",
+      "descriptionAr": "أخبار آبل.",
+      "feeds": [
+        {
+          "url": "https://9to5mac.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 23.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "android-police",
+      "name": "Android Police",
+      "nameAr": "أندرويد بوليس",
+      "homepage": "https://www.androidpolice.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Android news and reviews.",
+      "descriptionAr": "أخبار ومراجعات أندرويد.",
+      "feeds": [
+        {
+          "url": "https://www.androidpolice.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 32.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "android-authority",
+      "name": "Android Authority",
+      "nameAr": "أندرويد أثوريتي",
+      "homepage": "https://www.androidauthority.com",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Android phones and apps.",
+      "descriptionAr": "هواتف وتطبيقات أندرويد.",
+      "feeds": [
+        {
+          "url": "https://www.androidauthority.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 51.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-next-web",
+      "name": "The Next Web",
+      "nameAr": "ذا نكست ويب",
+      "homepage": "https://thenextweb.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Tech news from Europe.",
+      "descriptionAr": "أخبار التقنية من أوروبا.",
+      "feeds": [
+        {
+          "url": "https://thenextweb.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 154.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "zdnet",
+      "name": "ZDNET",
+      "nameAr": "زد دي نت",
+      "homepage": "https://www.zdnet.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Technology for professionals.",
+      "descriptionAr": "التقنية للمحترفين.",
+      "feeds": [
+        {
+          "url": "https://www.zdnet.com/news/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.93,
+        "postsPerDay": 2.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "rest-of-world",
+      "name": "Rest of World",
+      "nameAr": "ريست أوف ورلد",
+      "homepage": "https://restofworld.org",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Tech beyond the Western bubble.",
+      "descriptionAr": "التقنية خارج الفقاعة الغربية.",
+      "feeds": [
+        {
+          "url": "https://restofworld.org/feed/latest/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "toms-hardware",
+      "name": "Tom's Hardware",
+      "nameAr": "توم هاردوير",
+      "homepage": "https://www.tomshardware.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "PC hardware news and reviews.",
+      "descriptionAr": "أخبار ومراجعات العتاد.",
+      "feeds": [
+        {
+          "url": "https://www.tomshardware.com/feeds/all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 20.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cnet",
+      "name": "CNET",
+      "nameAr": "سي نت",
+      "homepage": "https://www.cnet.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Tech product news and reviews.",
+      "descriptionAr": "أخبار ومراجعات المنتجات التقنية.",
+      "feeds": [
+        {
+          "url": "https://www.cnet.com/rss/news/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 21.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "gsmarena",
+      "name": "GSMArena",
+      "nameAr": "جي إس إم أرينا",
+      "homepage": "https://www.gsmarena.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Mobile phone news and reviews.",
+      "descriptionAr": "أخبار ومراجعات الهواتف.",
+      "feeds": [
+        {
+          "url": "https://www.gsmarena.com/rss-news-reviews.php3",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 18.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "xda",
+      "name": "XDA",
+      "nameAr": "إكس دي إيه",
+      "homepage": "https://www.xda-developers.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Android and PC enthusiast news.",
+      "descriptionAr": "أخبار عشاق أندرويد والحواسيب.",
+      "feeds": [
+        {
+          "url": "https://www.xda-developers.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 68.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "techmeme",
+      "name": "Techmeme",
+      "nameAr": "تك ميم",
+      "homepage": "https://www.techmeme.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Tech news aggregated on one page.",
+      "descriptionAr": "أخبار التقنية في صفحة واحدة.",
+      "feeds": [
+        {
+          "url": "https://www.techmeme.com/feed.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 57.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "android-dev-blog",
+      "name": "Android Developers Blog",
+      "nameAr": "مدونة مطوري أندرويد",
+      "homepage": "https://android-developers.googleblog.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "News for Android developers.",
+      "descriptionAr": "أخبار لمطوري أندرويد.",
+      "feeds": [
+        {
+          "url": "https://android-developers.googleblog.com/feeds/posts/default",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.61,
+        "postsPerDay": 0.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "nameAr": "سايمون ويليسون",
+      "homepage": "https://simonwillison.net",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Notes on AI and the web.",
+      "descriptionAr": "ملاحظات عن الذكاء الاصطناعي والويب.",
+      "feeds": [
+        {
+          "url": "https://simonwillison.net/atom/everything/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.95,
+        "postsPerDay": 3.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "aitnews",
+      "name": "البوابة العربية للأخبار التقنية",
+      "nameAr": "البوابة العربية للأخبار التقنية",
+      "homepage": "https://aitnews.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Arabic technology news.",
+      "descriptionAr": "أخبار التقنية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://aitnews.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 5.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "arabhardware",
+      "name": "عرب هاردوير",
+      "nameAr": "عرب هاردوير",
+      "homepage": "https://arabhardware.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Hardware and gaming in Arabic.",
+      "descriptionAr": "العتاد والألعاب بالعربية.",
+      "feeds": [
+        {
+          "url": "https://arabhardware.net/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 8.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "tech-wd",
+      "name": "عالم التقنية",
+      "nameAr": "عالم التقنية",
+      "homepage": "https://www.tech-wd.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Arabic tech news and apps.",
+      "descriptionAr": "أخبار وتطبيقات تقنية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.tech-wd.com/wd/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 15.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "arageek",
+      "name": "أراجيك",
+      "nameAr": "أراجيك",
+      "homepage": "https://www.arageek.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "tech",
+        "culture",
+        "science"
+      ],
+      "region": "mena",
+      "description": "Arabic culture, tech and science.",
+      "descriptionAr": "ثقافة وتقنية وعلوم بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.arageek.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "unlimit-tech",
+      "name": "أنلميت تك",
+      "nameAr": "أنلميت تك",
+      "homepage": "https://www.unlimit-tech.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Arabic tech reviews.",
+      "descriptionAr": "مراجعات تقنية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.unlimit-tech.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 13.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "wamda",
+      "name": "Wamda",
+      "nameAr": "ومضة",
+      "homepage": "https://www.wamda.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "tech",
+        "business"
+      ],
+      "region": "mena",
+      "description": "MENA startups and entrepreneurship.",
+      "descriptionAr": "الشركات الناشئة وريادة الأعمال في المنطقة.",
+      "feeds": [
+        {
+          "url": "https://www.wamda.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.5,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "nameAr": "سي إن بي سي",
+      "homepage": "https://www.cnbc.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "business"
+      ],
+      "region": "us",
+      "description": "Business and markets.",
+      "descriptionAr": "الأعمال والأسواق.",
+      "feeds": [
+        {
+          "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+          "section": "Top"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 27.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "nameAr": "ماركت ووتش",
+      "homepage": "https://www.marketwatch.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "business"
+      ],
+      "region": "us",
+      "description": "Markets and personal finance.",
+      "descriptionAr": "الأسواق والتمويل الشخصي.",
+      "feeds": [
+        {
+          "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+          "section": "Top"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 84.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "economist",
+      "name": "The Economist",
+      "nameAr": "الإيكونوميست",
+      "homepage": "https://www.economist.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "business",
+        "world",
+        "opinion"
+      ],
+      "region": "uk",
+      "description": "Weekly global affairs and economics.",
+      "descriptionAr": "الشؤون العالمية والاقتصاد أسبوعياً.",
+      "feeds": [
+        {
+          "url": "https://www.economist.com/the-world-this-week/rss.xml",
+          "section": "The world this week"
+        },
+        {
+          "url": "https://www.economist.com/finance-and-economics/rss.xml",
+          "section": "Finance"
+        }
+      ],
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "nameAr": "فايننشال تايمز",
+      "homepage": "https://www.ft.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "business"
+      ],
+      "region": "uk",
+      "description": "Global business news.",
+      "descriptionAr": "أخبار الأعمال العالمية.",
+      "feeds": [
+        {
+          "url": "https://www.ft.com/rss/home",
+          "section": "Home"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 13.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "yahoo-finance",
+      "name": "Yahoo Finance",
+      "nameAr": "ياهو فاينانس",
+      "homepage": "https://finance.yahoo.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "business"
+      ],
+      "region": "us",
+      "description": "Markets and finance news.",
+      "descriptionAr": "أخبار الأسواق والمال.",
+      "feeds": [
+        {
+          "url": "https://finance.yahoo.com/news/rssindex",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "business-insider",
+      "name": "Business Insider",
+      "nameAr": "بيزنس إنسايدر",
+      "homepage": "https://www.businessinsider.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "business",
+        "tech"
+      ],
+      "region": "us",
+      "description": "Business, tech and markets.",
+      "descriptionAr": "الأعمال والتقنية والأسواق.",
+      "feeds": [
+        {
+          "url": "https://feeds.businessinsider.com/custom/all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 68.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "fortune",
+      "name": "Fortune",
+      "nameAr": "فورتشن",
+      "homepage": "https://fortune.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "business"
+      ],
+      "region": "us",
+      "description": "Business news and analysis.",
+      "descriptionAr": "أخبار وتحليلات الأعمال.",
+      "feeds": [
+        {
+          "url": "https://fortune.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.85,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "hbr",
+      "name": "Harvard Business Review",
+      "nameAr": "هارفارد بزنس ريفيو",
+      "homepage": "https://hbr.org",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "business",
+        "opinion"
+      ],
+      "region": "us",
+      "description": "Management ideas.",
+      "descriptionAr": "أفكار في الإدارة.",
+      "feeds": [
+        {
+          "url": "https://feeds.hbr.org/harvardbusiness",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "asharq-business",
+      "name": "الشرق للأخبار",
+      "nameAr": "اقتصاد الشرق",
+      "homepage": "https://asharqbusiness.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "business"
+      ],
+      "region": "mena",
+      "description": "Arabic business news.",
+      "descriptionAr": "أخبار اقتصادية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://asharqbusiness.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "argaam",
+      "name": "أرقام",
+      "nameAr": "أرقام",
+      "homepage": "https://www.argaam.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "ar",
+      "categories": [
+        "business"
+      ],
+      "region": "mena",
+      "description": "Gulf markets and companies.",
+      "descriptionAr": "أسواق وشركات الخليج.",
+      "feeds": [
+        {
+          "url": "https://www.argaam.com/ar/rss/ho-main-news?sectionid=1523",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 40.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cnbc-arabia",
+      "name": "CNBC عربية",
+      "nameAr": "سي إن بي سي عربية",
+      "homepage": "https://www.cnbcarabia.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "business"
+      ],
+      "region": "mena",
+      "description": "Arabic business TV.",
+      "descriptionAr": "قناة أعمال عربية.",
+      "feeds": [
+        {
+          "url": "https://www.cnbcarabia.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "espn-fc",
+      "name": "ESPN FC",
+      "nameAr": "إي إس بي إن",
+      "homepage": "https://www.espn.com/soccer/",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "us",
+      "description": "Soccer news from ESPN.",
+      "descriptionAr": "أخبار كرة القدم من إي إس بي إن.",
+      "feeds": [
+        {
+          "url": "https://www.espn.com/espn/rss/soccer/news",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 15.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "sky-sports-football",
+      "name": "Sky Sports Football",
+      "nameAr": "سكاي سبورتس",
+      "homepage": "https://www.skysports.com/football",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "uk",
+      "description": "Football news from Sky Sports.",
+      "descriptionAr": "أخبار كرة القدم من سكاي سبورتس.",
+      "feeds": [
+        {
+          "url": "https://www.skysports.com/rss/12040",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 8.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "kingfut",
+      "name": "KingFut",
+      "nameAr": "كينج فوت",
+      "homepage": "https://www.kingfut.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "football",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian football in English.",
+      "descriptionAr": "كرة القدم المصرية بالإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.kingfut.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "goal",
+      "name": "Goal",
+      "nameAr": "جول",
+      "homepage": "https://www.goal.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "global",
+      "description": "Football news worldwide.",
+      "descriptionAr": "أخبار كرة القدم حول العالم.",
+      "feeds": [
+        {
+          "url": "https://www.goal.com/feeds/en/news",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "90min",
+      "name": "90min",
+      "nameAr": "90 دقيقة",
+      "homepage": "https://www.90min.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "global",
+      "description": "Football news and transfers.",
+      "descriptionAr": "أخبار وانتقالات كرة القدم.",
+      "feeds": [
+        {
+          "url": "https://www.90min.com/posts.rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 1.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "filgoal",
+      "name": "في الجول",
+      "nameAr": "في الجول",
+      "homepage": "https://www.filgoal.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "ar",
+      "categories": [
+        "football",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian and Arab football.",
+      "descriptionAr": "كرة القدم المصرية والعربية.",
+      "feeds": [
+        {
+          "url": "https://www.filgoal.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "yallakora",
+      "name": "يلاكورة",
+      "nameAr": "يلاكورة",
+      "homepage": "https://www.yallakora.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "ar",
+      "categories": [
+        "football",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian football news.",
+      "descriptionAr": "أخبار الكرة المصرية.",
+      "feeds": [
+        {
+          "url": "https://www.yallakora.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "kooora",
+      "name": "كووورة",
+      "nameAr": "كووورة",
+      "homepage": "https://www.kooora.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "football"
+      ],
+      "region": "mena",
+      "description": "Arab football news.",
+      "descriptionAr": "أخبار الكرة العربية.",
+      "feeds": [
+        {
+          "url": "https://www.kooora.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "btolat",
+      "name": "بطولات",
+      "nameAr": "بطولات",
+      "homepage": "https://www.btolat.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "ar",
+      "categories": [
+        "football",
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian football news.",
+      "descriptionAr": "أخبار الكرة المصرية.",
+      "feeds": [
+        {
+          "url": "https://www.btolat.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "who",
+      "name": "World Health Organization",
+      "nameAr": "منظمة الصحة العالمية",
+      "homepage": "https://www.who.int",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "health"
+      ],
+      "region": "global",
+      "description": "News from the WHO.",
+      "descriptionAr": "أخبار منظمة الصحة العالمية.",
+      "feeds": [
+        {
+          "url": "https://www.who.int/rss-feeds/news-english.xml",
+          "section": "News"
+        }
+      ],
+      "quality": {
+        "score": 0.2,
+        "postsPerDay": 0.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "statnews",
+      "name": "STAT",
+      "nameAr": "ستات",
+      "homepage": "https://www.statnews.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "health",
+        "science"
+      ],
+      "region": "us",
+      "description": "Health, medicine and life sciences.",
+      "descriptionAr": "الصحة والطب وعلوم الحياة.",
+      "feeds": [
+        {
+          "url": "https://www.statnews.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 15.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "harvard-health",
+      "name": "Harvard Health",
+      "nameAr": "هارفارد هيلث",
+      "homepage": "https://www.health.harvard.edu",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "health"
+      ],
+      "region": "us",
+      "description": "Health advice from Harvard Medical School.",
+      "descriptionAr": "نصائح صحية من كلية طب هارفارد.",
+      "feeds": [
+        {
+          "url": "https://www.health.harvard.edu/blog/feed",
+          "section": "Blog"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "medical-news-today",
+      "name": "Medical News Today",
+      "nameAr": "ميديكال نيوز توداي",
+      "homepage": "https://www.medicalnewstoday.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "health"
+      ],
+      "region": "global",
+      "description": "Medical and health news.",
+      "descriptionAr": "أخبار الطب والصحة.",
+      "feeds": [
+        {
+          "url": "https://www.medicalnewstoday.com/newsfeeds-rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "sciencedaily-health",
+      "name": "ScienceDaily Health",
+      "nameAr": "ساينس ديلي - صحة",
+      "homepage": "https://www.sciencedaily.com/news/health_medicine/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "health"
+      ],
+      "region": "global",
+      "description": "Health research news.",
+      "descriptionAr": "أخبار الأبحاث الصحية.",
+      "feeds": [
+        {
+          "url": "https://www.sciencedaily.com/rss/health_medicine.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 6.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "webteb",
+      "name": "ويب طب",
+      "nameAr": "ويب طب",
+      "homepage": "https://www.webteb.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "ar",
+      "categories": [
+        "health"
+      ],
+      "region": "mena",
+      "description": "Arabic health information.",
+      "descriptionAr": "معلومات صحية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.webteb.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "altibbi",
+      "name": "الطبي",
+      "nameAr": "الطبي",
+      "homepage": "https://altibbi.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "health"
+      ],
+      "region": "mena",
+      "description": "Arabic medical articles.",
+      "descriptionAr": "مقالات طبية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://altibbi.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "sciencedaily",
+      "name": "ScienceDaily",
+      "nameAr": "ساينس ديلي",
+      "homepage": "https://www.sciencedaily.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "global",
+      "description": "Latest research news.",
+      "descriptionAr": "آخر أخبار الأبحاث.",
+      "feeds": [
+        {
+          "url": "https://www.sciencedaily.com/rss/all.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 11.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "nameAr": "ناسا",
+      "homepage": "https://www.nasa.gov",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "space",
+        "science"
+      ],
+      "region": "us",
+      "description": "News from NASA.",
+      "descriptionAr": "أخبار ناسا.",
+      "feeds": [
+        {
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "section": "News"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 6.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "nameAr": "نيو ساينتست",
+      "homepage": "https://www.newscientist.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "uk",
+      "description": "Science and technology news.",
+      "descriptionAr": "أخبار العلوم والتقنية.",
+      "feeds": [
+        {
+          "url": "https://www.newscientist.com/feed/home/",
+          "section": "Home"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 112.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "nameAr": "نيتشر",
+      "homepage": "https://www.nature.com",
+      "logo": null,
+      "color": "#047857",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "global",
+      "description": "International science journal news.",
+      "descriptionAr": "أخبار المجلة العلمية الدولية.",
+      "feeds": [
+        {
+          "url": "https://www.nature.com/nature.rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 15.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "phys-org",
+      "name": "Phys.org",
+      "nameAr": "فيز دوت أورج",
+      "homepage": "https://phys.org",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "global",
+      "description": "Physics and science news.",
+      "descriptionAr": "أخبار الفيزياء والعلوم.",
+      "feeds": [
+        {
+          "url": "https://phys.org/rss-feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 205.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta Magazine",
+      "nameAr": "كوانتا",
+      "homepage": "https://www.quantamagazine.org",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "us",
+      "description": "Math, physics, biology and CS.",
+      "descriptionAr": "الرياضيات والفيزياء والأحياء والحوسبة.",
+      "feeds": [
+        {
+          "url": "https://www.quantamagazine.org/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "space-com",
+      "name": "Space.com",
+      "nameAr": "سبيس دوت كوم",
+      "homepage": "https://www.space.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "space"
+      ],
+      "region": "us",
+      "description": "Space and astronomy news.",
+      "descriptionAr": "أخبار الفضاء والفلك.",
+      "feeds": [
+        {
+          "url": "https://www.space.com/feeds/all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 11.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "live-science",
+      "name": "Live Science",
+      "nameAr": "لايف ساينس",
+      "homepage": "https://www.livescience.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "us",
+      "description": "Science news for everyone.",
+      "descriptionAr": "أخبار العلوم للجميع.",
+      "feeds": [
+        {
+          "url": "https://www.livescience.com/feeds/all",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.99,
+        "postsPerDay": 4.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "sciam",
+      "name": "Scientific American",
+      "nameAr": "ساينتفك أمريكان",
+      "homepage": "https://www.scientificamerican.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "us",
+      "description": "Science news since 1845.",
+      "descriptionAr": "أخبار العلوم منذ 1845.",
+      "feeds": [
+        {
+          "url": "http://rss.sciam.com/ScientificAmerican-Global",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.73,
+        "postsPerDay": 4.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian Magazine",
+      "nameAr": "سميثسونيان",
+      "homepage": "https://www.smithsonianmag.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "science",
+        "culture"
+      ],
+      "region": "us",
+      "description": "History, science and culture.",
+      "descriptionAr": "التاريخ والعلوم والثقافة.",
+      "feeds": [
+        {
+          "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+          "section": "Latest"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 9.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "esa",
+      "name": "ESA",
+      "nameAr": "وكالة الفضاء الأوروبية",
+      "homepage": "https://www.esa.int",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "space"
+      ],
+      "region": "global",
+      "description": "European Space Agency news.",
+      "descriptionAr": "أخبار وكالة الفضاء الأوروبية.",
+      "feeds": [
+        {
+          "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "atlantic",
+      "name": "The Atlantic",
+      "nameAr": "ذا أتلانتيك",
+      "homepage": "https://www.theatlantic.com",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "culture",
+        "opinion"
+      ],
+      "region": "us",
+      "description": "Ideas, politics and culture.",
+      "descriptionAr": "الأفكار والسياسة والثقافة.",
+      "feeds": [
+        {
+          "url": "https://www.theatlantic.com/feed/all/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 11.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "new-yorker",
+      "name": "The New Yorker",
+      "nameAr": "ذا نيويوركر",
+      "homepage": "https://www.newyorker.com",
+      "logo": null,
+      "color": "#047857",
+      "language": "en",
+      "categories": [
+        "culture",
+        "opinion"
+      ],
+      "region": "us",
+      "description": "Reporting, criticism and fiction.",
+      "descriptionAr": "تحقيقات ونقد وقصص.",
+      "feeds": [
+        {
+          "url": "https://www.newyorker.com/feed/everything",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 6.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "aeon",
+      "name": "Aeon",
+      "nameAr": "إيون",
+      "homepage": "https://aeon.co",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "opinion",
+        "culture"
+      ],
+      "region": "global",
+      "description": "Essays on philosophy and science.",
+      "descriptionAr": "مقالات في الفلسفة والعلوم.",
+      "feeds": [
+        {
+          "url": "https://aeon.co/feed.rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.88,
+        "postsPerDay": 1.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "open-culture",
+      "name": "Open Culture",
+      "nameAr": "أوبن كالتشر",
+      "homepage": "https://www.openculture.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "culture"
+      ],
+      "region": "global",
+      "description": "Free cultural and educational media.",
+      "descriptionAr": "وسائط ثقافية وتعليمية مجانية.",
+      "feeds": [
+        {
+          "url": "https://www.openculture.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "hyperallergic",
+      "name": "Hyperallergic",
+      "nameAr": "هايبرأليرجيك",
+      "homepage": "https://hyperallergic.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "en",
+      "categories": [
+        "culture"
+      ],
+      "region": "us",
+      "description": "Art news and criticism.",
+      "descriptionAr": "أخبار الفن والنقد.",
+      "feeds": [
+        {
+          "url": "https://hyperallergic.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "ma3azef",
+      "name": "معازف",
+      "nameAr": "معازف",
+      "homepage": "https://ma3azef.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Arabic music magazine.",
+      "descriptionAr": "مجلة موسيقية عربية.",
+      "feeds": [
+        {
+          "url": "https://ma3azef.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "raseef22",
+      "name": "رصيف22",
+      "nameAr": "رصيف22",
+      "homepage": "https://raseef22.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "culture",
+        "opinion",
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Arab society and culture.",
+      "descriptionAr": "المجتمع والثقافة العربية.",
+      "feeds": [
+        {
+          "url": "https://raseef22.net/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.94,
+        "postsPerDay": 3.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "alquds-alarabi",
+      "name": "القدس العربي",
+      "nameAr": "القدس العربي",
+      "homepage": "https://www.alquds.co.uk",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "opinion",
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Pan-Arab daily.",
+      "descriptionAr": "صحيفة عربية يومية.",
+      "feeds": [
+        {
+          "url": "https://www.alquds.co.uk/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "arabi21",
+      "name": "عربي21",
+      "nameAr": "عربي21",
+      "homepage": "https://arabi21.com",
+      "logo": null,
+      "color": "#DC2626",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Arabic news site.",
+      "descriptionAr": "موقع إخباري عربي.",
+      "feeds": [
+        {
+          "url": "https://arabi21.com/feed",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "bon-appetit",
+      "name": "Bon Appétit",
+      "nameAr": "بون أبيتي",
+      "homepage": "https://www.bonappetit.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Recipes and food culture.",
+      "descriptionAr": "وصفات وثقافة الطعام.",
+      "feeds": [
+        {
+          "url": "https://www.bonappetit.com/feed/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 8.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "smitten-kitchen",
+      "name": "Smitten Kitchen",
+      "nameAr": "سميتن كيتشن",
+      "homepage": "https://smittenkitchen.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Home cooking recipes.",
+      "descriptionAr": "وصفات طبخ منزلية.",
+      "feeds": [
+        {
+          "url": "https://smittenkitchen.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.57,
+        "postsPerDay": 0.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "budget-bytes",
+      "name": "Budget Bytes",
+      "nameAr": "بادجت بايتس",
+      "homepage": "https://www.budgetbytes.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Affordable recipes.",
+      "descriptionAr": "وصفات اقتصادية.",
+      "feeds": [
+        {
+          "url": "https://www.budgetbytes.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.87,
+        "postsPerDay": 0.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "food52",
+      "name": "Food52",
+      "nameAr": "فود 52",
+      "homepage": "https://food52.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Recipes and kitchen ideas.",
+      "descriptionAr": "وصفات وأفكار للمطبخ.",
+      "feeds": [
+        {
+          "url": "https://food52.com/blog.rss",
+          "section": "Blog"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "eater",
+      "name": "Eater",
+      "nameAr": "إيتر",
+      "homepage": "https://www.eater.com",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Restaurants and food culture.",
+      "descriptionAr": "المطاعم وثقافة الطعام.",
+      "feeds": [
+        {
+          "url": "https://www.eater.com/rss/index.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 6.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-kitchn",
+      "name": "The Kitchn",
+      "nameAr": "ذا كيتشن",
+      "homepage": "https://www.thekitchn.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Cooking tips and recipes.",
+      "descriptionAr": "نصائح ووصفات طبخ.",
+      "feeds": [
+        {
+          "url": "https://www.thekitchn.com/main.rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 9.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "serious-eats",
+      "name": "Serious Eats",
+      "nameAr": "سيريس إيتس",
+      "homepage": "https://www.seriouseats.com",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "en",
+      "categories": [
+        "food"
+      ],
+      "region": "us",
+      "description": "Food science and recipes.",
+      "descriptionAr": "علم الطعام والوصفات.",
+      "feeds": [
+        {
+          "url": "https://www.seriouseats.com/feeds/serious-eats",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "atyab-tabkha",
+      "name": "أطيب طبخة",
+      "nameAr": "أطيب طبخة",
+      "homepage": "https://www.atyabtabkha.com",
+      "logo": null,
+      "color": "#047857",
+      "language": "ar",
+      "categories": [
+        "food"
+      ],
+      "region": "mena",
+      "description": "Arabic recipes.",
+      "descriptionAr": "وصفات عربية.",
+      "feeds": [
+        {
+          "url": "https://www.atyabtabkha.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "sayidaty-food",
+      "name": "سيدتي - مطبخ",
+      "nameAr": "سيدتي - مطبخ",
+      "homepage": "https://www.sayidaty.net",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "ar",
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Sayidaty lifestyle and recipes.",
+      "descriptionAr": "أسلوب حياة ووصفات من سيدتي.",
+      "feeds": [
+        {
+          "url": "https://www.sayidaty.net/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 44.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "egyptian-chronicles",
+      "name": "Egyptian Chronicles",
+      "nameAr": "يوميات مصرية",
+      "homepage": "https://egyptianchronicles.blogspot.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "opinion"
+      ],
+      "region": "eg",
+      "description": "Long-running Egyptian blog.",
+      "descriptionAr": "مدونة مصرية عريقة.",
+      "feeds": [
+        {
+          "url": "https://egyptianchronicles.blogspot.com/feeds/posts/default",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cairo-scene",
+      "name": "CairoScene",
+      "nameAr": "كايرو سين",
+      "homepage": "https://cairoscene.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Egyptian youth culture.",
+      "descriptionAr": "ثقافة الشباب في مصر.",
+      "feeds": [
+        {
+          "url": "https://cairoscene.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "scoop-empire",
+      "name": "Scoop Empire",
+      "nameAr": "سكوب إمباير",
+      "homepage": "https://scoopempire.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "egypt",
+        "culture"
+      ],
+      "region": "eg",
+      "description": "Egyptian lifestyle and culture.",
+      "descriptionAr": "أسلوب الحياة والثقافة في مصر.",
+      "feeds": [
+        {
+          "url": "https://scoopempire.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.68,
+        "postsPerDay": 2.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "egyptian-gazette",
+      "name": "The Egyptian Gazette",
+      "nameAr": "الإجيبشيان جازيت",
+      "homepage": "https://egyptian-gazette.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egypt's oldest English daily.",
+      "descriptionAr": "أقدم صحيفة إنجليزية في مصر.",
+      "feeds": [
+        {
+          "url": "https://egyptian-gazette.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 120.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "sis-egypt",
+      "name": "State Information Service",
+      "nameAr": "الهيئة العامة للاستعلامات",
+      "homepage": "https://www.sis.gov.eg",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian government news.",
+      "descriptionAr": "الأخبار الحكومية المصرية.",
+      "feeds": [
+        {
+          "url": "https://www.sis.gov.eg/rss.aspx?lang=en-us",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "masr-alarabia",
+      "name": "مصر العربية",
+      "nameAr": "مصر العربية",
+      "homepage": "https://masralarabia.net",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news site.",
+      "descriptionAr": "موقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://masralarabia.net/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "elwatan",
+      "name": "الوطن",
+      "nameAr": "الوطن",
+      "homepage": "https://www.elwatannews.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Al-Watan Egyptian daily.",
+      "descriptionAr": "جريدة الوطن المصرية.",
+      "feeds": [
+        {
+          "url": "https://www.elwatannews.com/home/rssfeeds",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "vetogate",
+      "name": "فيتو",
+      "nameAr": "فيتو",
+      "homepage": "https://www.vetogate.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news site.",
+      "descriptionAr": "موقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://www.vetogate.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 500,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "elbalad",
+      "name": "صدى البلد",
+      "nameAr": "صدى البلد",
+      "homepage": "https://www.elbalad.news",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news portal.",
+      "descriptionAr": "بوابة أخبار مصرية.",
+      "feeds": [
+        {
+          "url": "https://www.elbalad.news/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 480.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cairo24",
+      "name": "القاهرة 24",
+      "nameAr": "القاهرة 24",
+      "homepage": "https://www.cairo24.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Cairo news.",
+      "descriptionAr": "أخبار القاهرة.",
+      "feeds": [
+        {
+          "url": "https://www.cairo24.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 474.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "alhurra",
+      "name": "الحرة",
+      "nameAr": "الحرة",
+      "homepage": "https://www.alhurra.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Alhurra Arabic news.",
+      "descriptionAr": "أخبار الحرة بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.alhurra.com/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 15.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "rt-ar",
+      "name": "RT Arabic",
+      "nameAr": "آر تي عربي",
+      "homepage": "https://arabic.rt.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "RT in Arabic.",
+      "descriptionAr": "آر تي باللغة العربية.",
+      "feeds": [
+        {
+          "url": "https://arabic.rt.com/rss/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 308.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "anadolu-ar",
+      "name": "الأناضول",
+      "nameAr": "وكالة الأناضول",
+      "homepage": "https://www.aa.com.tr/ar",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "Anadolu Agency in Arabic.",
+      "descriptionAr": "وكالة الأناضول بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.aa.com.tr/ar/rss/default?cat=guncel",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "anadolu-en",
+      "name": "Anadolu Agency",
+      "nameAr": "وكالة الأناضول",
+      "homepage": "https://www.aa.com.tr/en",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "Turkish news agency.",
+      "descriptionAr": "وكالة الأنباء التركية.",
+      "feeds": [
+        {
+          "url": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "swissinfo-ar",
+      "name": "سويس إنفو",
+      "nameAr": "سويس إنفو",
+      "homepage": "https://www.swissinfo.ch/ara/",
+      "logo": null,
+      "color": "#D97706",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Swiss news in Arabic.",
+      "descriptionAr": "أخبار سويسرا بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.swissinfo.ch/ara/rss",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "un-news",
+      "name": "UN News",
+      "nameAr": "أخبار الأمم المتحدة",
+      "homepage": "https://news.un.org/en/",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "United Nations news.",
+      "descriptionAr": "أخبار الأمم المتحدة.",
+      "feeds": [
+        {
+          "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.98,
+        "postsPerDay": 4.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "un-news-ar",
+      "name": "أخبار الأمم المتحدة",
+      "nameAr": "أخبار الأمم المتحدة",
+      "homepage": "https://news.un.org/ar/",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "UN news in Arabic.",
+      "descriptionAr": "أخبار الأمم المتحدة بالعربية.",
+      "feeds": [
+        {
+          "url": "https://news.un.org/feed/subscribe/ar/news/all/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.98,
+        "postsPerDay": 4.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "global-voices",
+      "name": "Global Voices",
+      "nameAr": "الأصوات العالمية",
+      "homepage": "https://globalvoices.org",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "en",
+      "categories": [
+        "world",
+        "culture"
+      ],
+      "region": "global",
+      "description": "Citizen media from around the world.",
+      "descriptionAr": "إعلام المواطن حول العالم.",
+      "feeds": [
+        {
+          "url": "https://globalvoices.org/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "global-voices-ar",
+      "name": "الأصوات العالمية",
+      "nameAr": "الأصوات العالمية",
+      "homepage": "https://ar.globalvoices.org",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "ar",
+      "categories": [
+        "world",
+        "culture"
+      ],
+      "region": "global",
+      "description": "Global Voices in Arabic.",
+      "descriptionAr": "الأصوات العالمية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://ar.globalvoices.org/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.63,
+        "postsPerDay": 2.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "nameAr": "ذا كونفرسيشن",
+      "homepage": "https://theconversation.com/global",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "science",
+        "opinion"
+      ],
+      "region": "global",
+      "description": "Academic experts write the news.",
+      "descriptionAr": "أكاديميون يكتبون الأخبار.",
+      "feeds": [
+        {
+          "url": "https://theconversation.com/global/articles.atom",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "nameAr": "فوكس",
+      "homepage": "https://www.vox.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "world",
+        "opinion"
+      ],
+      "region": "us",
+      "description": "Explanatory journalism.",
+      "descriptionAr": "صحافة تفسيرية.",
+      "feeds": [
+        {
+          "url": "https://www.vox.com/rss/index.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 9.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "propublica",
+      "name": "ProPublica",
+      "nameAr": "بروبابليكا",
+      "homepage": "https://www.propublica.org",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "us",
+      "description": "Investigative journalism.",
+      "descriptionAr": "صحافة استقصائية.",
+      "feeds": [
+        {
+          "url": "https://www.propublica.org/feeds/propublica/main",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.9,
+        "postsPerDay": 1.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "pbs",
+      "name": "PBS NewsHour",
+      "nameAr": "بي بي إس",
+      "homepage": "https://www.pbs.org/newshour",
+      "logo": null,
+      "color": "#4F46E5",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "us",
+      "description": "US public broadcaster news.",
+      "descriptionAr": "أخبار البث العام الأمريكي.",
+      "feeds": [
+        {
+          "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+          "section": "Headlines"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 21.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "cbc",
+      "name": "CBC News",
+      "nameAr": "سي بي سي",
+      "homepage": "https://www.cbc.ca/news",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Canadian public broadcaster.",
+      "descriptionAr": "هيئة البث الكندية.",
+      "feeds": [
+        {
+          "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+          "section": "World"
+        }
+      ],
+      "quality": null,
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "abc-au",
+      "name": "ABC News Australia",
+      "nameAr": "إيه بي سي أستراليا",
+      "homepage": "https://www.abc.net.au/news",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Australian public broadcaster.",
+      "descriptionAr": "هيئة البث الأسترالية.",
+      "feeds": [
+        {
+          "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+          "section": "Top"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 167.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "times-of-india",
+      "name": "Times of India",
+      "nameAr": "تايمز أوف إنديا",
+      "homepage": "https://timesofindia.indiatimes.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Indian daily news.",
+      "descriptionAr": "أخبار هندية يومية.",
+      "feeds": [
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+          "section": "World"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 173.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "nameAr": "ساوث تشاينا مورنينغ بوست",
+      "homepage": "https://www.scmp.com",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "News from Hong Kong and China.",
+      "descriptionAr": "أخبار هونغ كونغ والصين.",
+      "feeds": [
+        {
+          "url": "https://www.scmp.com/rss/91/feed",
+          "section": "World"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 76.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "nhk",
+      "name": "NHK World",
+      "nameAr": "إن إتش كي",
+      "homepage": "https://www3.nhk.or.jp/nhkworld/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Japan's international broadcaster.",
+      "descriptionAr": "الإذاعة الدولية اليابانية.",
+      "feeds": [
+        {
+          "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.35,
+        "postsPerDay": 36.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "nhk-ar",
+      "name": "NHK عربي",
+      "nameAr": "إن إتش كي عربي",
+      "homepage": "https://www3.nhk.or.jp/nhkworld/ar/news/",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "NHK news in Arabic.",
+      "descriptionAr": "أخبار إن إتش كي بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www3.nhk.or.jp/nhkworld/ar/news/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": null,
+      "hidden": true,
+      "allowReader": true
+    },
+    {
+      "id": "africanews",
+      "name": "Africanews",
+      "nameAr": "أفريكا نيوز",
+      "homepage": "https://www.africanews.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "News from across Africa.",
+      "descriptionAr": "أخبار من أنحاء أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.africanews.com/feed/rss",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 21.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "semafor",
+      "name": "Semafor",
+      "nameAr": "سيمافور",
+      "homepage": "https://www.semafor.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "world",
+        "business"
+      ],
+      "region": "us",
+      "description": "Global news with clear sourcing.",
+      "descriptionAr": "أخبار عالمية بمصادر واضحة.",
+      "feeds": [
+        {
+          "url": "https://www.semafor.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 23.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "platformer",
+      "name": "Platformer",
+      "nameAr": "بلاتفورمر",
+      "homepage": "https://www.platformer.news",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Big Tech and democracy.",
+      "descriptionAr": "شركات التقنية الكبرى والديمقراطية.",
+      "feeds": [
+        {
+          "url": "https://www.platformer.news/rss/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "stratechery",
+      "name": "Stratechery",
+      "nameAr": "ستراتيكري",
+      "homepage": "https://stratechery.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "tech",
+        "business"
+      ],
+      "region": "us",
+      "description": "Tech strategy analysis.",
+      "descriptionAr": "تحليل استراتيجيات التقنية.",
+      "feeds": [
+        {
+          "url": "https://stratechery.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.87,
+        "postsPerDay": 0.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "nameAr": "ذا ريجستر",
+      "homepage": "https://www.theregister.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "uk",
+      "description": "Enterprise tech news.",
+      "descriptionAr": "أخبار تقنية المؤسسات.",
+      "feeds": [
+        {
+          "url": "https://www.theregister.com/headlines.atom",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 23.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "nameAr": "بليبينغ كمبيوتر",
+      "homepage": "https://www.bleepingcomputer.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Security and tech news.",
+      "descriptionAr": "أخبار الأمن والتقنية.",
+      "feeds": [
+        {
+          "url": "https://www.bleepingcomputer.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 12.7,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "nameAr": "كريبس للأمن",
+      "homepage": "https://krebsonsecurity.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "us",
+      "description": "Cybersecurity investigations.",
+      "descriptionAr": "تحقيقات الأمن السيبراني.",
+      "feeds": [
+        {
+          "url": "https://krebsonsecurity.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "github-blog",
+      "name": "The GitHub Blog",
+      "nameAr": "مدونة جيت هب",
+      "homepage": "https://github.blog",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "News from GitHub.",
+      "descriptionAr": "أخبار جيت هب.",
+      "feeds": [
+        {
+          "url": "https://github.blog/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "google-blog",
+      "name": "Google The Keyword",
+      "nameAr": "مدونة جوجل",
+      "homepage": "https://blog.google",
+      "logo": null,
+      "color": "#047857",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Official Google blog.",
+      "descriptionAr": "مدونة جوجل الرسمية.",
+      "feeds": [
+        {
+          "url": "https://blog.google/rss/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.93,
+        "postsPerDay": 2.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "mozilla-blog",
+      "name": "Mozilla Blog",
+      "nameAr": "مدونة موزيلا",
+      "homepage": "https://blog.mozilla.org",
+      "logo": null,
+      "color": "#2563EB",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Open web and privacy.",
+      "descriptionAr": "الويب المفتوح والخصوصية.",
+      "feeds": [
+        {
+          "url": "https://blog.mozilla.org/en/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "eff",
+      "name": "EFF Deeplinks",
+      "nameAr": "مؤسسة الحدود الإلكترونية",
+      "homepage": "https://www.eff.org",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "tech",
+        "opinion"
+      ],
+      "region": "us",
+      "description": "Digital rights news.",
+      "descriptionAr": "أخبار الحقوق الرقمية.",
+      "feeds": [
+        {
+          "url": "https://www.eff.org/rss/updates.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "arstechnica-science",
+      "name": "Ars Technica Science",
+      "nameAr": "آرس تكنيكا - علوم",
+      "homepage": "https://arstechnica.com/science/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "science"
+      ],
+      "region": "us",
+      "description": "Science from Ars Technica.",
+      "descriptionAr": "العلوم من آرس تكنيكا.",
+      "feeds": [
+        {
+          "url": "https://feeds.arstechnica.com/arstechnica/science",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "universe-today",
+      "name": "Universe Today",
+      "nameAr": "يونيفرس توداي",
+      "homepage": "https://www.universetoday.com",
+      "logo": null,
+      "color": "#059669",
+      "language": "en",
+      "categories": [
+        "space"
+      ],
+      "region": "global",
+      "description": "Space and astronomy news.",
+      "descriptionAr": "أخبار الفضاء والفلك.",
+      "feeds": [
+        {
+          "url": "https://www.universetoday.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.99,
+        "postsPerDay": 4.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "spacenews",
+      "name": "SpaceNews",
+      "nameAr": "سبيس نيوز",
+      "homepage": "https://spacenews.com",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "space",
+        "business"
+      ],
+      "region": "us",
+      "description": "Space industry news.",
+      "descriptionAr": "أخبار صناعة الفضاء.",
+      "feeds": [
+        {
+          "url": "https://spacenews.com/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.88,
+        "postsPerDay": 0.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "nautilus",
+      "name": "Nautilus",
+      "nameAr": "نوتيلوس",
+      "homepage": "https://nautil.us",
+      "logo": null,
+      "color": "#9333EA",
+      "language": "en",
+      "categories": [
+        "science",
+        "culture"
+      ],
+      "region": "us",
+      "description": "Science connected to culture.",
+      "descriptionAr": "العلوم في سياقها الثقافي.",
+      "feeds": [
+        {
+          "url": "https://nautil.us/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 8.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "mental-floss",
+      "name": "Mental Floss",
+      "nameAr": "منتال فلوس",
+      "homepage": "https://www.mentalfloss.com",
+      "logo": null,
+      "color": "#D97706",
+      "language": "en",
+      "categories": [
+        "culture"
+      ],
+      "region": "us",
+      "description": "Fascinating facts and trivia.",
+      "descriptionAr": "حقائق ومعلومات طريفة.",
+      "feeds": [
+        {
+          "url": "https://www.mentalfloss.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.85,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "the-athletic-football",
+      "name": "The Athletic Football",
+      "nameAr": "ذا أثلتيك",
+      "homepage": "https://www.nytimes.com/athletic/football/",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "us",
+      "description": "In-depth football coverage.",
+      "descriptionAr": "تغطية متعمقة لكرة القدم.",
+      "feeds": [
+        {
+          "url": "https://www.nytimes.com/athletic/rss/football/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 11.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "football-italia",
+      "name": "Football Italia",
+      "nameAr": "فوتبول إيطاليا",
+      "homepage": "https://football-italia.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "global",
+      "description": "Italian football news.",
+      "descriptionAr": "أخبار الكرة الإيطالية.",
+      "feeds": [
+        {
+          "url": "https://football-italia.net/feed/",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 71.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    },
+    {
+      "id": "when-saturday-comes",
+      "name": "When Saturday Comes",
+      "nameAr": "وين ساترداي كمز",
+      "homepage": "https://www.wsc.co.uk",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "football"
+      ],
+      "region": "uk",
+      "description": "Football magazine.",
+      "descriptionAr": "مجلة كرة القدم.",
+      "feeds": [
+        {
+          "url": "https://www.wsc.co.uk/feed",
+          "section": "All"
+        }
+      ],
+      "quality": {
+        "score": 0.57,
+        "postsPerDay": 0.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-03"
+      },
+      "hidden": false,
+      "allowReader": true
+    }
+  ]
+}
