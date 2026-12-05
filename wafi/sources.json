@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-05T16:37:43Z",
+  "version": 12,
+  "updatedAt": "2026-12-05T17:02:45Z",
   "categories": [
     {
       "id": "egypt",
@@ -1246,12 +1246,18 @@
       "descriptionAr": "جريدة الشروق المصرية.",
       "feeds": [
         {
-          "url": "https://www.shorouknews.com/rss/news.aspx",
-          "section": "All"
+          "url": "https://www.shorouknews.com/egypt/rss",
+          "section": "Egypt"
         }
       ],
-      "quality": null,
-      "hidden": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 70.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-05"
+      },
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -1345,12 +1351,18 @@
       "descriptionAr": "أخبار الاقتصاد المصري.",
       "feeds": [
         {
-          "url": "https://www.amwalalghad.com/feed/",
+          "url": "https://amwalalghad.com/feed/atom/",
           "section": "All"
         }
       ],
-      "quality": null,
-      "hidden": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 75.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-05"
+      },
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -2122,12 +2134,18 @@
       "descriptionAr": "ثقافة وتقنية وعلوم بالعربية.",
       "feeds": [
         {
-          "url": "https://www.arageek.com/feed",
+          "url": "https://backend.arageek.com/tWh65b/feed",
           "section": "All"
         }
       ],
-      "quality": null,
-      "hidden": true,
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 6.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-05"
+      },
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -2472,13 +2490,13 @@
         }
       ],
       "quality": {
-        "score": 0.0,
-        "postsPerDay": 40.6,
+        "score": 1.0,
+        "postsPerDay": 13.5,
         "hasImages": true,
         "fullText": true,
-        "lastOk": "2026-12-03"
+        "lastOk": "2026-12-05"
       },
-      "hidden": true,
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -2710,12 +2728,18 @@
       "descriptionAr": "أخبار الكرة العربية.",
       "feeds": [
         {
-          "url": "https://www.kooora.com/rss.aspx",
+          "url": "https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick",
           "section": "All"
         }
       ],
-      "quality": null,
-      "hidden": true,
+      "quality": {
+        "score": 1.0,
+        "postsPerDay": 165.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-05"
+      },
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -2883,30 +2907,6 @@
       "allowReader": true
     },
     {
-      "id": "webteb",
-      "name": "ويب طب",
-      "nameAr": "ويب طب",
-      "homepage": "https://www.webteb.com",
-      "logo": null,
-      "color": "#D97706",
-      "language": "ar",
-      "categories": [
-        "health"
-      ],
-      "region": "mena",
-      "description": "Arabic health information.",
-      "descriptionAr": "معلومات صحية بالعربية.",
-      "feeds": [
-        {
-          "url": "https://www.webteb.com/rss",
-          "section": "All"
-        }
-      ],
-      "quality": null,
-      "hidden": true,
-      "allowReader": true
-    },
-    {
       "id": "altibbi",
       "name": "الطبي",
       "nameAr": "الطبي",
@@ -2922,12 +2922,18 @@
       "descriptionAr": "مقالات طبية بالعربية.",
       "feeds": [
         {
-          "url": "https://altibbi.com/rss",
+          "url": "https://altibbi.com/rss/editorial",
           "section": "All"
         }
       ],
-      "quality": null,
-      "hidden": true,
+      "quality": {
+        "score": 0.64,
+        "postsPerDay": 2.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-05"
+      },
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -33966,37 +33972,6 @@
       "allowReader": true
     },
     {
-      "id": "shorouknews-ar",
-      "name": "محتوى جريدة الشروق RSS - مصر- بوابة الشروق",
-      "nameAr": "محتوى جريدة الشروق RSS - مصر- بوابة الشروق",
-      "homepage": "https://www.shorouknews.com/",
-      "logo": null,
-      "color": "#D97706",
-      "language": "ar",
-      "categories": [
-        "football",
-        "culture"
-      ],
-      "region": "eg",
-      "description": "Arabic egypt news and articles from shorouknews.com.",
-      "descriptionAr": "بوابة الشروق المصرية، أحدث اخبار مصر والعالم، اخبار الرياضة والبورصة والفن والثقافة، ومقالات لكبار الكتاب",
-      "feeds": [
-        {
-          "url": "https://www.shorouknews.com/egypt/rss",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.75,
-        "postsPerDay": 77.4,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "hihi2-ar",
       "name": "هاي كورة هاي كورة",
       "nameAr": "هاي كورة هاي كورة",
@@ -36087,36 +36062,6 @@
       "allowReader": true
     },
     {
-      "id": "arageek-ar",
-      "name": "أراجيك – Arageek",
-      "nameAr": "أراجيك – Arageek",
-      "homepage": "https://www.arageek.com",
-      "logo": null,
-      "color": "#7C3AED",
-      "language": "ar",
-      "categories": [
-        "world"
-      ],
-      "region": "global",
-      "description": "Arabic world news and articles from arageek.com.",
-      "descriptionAr": "محتوى عربي يستحق القراءة",
-      "feeds": [
-        {
-          "url": "https://backend.arageek.com/tWh65b/feed",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 6.3,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "islamweb-ar-2",
       "name": "موقع الاستشارات - إسلام ويب",
       "nameAr": "موقع الاستشارات - إسلام ويب",
@@ -36145,37 +36090,6 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "argaam-ar",
-      "name": "أرقام - آخر الأخبار",
-      "nameAr": "أرقام - آخر الأخبار",
-      "homepage": "https://www.argaam.com",
-      "logo": null,
-      "color": "#059669",
-      "language": "ar",
-      "categories": [
-        "health",
-        "business"
-      ],
-      "region": "global",
-      "description": "Arabic health news and articles from argaam.com.",
-      "descriptionAr": "أرقام تغذية المقالات",
-      "feeds": [
-        {
-          "url": "https://www.argaam.com/ar/rss/ho-main-news?sectionid=4",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.0,
-        "postsPerDay": 34.9,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-03"
-      },
-      "hidden": true,
       "allowReader": true
     },
     {
