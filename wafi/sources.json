@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-05T11:29:18Z",
+  "version": 10,
+  "updatedAt": "2026-12-05T16:17:59Z",
   "categories": [
     {
       "id": "egypt",
@@ -194,7 +194,6 @@
         "business",
         "science",
         "culture",
-        "food",
         "football"
       ],
       "region": "uk",
@@ -220,10 +219,6 @@
         {
           "url": "https://www.theguardian.com/culture/rss",
           "section": "Culture"
-        },
-        {
-          "url": "https://www.theguardian.com/food/rss",
-          "section": "Food"
         },
         {
           "url": "https://www.theguardian.com/football/rss",
@@ -360,8 +355,7 @@
         "business",
         "science",
         "health",
-        "culture",
-        "food"
+        "culture"
       ],
       "region": "us",
       "description": "US newspaper of record.",
@@ -394,10 +388,6 @@
         {
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
           "section": "Arts"
-        },
-        {
-          "url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml",
-          "section": "Food"
         }
       ],
       "quality": {
@@ -3384,30 +3374,6 @@
       "allowReader": true
     },
     {
-      "id": "ma3azef",
-      "name": "معازف",
-      "nameAr": "معازف",
-      "homepage": "https://ma3azef.com",
-      "logo": null,
-      "color": "#7C3AED",
-      "language": "ar",
-      "categories": [
-        "culture"
-      ],
-      "region": "mena",
-      "description": "Arabic music magazine.",
-      "descriptionAr": "مجلة موسيقية عربية.",
-      "feeds": [
-        {
-          "url": "https://ma3azef.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": null,
-      "hidden": true,
-      "allowReader": true
-    },
-    {
       "id": "raseef22",
       "name": "رصيف22",
       "nameAr": "رصيف22",
@@ -3503,36 +3469,6 @@
       "allowReader": true
     },
     {
-      "id": "bon-appetit",
-      "name": "Bon Appétit",
-      "nameAr": "بون أبيتي",
-      "homepage": "https://www.bonappetit.com",
-      "logo": null,
-      "color": "#15803D",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Recipes and food culture.",
-      "descriptionAr": "وصفات وثقافة الطعام.",
-      "feeds": [
-        {
-          "url": "https://www.bonappetit.com/feed/rss",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 8.4,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "smitten-kitchen",
       "name": "Smitten Kitchen",
       "nameAr": "سميتن كيتشن",
@@ -3559,144 +3495,6 @@
         "fullText": true,
         "lastOk": "2026-12-05"
       },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "budget-bytes",
-      "name": "Budget Bytes",
-      "nameAr": "بادجت بايتس",
-      "homepage": "https://www.budgetbytes.com",
-      "logo": null,
-      "color": "#0891B2",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Affordable recipes.",
-      "descriptionAr": "وصفات اقتصادية.",
-      "feeds": [
-        {
-          "url": "https://www.budgetbytes.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.87,
-        "postsPerDay": 0.6,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "food52",
-      "name": "Food52",
-      "nameAr": "فود 52",
-      "homepage": "https://food52.com",
-      "logo": null,
-      "color": "#0891B2",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Recipes and kitchen ideas.",
-      "descriptionAr": "وصفات وأفكار للمطبخ.",
-      "feeds": [
-        {
-          "url": "https://food52.com/blog.rss",
-          "section": "Blog"
-        }
-      ],
-      "quality": null,
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "eater",
-      "name": "Eater",
-      "nameAr": "إيتر",
-      "homepage": "https://www.eater.com",
-      "logo": null,
-      "color": "#059669",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Restaurants and food culture.",
-      "descriptionAr": "المطاعم وثقافة الطعام.",
-      "feeds": [
-        {
-          "url": "https://www.eater.com/rss/index.xml",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.94,
-        "postsPerDay": 2.9,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "the-kitchn",
-      "name": "The Kitchn",
-      "nameAr": "ذا كيتشن",
-      "homepage": "https://www.thekitchn.com",
-      "logo": null,
-      "color": "#7C3AED",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Cooking tips and recipes.",
-      "descriptionAr": "نصائح ووصفات طبخ.",
-      "feeds": [
-        {
-          "url": "https://www.thekitchn.com/main.rss",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 15.0,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "serious-eats",
-      "name": "Serious Eats",
-      "nameAr": "سيريس إيتس",
-      "homepage": "https://www.seriouseats.com",
-      "logo": null,
-      "color": "#2563EB",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "us",
-      "description": "Food science and recipes.",
-      "descriptionAr": "علم الطعام والوصفات.",
-      "feeds": [
-        {
-          "url": "https://www.seriouseats.com/feeds/serious-eats",
-          "section": "All"
-        }
-      ],
-      "quality": null,
       "hidden": false,
       "allowReader": true
     },
@@ -11343,36 +11141,6 @@
       "allowReader": true
     },
     {
-      "id": "recipe-girl",
-      "name": "Recipe Girl®",
-      "nameAr": "Recipe Girl®",
-      "homepage": "https://www.recipegirl.com/",
-      "logo": null,
-      "color": "#C2410C",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Recipe Girl® features over 3,000 easy recipes for everyday cooking (all meals of the day) as well as entertaining. Focus on family friendly.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://www.recipegirl.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.58,
-        "postsPerDay": 0.3,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "hicks-design-journal-latest-articles",
       "name": "Hicks.design Journal: Latest articles",
       "nameAr": "Hicks.design Journal: Latest articles",
@@ -11428,36 +11196,6 @@
         "postsPerDay": 3.3,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "food-tech-connect",
-      "name": "Food+Tech Connect",
-      "nameAr": "Food+Tech Connect",
-      "homepage": "https://foodtechconnect.com",
-      "logo": null,
-      "color": "#BE185D",
-      "language": "en",
-      "categories": [
-        "tech"
-      ],
-      "region": "global",
-      "description": "News, trends & community for food and food tech startups.",
-      "descriptionAr": "أخبار ومقالات في التقنية والبرمجة.",
-      "feeds": [
-        {
-          "url": "https://www.foodtechconnect.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 32.3,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -11611,37 +11349,6 @@
         "postsPerDay": 13.0,
         "hasImages": true,
         "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "mortgage-news-daily",
-      "name": "Mortgage News Daily",
-      "nameAr": "Mortgage News Daily",
-      "homepage": "https://www.mortgagenewsdaily.com/",
-      "logo": null,
-      "color": "#047857",
-      "language": "en",
-      "categories": [
-        "business",
-        "opinion"
-      ],
-      "region": "global",
-      "description": "MND is a leading provider of news, commentary and analysis for the housing finance industry, as well as the premier source of MBS and.",
-      "descriptionAr": "أخبار الاقتصاد والأعمال والأسواق.",
-      "feeds": [
-        {
-          "url": "https://www.mortgagenewsdaily.com/rss.asp",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 5.1,
-        "hasImages": true,
-        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -12768,37 +12475,6 @@
         "score": 0.75,
         "postsPerDay": 500,
         "hasImages": false,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "do-it-easy-with-scienceprog",
-      "name": "Do It Easy With ScienceProg",
-      "nameAr": "Do It Easy With ScienceProg",
-      "homepage": "https://scienceprog.com/",
-      "logo": null,
-      "color": "#C2410C",
-      "language": "en",
-      "categories": [
-        "tech",
-        "opinion"
-      ],
-      "region": "global",
-      "description": "We share technology insights and DIY ideas.",
-      "descriptionAr": "أخبار ومقالات في التقنية والبرمجة.",
-      "feeds": [
-        {
-          "url": "https://www.scienceprog.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.85,
-        "postsPerDay": 0.1,
-        "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
@@ -15573,36 +15249,6 @@
       "allowReader": true
     },
     {
-      "id": "well-plated-by-erin-clarke",
-      "name": "Well Plated by Erin Clarke",
-      "nameAr": "Well Plated by Erin Clarke",
-      "homepage": "https://www.wellplated.com/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Easy, Healthy, Family-Friendly Recipes",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://www.thelawstudentswife.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.7,
-        "postsPerDay": 0.2,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "digital-marketing-depot",
       "name": "Digital Marketing Depot",
       "nameAr": "Digital Marketing Depot",
@@ -17186,36 +16832,6 @@
       "allowReader": true
     },
     {
-      "id": "lingtogel77",
-      "name": "LINGTOGEL77",
-      "nameAr": "LINGTOGEL77",
-      "homepage": "https://dilingtogel77.org/",
-      "logo": null,
-      "color": "#B45309",
-      "language": "en",
-      "categories": [
-        "culture"
-      ],
-      "region": "global",
-      "description": "LINGTOGEL77 solusi orang yang ingin memutar slot di 400 rupiah",
-      "descriptionAr": "مقالات في الثقافة والتصميم والمعرفة.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/rappler/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.2,
-        "postsPerDay": 0.1,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": true,
-      "allowReader": true
-    },
-    {
       "id": "running-on-real-food",
       "name": "Running on Real Food",
       "nameAr": "Running on Real Food",
@@ -17270,37 +16886,6 @@
         "score": 0.65,
         "postsPerDay": 1.5,
         "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "skinny-ms",
-      "name": "Skinny Ms.",
-      "nameAr": "Skinny Ms.",
-      "homepage": "https://skinnyms.com/",
-      "logo": null,
-      "color": "#4F46E5",
-      "language": "en",
-      "categories": [
-        "health",
-        "food"
-      ],
-      "region": "global",
-      "description": "Discover your favorite Skinny Ms. recipes and workout routines that will kickstart your weight loss goals to the next level. Healthy.",
-      "descriptionAr": "أخبار ومقالات في الصحة والطب.",
-      "feeds": [
-        {
-          "url": "https://skinnyms.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.86,
-        "postsPerDay": 0.3,
-        "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
       },
@@ -17849,36 +17434,6 @@
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "ufo-sightings-daily",
-      "name": "UFO Sightings Daily",
-      "nameAr": "UFO Sightings Daily",
-      "homepage": "https://www.ufosightingsdaily.com/",
-      "logo": null,
-      "color": "#B45309",
-      "language": "en",
-      "categories": [
-        "world"
-      ],
-      "region": "global",
-      "description": "UFO Sightings Daily We have the newest and least known UFO sightings from around the world. We post UFO Sighting Videos, photos, news.",
-      "descriptionAr": "أخبار وتقارير دولية.",
-      "feeds": [
-        {
-          "url": "https://www.ufosightingsdaily.com/feeds/posts/default",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.92,
-        "postsPerDay": 2.4,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -18463,37 +18018,6 @@
       "allowReader": true
     },
     {
-      "id": "creation-ministries-international-daily-article",
-      "name": "Creation Ministries International Daily Article",
-      "nameAr": "Creation Ministries International Daily Article",
-      "homepage": "https://creation.com",
-      "logo": null,
-      "color": "#2563EB",
-      "language": "en",
-      "categories": [
-        "science",
-        "world"
-      ],
-      "region": "global",
-      "description": "Creation Ministries International daily article",
-      "descriptionAr": "أخبار وأبحاث علمية.",
-      "feeds": [
-        {
-          "url": "https://creation.com/rss.php",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.63,
-        "postsPerDay": 1.1,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "broome-docs",
       "name": "Broome Docs",
       "nameAr": "Broome Docs",
@@ -18610,36 +18134,6 @@
         "postsPerDay": 0.1,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "equestria-daily-mlp-stuff",
-      "name": "Equestria Daily - MLP Stuff!",
-      "nameAr": "Equestria Daily - MLP Stuff!",
-      "homepage": "https://www.equestriadaily.com/",
-      "logo": null,
-      "color": "#15803D",
-      "language": "en",
-      "categories": [
-        "world"
-      ],
-      "region": "global",
-      "description": "A My Little Pony website dedicated to Friendship is Magic Games, Art, fanfiction, Brony Community, News, Conventions, Pony merchandise.",
-      "descriptionAr": "أخبار وتقارير دولية.",
-      "feeds": [
-        {
-          "url": "https://www.equestriadaily.com/feeds/posts/default",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 5.5,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -19860,36 +19354,6 @@
       "allowReader": true
     },
     {
-      "id": "the-news-international-entertainment",
-      "name": "The News International - Entertainment",
-      "nameAr": "The News International - Entertainment",
-      "homepage": "https://www.thenews.com.pk/",
-      "logo": null,
-      "color": "#2563EB",
-      "language": "en",
-      "categories": [
-        "world"
-      ],
-      "region": "asia",
-      "description": "The News International Pakistan's Leading English Language Newspaper.",
-      "descriptionAr": "أخبار وتقارير دولية.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/com/YEor",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 1.0,
-        "postsPerDay": 31.9,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "productivity-lifehack",
       "name": "Productivity - LifeHack",
       "nameAr": "Productivity - LifeHack",
@@ -20922,36 +20386,6 @@
       "allowReader": true
     },
     {
-      "id": "secular-buddhist-network",
-      "name": "Secular Buddhist Network",
-      "nameAr": "Secular Buddhist Network",
-      "homepage": "https://secularbuddhistnetwork.org/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "tech"
-      ],
-      "region": "global",
-      "description": "Connecting Secular Buddhists Worldwide",
-      "descriptionAr": "أخبار ومقالات في التقنية والبرمجة.",
-      "feeds": [
-        {
-          "url": "https://secularbuddhism.org/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.86,
-        "postsPerDay": 0.3,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "international-law-observer",
       "name": "International Law Observer",
       "nameAr": "International Law Observer",
@@ -21129,36 +20563,6 @@
         "score": 0.75,
         "postsPerDay": 25.9,
         "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "christian-news-network",
-      "name": "Christian News Network",
-      "nameAr": "Christian News Network",
-      "homepage": "https://christiannews.net",
-      "logo": null,
-      "color": "#C2410C",
-      "language": "en",
-      "categories": [
-        "tech"
-      ],
-      "region": "global",
-      "description": "Christian news from a Biblical worldview",
-      "descriptionAr": "أخبار ومقالات في التقنية والبرمجة.",
-      "feeds": [
-        {
-          "url": "https://christiannews.net/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.87,
-        "postsPerDay": 0.6,
-        "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
       },
@@ -21562,37 +20966,6 @@
         "lastOk": "2026-12-05"
       },
       "hidden": true,
-      "allowReader": true
-    },
-    {
-      "id": "healthy-eating-recipes-and-lifestyle-blog",
-      "name": "Healthy Eating, Recipes, and Lifestyle Blog",
-      "nameAr": "Healthy Eating, Recipes, and Lifestyle Blog",
-      "homepage": "https://www.heathereatsalmondbutter.com",
-      "logo": null,
-      "color": "#D97706",
-      "language": "en",
-      "categories": [
-        "health",
-        "food"
-      ],
-      "region": "global",
-      "description": "Balancing Wholesome Nutrition With Sensible Exercise",
-      "descriptionAr": "أخبار ومقالات في الصحة والطب.",
-      "feeds": [
-        {
-          "url": "https://heathereatsalmondbutter.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.62,
-        "postsPerDay": 0.6,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
       "allowReader": true
     },
     {
@@ -24543,36 +23916,6 @@
       "allowReader": true
     },
     {
-      "id": "healthy-nibbles-by-lisa-lin",
-      "name": "Healthy Nibbles by Lisa Lin",
-      "nameAr": "Healthy Nibbles by Lisa Lin",
-      "homepage": "https://healthynibblesandbits.com/",
-      "logo": null,
-      "color": "#7C3AED",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "BROWSE RECIPES BY: See All Recipes Hi, I'm Lisa! Welcome to Healthy Nibbles Here, you’ll find well-tested Asian recipes, pantry guides.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://healthynibblesandbits.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.45,
-        "postsPerDay": 0.0,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "hotel-management-2",
       "name": "Hotel Management",
       "nameAr": "Hotel Management",
@@ -25639,36 +24982,6 @@
       "allowReader": true
     },
     {
-      "id": "mlm-blog-network-marketing-blog",
-      "name": "MLM Blog – Network Marketing Blog",
-      "nameAr": "MLM Blog – Network Marketing Blog",
-      "homepage": "https://mlmblog.net/",
-      "logo": null,
-      "color": "#DC2626",
-      "language": "en",
-      "categories": [
-        "business"
-      ],
-      "region": "global",
-      "description": "I have been looking at SiteBuildIt, a product from SiteSell as an all in one web site building, hosting and marketing solution that.",
-      "descriptionAr": "أخبار الاقتصاد والأعمال والأسواق.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/typepad/mlmblog",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.74,
-        "postsPerDay": 4.8,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "recipes-one-green-planet",
       "name": "Recipes – One Green Planet",
       "nameAr": "Recipes – One Green Planet",
@@ -25879,36 +25192,6 @@
       "allowReader": true
     },
     {
-      "id": "cooking-for-keeps",
-      "name": "Cooking for Keeps",
-      "nameAr": "Cooking for Keeps",
-      "homepage": "https://www.cookingforkeeps.com/",
-      "logo": null,
-      "color": "#047857",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Recipes and culinary writing from Cooking for Keeps.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://www.cookingforkeeps.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.57,
-        "postsPerDay": 0.0,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "greenpeace-international",
       "name": "Greenpeace International",
       "nameAr": "Greenpeace International",
@@ -26025,37 +25308,6 @@
         "postsPerDay": 1.3,
         "hasImages": true,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "reiki-in-medicine",
-      "name": "Reiki in Medicine",
-      "nameAr": "Reiki in Medicine",
-      "homepage": "https://reikiinmedicine.org",
-      "logo": null,
-      "color": "#047857",
-      "language": "en",
-      "categories": [
-        "health",
-        "culture"
-      ],
-      "region": "global",
-      "description": "Pamela Miles provides reiki treatment in New York City, as well as reiki training, books, a reiki blog, and more! Practicing since 1986.",
-      "descriptionAr": "أخبار ومقالات في الصحة والطب.",
-      "feeds": [
-        {
-          "url": "https://reikiinmedicine.org/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.57,
-        "postsPerDay": 0.0,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -26853,36 +26105,6 @@
       "allowReader": true
     },
     {
-      "id": "direct-selling-facts-figures-and-news",
-      "name": "Direct Selling Facts, Figures and News",
-      "nameAr": "Direct Selling Facts, Figures and News",
-      "homepage": "https://www.businessforhome.org/",
-      "logo": null,
-      "color": "#D97706",
-      "language": "en",
-      "categories": [
-        "business"
-      ],
-      "region": "global",
-      "description": "Direct Selling & Network Marketing News",
-      "descriptionAr": "أخبار الاقتصاد والأعمال والأسواق.",
-      "feeds": [
-        {
-          "url": "https://www.businessforhome.org/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.93,
-        "postsPerDay": 2.7,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "management-information-systems-quarterly",
       "name": "Management Information Systems Quarterly",
       "nameAr": "Management Information Systems Quarterly",
@@ -27189,36 +26411,6 @@
       "allowReader": true
     },
     {
-      "id": "cook-eat-well",
-      "name": "Cook Eat Well",
-      "nameAr": "Cook Eat Well",
-      "homepage": "https://cookeatpaleo.com/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Cook Simply. Eat Healthy. Live Well. Quick and easy shortcut recipes that make healthy meals simple and tasty.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://cookeatpaleo.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.57,
-        "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "books-archives-open-culture",
       "name": "Books Archives - Open Culture",
       "nameAr": "Books Archives - Open Culture",
@@ -27372,36 +26564,6 @@
       "allowReader": true
     },
     {
-      "id": "international-christian-concern",
-      "name": "International Christian Concern",
-      "nameAr": "International Christian Concern",
-      "homepage": "https://persecution.org",
-      "logo": null,
-      "color": "#DC2626",
-      "language": "en",
-      "categories": [
-        "world"
-      ],
-      "region": "global",
-      "description": "Giving hope to persecuted Christians since 1995",
-      "descriptionAr": "أخبار وتقارير دولية.",
-      "feeds": [
-        {
-          "url": "https://www.persecution.org/feed/atom/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.88,
-        "postsPerDay": 1.1,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "design-thinking-blog",
       "name": "Design Thinking Blog",
       "nameAr": "Design Thinking Blog",
@@ -27464,37 +26626,6 @@
       "allowReader": true
     },
     {
-      "id": "pt-think-tank",
-      "name": "PT Think Tank",
-      "nameAr": "PT Think Tank",
-      "homepage": "https://ptthinktank.com",
-      "logo": null,
-      "color": "#D97706",
-      "language": "en",
-      "categories": [
-        "health",
-        "science"
-      ],
-      "region": "global",
-      "description": "Critical observations of health, science, and the physical therapy profession.",
-      "descriptionAr": "أخبار ومقالات في الصحة والطب.",
-      "feeds": [
-        {
-          "url": "https://ptthinktank.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.2,
-        "postsPerDay": 0.0,
-        "hasImages": false,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "asia",
       "name": "Asia",
       "nameAr": "Asia",
@@ -27548,36 +26679,6 @@
       "quality": {
         "score": 0.69,
         "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "baking-a-moment",
-      "name": "Baking A Moment",
-      "nameAr": "Baking A Moment",
-      "homepage": "https://bakingamoment.com/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Simple, scratch-made recipes for treasured memories.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://bakingamoment.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.86,
-        "postsPerDay": 0.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -27732,36 +26833,6 @@
         "postsPerDay": 0.1,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "plays-well-with-butter",
-      "name": "Plays Well With Butter",
-      "nameAr": "Plays Well With Butter",
-      "homepage": "https://playswellwithbutter.com/",
-      "logo": null,
-      "color": "#7C3AED",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Everyday Recipes & Inspired Weeknight Dinner Recipes",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://playswellwithbutter.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.85,
-        "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -28497,37 +27568,6 @@
       "allowReader": true
     },
     {
-      "id": "mbs-commentary",
-      "name": "MBS Commentary",
-      "nameAr": "MBS Commentary",
-      "homepage": "https://www.mortgagenewsdaily.com/topic/mbs",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "business",
-        "opinion"
-      ],
-      "region": "global",
-      "description": "MND is a leading provider of news, commentary and analysis for the housing finance industry, as well as the premier source of MBS and.",
-      "descriptionAr": "أخبار الاقتصاد والأعمال والأسواق.",
-      "feeds": [
-        {
-          "url": "https://www.mortgagenewsdaily.com/channels/mortgage_rates/rss.aspx",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.92,
-        "postsPerDay": 2.3,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "bipin-joshi-net",
       "name": "Bipin Joshi .NET",
       "nameAr": "Bipin Joshi .NET",
@@ -28770,36 +27810,6 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "tiny-urban-kitchen",
-      "name": "Tiny Urban Kitchen",
-      "nameAr": "Tiny Urban Kitchen",
-      "homepage": "https://tinyurbankitchen.com/",
-      "logo": null,
-      "color": "#047857",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Exploring Food from Boston to Hong Kong and Beyond",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/JgleesFoodMusings",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.45,
-        "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": true,
       "allowReader": true
     },
     {
@@ -31394,37 +30404,6 @@
       "allowReader": true
     },
     {
-      "id": "the-nutritionist-reviews",
-      "name": "The Nutritionist Reviews",
-      "nameAr": "The Nutritionist Reviews",
-      "homepage": "https://www.nutritionistreviews.com/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "health",
-        "food"
-      ],
-      "region": "global",
-      "description": "A healthy recipe, nutrition, parenting, food and product review blog by registered dietitian and mom Amanda Hernandez.",
-      "descriptionAr": "أخبار ومقالات في الصحة والطب.",
-      "feeds": [
-        {
-          "url": "https://www.nutritionistreviews.com/feeds/posts/default",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.57,
-        "postsPerDay": 0.0,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "cybersecurity-and-privacy-news",
       "name": "Cybersecurity and Privacy News",
       "nameAr": "Cybersecurity and Privacy News",
@@ -33224,36 +32203,6 @@
       "allowReader": true
     },
     {
-      "id": "recipes-index-half-baked-harvest",
-      "name": "Recipes Index - Half Baked Harvest",
-      "nameAr": "Recipes Index - Half Baked Harvest",
-      "homepage": "https://www.halfbakedharvest.com/category/recipes/",
-      "logo": null,
-      "color": "#9333EA",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Half Baked Harvest Home Page - Tieghan's latest recipes and interests...all on one page!",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://www.halfbakedharvest.com/category/recipes/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.87,
-        "postsPerDay": 0.8,
-        "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "smallcap-asia",
       "name": "SmallCap Asia",
       "nameAr": "SmallCap Asia",
@@ -34016,36 +32965,6 @@
       "allowReader": true
     },
     {
-      "id": "spanish-word-of-the-day-123teachme-com",
-      "name": "Spanish Word of the Day (123TeachMe.com)",
-      "nameAr": "Spanish Word of the Day (123TeachMe.com)",
-      "homepage": "https://www.123TeachMe.com/spanish_feeds/word_of_the_day/rss",
-      "logo": null,
-      "color": "#059669",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Spanish Word of the Day (123TeachMe.com)",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/spanish_word_daily",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.6,
-        "postsPerDay": 0.1,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "the-africa-report-african-politics-and-business-news",
       "name": "The Africa Report – African politics and business news",
       "nameAr": "The Africa Report – African politics and business news",
@@ -34132,66 +33051,6 @@
         "score": 0.57,
         "postsPerDay": 0.0,
         "hasImages": true,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "sous-titres-eu-s-ries",
-      "name": "Sous-titres.eu (Séries)",
-      "nameAr": "Sous-titres.eu (Séries)",
-      "homepage": "https://www.sous-titres.eu/",
-      "logo": null,
-      "color": "#15803D",
-      "language": "en",
-      "categories": [
-        "football"
-      ],
-      "region": "eu",
-      "description": "Flux des derniers sous-titres sur Sous-titres.eu",
-      "descriptionAr": "أخبار وتقارير كرة القدم.",
-      "feeds": [
-        {
-          "url": "https://www.sous-titres.eu/series.xml",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.75,
-        "postsPerDay": 6.5,
-        "hasImages": false,
-        "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "spanish-verb-of-the-day-123teachme-com",
-      "name": "Spanish Verb of the Day (123TeachMe.com)",
-      "nameAr": "Spanish Verb of the Day (123TeachMe.com)",
-      "homepage": "https://www.123TeachMe.com/spanish_feeds/verb_of_the_day/rss",
-      "logo": null,
-      "color": "#D97706",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Spanish Verb of the Day (123TeachMe.com)",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://feeds.feedburner.com/spanish_verb_daily",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.6,
-        "postsPerDay": 0.1,
-        "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
       },
@@ -34622,66 +33481,6 @@
       "allowReader": true
     },
     {
-      "id": "recipes",
-      "name": "Recipes",
-      "nameAr": "Recipes",
-      "homepage": "https://eatchofood.com/blog/",
-      "logo": null,
-      "color": "#1D4ED8",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "A sunny and beautiful food blog full of colorful recipes and stories inspired by my Chinese heritage, humble midwestern upbringing, and.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://eatchofood.com/blog?format=RSS",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.45,
-        "postsPerDay": 0.0,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": true,
-      "allowReader": true
-    },
-    {
-      "id": "cooking-on-the-weekends",
-      "name": "Cooking On The Weekends",
-      "nameAr": "Cooking On The Weekends",
-      "homepage": "https://cookingontheweekends.com/",
-      "logo": null,
-      "color": "#C2410C",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Featured Categories Browse Recipe Index → Valentine's Day Recipes Browse VALENTINE'S DAY Recipes → Latest Recipes Browse All Recipes →.",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://cookingontheweekends.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.69,
-        "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": true,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
       "id": "security-investigation",
       "name": "Security Investigation",
       "nameAr": "Security Investigation",
@@ -35101,36 +33900,6 @@
         "postsPerDay": 0.0,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-05"
-      },
-      "hidden": false,
-      "allowReader": true
-    },
-    {
-      "id": "recipes-for-keeps-bri-mckoy",
-      "name": "Recipes For Keeps | Bri McKoy",
-      "nameAr": "Recipes For Keeps | Bri McKoy",
-      "homepage": "https://brimckoy.com",
-      "logo": null,
-      "color": "#0891B2",
-      "language": "en",
-      "categories": [
-        "food"
-      ],
-      "region": "global",
-      "description": "Stories + Recipes for the Everyday Table",
-      "descriptionAr": "وصفات ومقالات في الطعام والطبخ.",
-      "feeds": [
-        {
-          "url": "https://oursavorylife.com/feed/",
-          "section": "All"
-        }
-      ],
-      "quality": {
-        "score": 0.85,
-        "postsPerDay": 0.1,
-        "hasImages": true,
-        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
