@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-05T19:11:23Z",
+  "version": 17,
+  "updatedAt": "2026-12-05T19:15:11Z",
   "categories": [
     {
       "id": "egypt",
@@ -116,7 +116,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "bbc-arabic",
@@ -148,7 +151,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "bbc-sport-football",
@@ -178,7 +184,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "guardian",
@@ -233,7 +242,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "aljazeera-en",
@@ -339,7 +351,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "nyt",
@@ -398,7 +413,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "dw-en",
@@ -705,7 +723,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "alarabiya",
@@ -853,7 +874,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "middleeast"
+      ]
     },
     {
       "id": "the-national",
@@ -962,7 +986,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "daily-news-egypt",
@@ -993,7 +1020,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "mada-en",
@@ -1024,7 +1054,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "mada-ar",
@@ -1055,7 +1088,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "egyptian-streets",
@@ -1086,7 +1122,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "egypt-today",
@@ -1228,7 +1267,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "shorouk",
@@ -1258,7 +1300,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "egypt"
+      ]
     },
     {
       "id": "almanassa",
@@ -1363,7 +1408,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "almal",
@@ -1419,7 +1467,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "ars-technica",
@@ -1450,7 +1501,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "techcrunch",
@@ -1481,7 +1535,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "wired",
@@ -1513,7 +1570,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "engadget",
@@ -1574,7 +1634,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "hacker-news",
@@ -1814,7 +1877,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "toms-hardware",
@@ -2054,7 +2120,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "arabhardware",
@@ -2084,7 +2153,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "tech-wd",
@@ -2114,7 +2186,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "arageek",
@@ -2146,7 +2221,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "unlimit-tech",
@@ -2303,7 +2381,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "ft",
@@ -2333,7 +2414,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "yahoo-finance",
@@ -2418,7 +2502,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "hbr",
@@ -2497,7 +2584,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "cnbc-arabia",
@@ -2581,7 +2671,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "kingfut",
@@ -2740,7 +2833,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "btolat",
@@ -2826,7 +2922,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "harvard-health",
@@ -2934,7 +3033,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "sciencedaily",
@@ -3025,7 +3127,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "nature",
@@ -3055,7 +3160,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "phys-org",
@@ -3085,7 +3193,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "quanta",
@@ -3115,7 +3226,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "space-com",
@@ -3145,7 +3259,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "space"
+      ]
     },
     {
       "id": "live-science",
@@ -3206,7 +3323,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "esa",
@@ -3261,7 +3381,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "new-yorker",
@@ -3292,7 +3415,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "aeon",
@@ -3323,7 +3449,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "open-culture",
@@ -3353,7 +3482,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "hyperallergic",
@@ -3409,7 +3541,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "middleeast"
+      ]
     },
     {
       "id": "alquds-alarabi",
@@ -3502,7 +3637,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "food"
+      ]
     },
     {
       "id": "atyab-tabkha",
@@ -4074,7 +4212,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "global-voices-ar",
@@ -4105,7 +4246,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "the-conversation",
@@ -4136,7 +4280,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "vox",
@@ -4197,7 +4344,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "pbs",
@@ -4281,7 +4431,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "times-of-india",
@@ -4456,7 +4609,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "platformer",
@@ -4486,7 +4642,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "stratechery",
@@ -4547,7 +4706,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "bleepingcomputer",
@@ -4577,7 +4739,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "krebs",
@@ -4607,7 +4772,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "tech"
+      ]
     },
     {
       "id": "github-blog",
@@ -4758,7 +4926,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "universe-today",
@@ -4788,7 +4959,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "space"
+      ]
     },
     {
       "id": "spacenews",
@@ -4819,7 +4993,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "space"
+      ]
     },
     {
       "id": "nautilus",
@@ -4850,7 +5027,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "mental-floss",
@@ -4910,7 +5090,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "football-italia",
@@ -4970,7 +5153,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "business-insider-2",
@@ -5729,7 +5915,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "opinion"
+      ]
     },
     {
       "id": "world-news-the-guardian",
@@ -5759,7 +5948,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "nyt-world-news",
@@ -5790,7 +5982,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "nikkei-asia",
@@ -6064,7 +6259,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "world-news-latest-international-news-updates",
@@ -6095,7 +6293,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "raspberry-pi-foundation",
@@ -6401,7 +6602,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "apple-ars-technica",
@@ -6857,7 +7061,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "wsj-com-markets",
@@ -9167,7 +9374,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "health-it-coverage-medcity-news",
@@ -10079,7 +10289,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "stock-market-news",
@@ -10353,7 +10566,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "open-electronics",
@@ -10535,7 +10751,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "spaceflight-now",
@@ -10566,7 +10785,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "space"
+      ]
     },
     {
       "id": "africa-is-a-country",
@@ -10651,7 +10873,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.88,
         "postsPerDay": 0.9,
         "hasImages": true,
         "fullText": true,
@@ -10809,7 +11031,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "opinion"
+      ]
     },
     {
       "id": "the-finance-buff",
@@ -10869,7 +11094,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "onc-blog",
@@ -11023,7 +11251,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "food"
+      ]
     },
     {
       "id": "rapid7-cybersecurity-blog",
@@ -11083,7 +11314,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "this-day-in-history-archive-history",
@@ -12120,7 +12354,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "opinion"
+      ]
     },
     {
       "id": "global-ag-tech-initiative",
@@ -12515,7 +12752,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "emergency-medicine-journal-current-issue",
@@ -12880,7 +13120,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "latest-linux-kernel-versions",
@@ -13213,7 +13456,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "linux-magazine-full-feed",
@@ -13700,7 +13946,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "cnn-arabic-rss-feed",
@@ -14159,7 +14408,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "steven-landsburg",
@@ -17352,7 +17604,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "liberation-news",
@@ -18659,7 +18914,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "unofficial-networks",
@@ -20056,7 +20314,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "articles-by-tommaso-dorigo",
@@ -21610,7 +21871,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "teachercast-educational-network",
@@ -22300,14 +22564,17 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "culture"
+      ]
     },
     {
       "id": "international-psychoanalysis",
@@ -25015,7 +25282,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "food"
+      ]
     },
     {
       "id": "management-3-0-blog",
@@ -25347,7 +25617,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "ieee-robotics-automation-magazine-new-toc",
@@ -28970,7 +29243,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "world"
+      ]
     },
     {
       "id": "jama-network-open-new-online",
@@ -29001,7 +29277,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "the-travelin-librarian",
@@ -30132,7 +30411,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "public-health-agency-of-canada-updates",
@@ -30193,7 +30475,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "health"
+      ]
     },
     {
       "id": "international-mining",
@@ -32389,7 +32674,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "space"
+      ]
     },
     {
       "id": "travel-on-point-s",
@@ -32999,7 +33287,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "business"
+      ]
     },
     {
       "id": "data-science-radar",
@@ -33091,7 +33382,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "football"
+      ]
     },
     {
       "id": "health-rising",
@@ -33363,7 +33657,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "food"
+      ]
     },
     {
       "id": "artificial-intelligence-made-simple",
@@ -34185,7 +34482,10 @@
         "lastOk": "2026-12-05"
       },
       "hidden": false,
-      "allowReader": true
+      "allowReader": true,
+      "promotedIn": [
+        "science"
+      ]
     },
     {
       "id": "eanlibya-ar",
