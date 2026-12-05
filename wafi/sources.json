@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-05T16:17:59Z",
+  "version": 11,
+  "updatedAt": "2026-12-05T16:37:43Z",
   "categories": [
     {
       "id": "egypt",
@@ -110,7 +110,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 18.5,
+        "postsPerDay": 16.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -171,8 +171,8 @@
         }
       ],
       "quality": {
-        "score": 0.87,
-        "postsPerDay": 0.6,
+        "score": 0.86,
+        "postsPerDay": 0.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -227,7 +227,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 13.0,
+        "postsPerDay": 12.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -258,7 +258,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 76.7,
+        "postsPerDay": 99.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -289,7 +289,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 262.5,
+        "postsPerDay": 213.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -333,7 +333,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 23.6,
+        "postsPerDay": 30.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -392,7 +392,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 53.8,
+        "postsPerDay": 51.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -424,7 +424,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 5.2,
+        "postsPerDay": 5.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -486,7 +486,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 31.9,
+        "postsPerDay": 134.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -517,7 +517,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 36.2,
+        "postsPerDay": 33.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -547,7 +547,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 49.6,
+        "postsPerDay": 46.0,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -577,7 +577,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 47.0,
+        "postsPerDay": 42.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -611,7 +611,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 8.2,
+        "postsPerDay": 7.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -641,7 +641,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 61.1,
+        "postsPerDay": 54.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -699,7 +699,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 96.5,
+        "postsPerDay": 86.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -756,7 +756,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 170.3,
+        "postsPerDay": 170.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -787,7 +787,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 69.6,
+        "postsPerDay": 64.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -816,9 +816,9 @@
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 42.2,
-        "hasImages": false,
+        "score": 1.0,
+        "postsPerDay": 47.0,
+        "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
@@ -847,7 +847,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 27.0,
+        "postsPerDay": 22.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -878,7 +878,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 49.2,
+        "postsPerDay": 39.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -955,9 +955,9 @@
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 158.4,
-        "hasImages": false,
+        "score": 1.0,
+        "postsPerDay": 53.3,
+        "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
@@ -986,7 +986,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.84,
         "postsPerDay": 11.3,
         "hasImages": true,
         "fullText": true,
@@ -1401,9 +1401,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.7,
+        "postsPerDay": 10.7,
         "hasImages": true,
-        "fullText": false,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -1432,7 +1432,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 17.8,
+        "postsPerDay": 12.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1463,7 +1463,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 17.3,
+        "postsPerDay": 11.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1495,7 +1495,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 18.9,
+        "postsPerDay": 19.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1525,7 +1525,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 13.7,
+        "postsPerDay": 20.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1586,7 +1586,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 28.4,
+        "postsPerDay": 46.8,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1646,7 +1646,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 27.8,
+        "postsPerDay": 24.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1676,7 +1676,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.5,
+        "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1706,7 +1706,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 35.8,
+        "postsPerDay": 35.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1736,7 +1736,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 35.6,
+        "postsPerDay": 9.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1826,7 +1826,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 13.1,
+        "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -1886,7 +1886,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 16.0,
+        "postsPerDay": 14.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1916,7 +1916,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 19.2,
+        "postsPerDay": 60.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -1946,7 +1946,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 46.1,
+        "postsPerDay": 25.0,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2036,7 +2036,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 12.3,
+        "postsPerDay": 6.6,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2095,8 +2095,8 @@
         }
       ],
       "quality": {
-        "score": 0.97,
-        "postsPerDay": 4.0,
+        "score": 0.99,
+        "postsPerDay": 4.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2182,7 +2182,7 @@
         }
       ],
       "quality": {
-        "score": 0.66,
+        "score": 0.5,
         "postsPerDay": 2.0,
         "hasImages": false,
         "fullText": true,
@@ -2213,7 +2213,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 25.6,
+        "postsPerDay": 28.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2243,7 +2243,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 52.0,
+        "postsPerDay": 73.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2278,7 +2278,7 @@
         }
       ],
       "quality": {
-        "score": 0.65,
+        "score": 0.48,
         "postsPerDay": 1.5,
         "hasImages": false,
         "fullText": false,
@@ -2309,7 +2309,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 17.2,
+        "postsPerDay": 11.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2364,7 +2364,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 31.9,
+        "postsPerDay": 67.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -2394,7 +2394,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 80.0,
+        "postsPerDay": 79.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -2556,8 +2556,8 @@
         }
       ],
       "quality": {
-        "score": 1.0,
-        "postsPerDay": 10.0,
+        "score": 0.85,
+        "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -2903,7 +2903,7 @@
         }
       ],
       "quality": null,
-      "hidden": false,
+      "hidden": true,
       "allowReader": true
     },
     {
@@ -3043,7 +3043,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 25.0,
+        "postsPerDay": 18.8,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3073,7 +3073,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 48.0,
+        "postsPerDay": 36.3,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3133,7 +3133,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.4,
+        "postsPerDay": 10.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -3163,7 +3163,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 5.0,
+        "postsPerDay": 5.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -3249,7 +3249,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 21.0,
+        "postsPerDay": 20.9,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -3429,7 +3429,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 90.9,
+        "postsPerDay": 56.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3460,7 +3460,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 113.5,
+        "postsPerDay": 187.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3545,7 +3545,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 38.3,
+        "postsPerDay": 37.3,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3662,7 +3662,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 115.2,
+        "postsPerDay": 108.7,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -3855,7 +3855,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 12.5,
+        "postsPerDay": 10.5,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -3885,7 +3885,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 170.2,
+        "postsPerDay": 215.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3916,7 +3916,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 121.2,
+        "postsPerDay": 161.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -3947,7 +3947,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 74.4,
+        "postsPerDay": 138.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4031,7 +4031,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 7.5,
+        "postsPerDay": 6.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4215,7 +4215,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 88.1,
+        "postsPerDay": 25.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4269,7 +4269,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 69.8,
+        "postsPerDay": 44.3,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4299,7 +4299,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 41.5,
+        "postsPerDay": 129.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4329,7 +4329,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 56.8,
+        "postsPerDay": 57.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4413,7 +4413,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 25.4,
+        "postsPerDay": 23.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4565,7 +4565,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 13.5,
+        "postsPerDay": 8.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4684,7 +4684,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": true,
@@ -4838,7 +4838,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.6,
+        "postsPerDay": 5.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4898,7 +4898,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 12.7,
+        "postsPerDay": 12.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -4928,7 +4928,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 25.2,
+        "postsPerDay": 89.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -4989,7 +4989,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 51.3,
+        "postsPerDay": 48.8,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -5109,7 +5109,7 @@
         }
       ],
       "quality": {
-        "score": 0.63,
+        "score": 0.47,
         "postsPerDay": 1.0,
         "hasImages": false,
         "fullText": false,
@@ -5140,7 +5140,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 8.1,
+        "postsPerDay": 8.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -5201,7 +5201,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 25.0,
+        "postsPerDay": 18.8,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -5231,7 +5231,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.3,
+        "postsPerDay": 10.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -5354,7 +5354,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.4,
+        "postsPerDay": 10.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -5384,7 +5384,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 8.7,
+        "postsPerDay": 6.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -5474,7 +5474,7 @@
       ],
       "quality": {
         "score": 0.99,
-        "postsPerDay": 4.8,
+        "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -5625,7 +5625,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.7,
+        "postsPerDay": 7.4,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -5747,7 +5747,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 6.8,
+        "postsPerDay": 6.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -5778,7 +5778,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 16.7,
+        "postsPerDay": 16.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -6083,7 +6083,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 26.6,
+        "postsPerDay": 29.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -6205,7 +6205,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 43.6,
+        "postsPerDay": 41.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -6478,8 +6478,8 @@
         }
       ],
       "quality": {
-        "score": 0.98,
-        "postsPerDay": 4.2,
+        "score": 0.97,
+        "postsPerDay": 4.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -6509,7 +6509,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 13.1,
+        "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -6539,7 +6539,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": true,
@@ -6569,7 +6569,7 @@
         }
       ],
       "quality": {
-        "score": 0.61,
+        "score": 0.46,
         "postsPerDay": 0.5,
         "hasImages": false,
         "fullText": false,
@@ -7087,7 +7087,7 @@
       ],
       "quality": {
         "score": 0.91,
-        "postsPerDay": 2.0,
+        "postsPerDay": 1.9,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -7147,7 +7147,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 29.4,
+        "postsPerDay": 61.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -7178,7 +7178,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.0,
+        "postsPerDay": 8.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -7300,13 +7300,13 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.0,
         "postsPerDay": 52.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
       },
-      "hidden": false,
+      "hidden": true,
       "allowReader": true
     },
     {
@@ -7332,7 +7332,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.1,
+        "postsPerDay": 10.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -7362,7 +7362,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 36.1,
+        "postsPerDay": 33.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -7483,7 +7483,7 @@
         }
       ],
       "quality": {
-        "score": 0.62,
+        "score": 0.46,
         "postsPerDay": 0.7,
         "hasImages": false,
         "fullText": false,
@@ -7664,7 +7664,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 26.5,
+        "postsPerDay": 17.4,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -7876,7 +7876,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 31.9,
+        "postsPerDay": 134.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -8301,7 +8301,7 @@
         }
       ],
       "quality": {
-        "score": 0.61,
+        "score": 0.45,
         "postsPerDay": 0.3,
         "hasImages": false,
         "fullText": false,
@@ -8425,7 +8425,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 39.1,
+        "postsPerDay": 40.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -8608,7 +8608,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 4.9,
+        "postsPerDay": 5.0,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -8638,10 +8638,10 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 22.1,
+        "postsPerDay": 29.4,
         "hasImages": true,
         "fullText": false,
-        "lastOk": "2026-12-04"
+        "lastOk": "2026-12-05"
       },
       "hidden": false,
       "allowReader": true
@@ -8698,7 +8698,7 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.57,
         "postsPerDay": 0.0,
         "hasImages": true,
         "fullText": false,
@@ -8729,7 +8729,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 27.0,
+        "postsPerDay": 22.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -8759,7 +8759,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 14.1,
+        "postsPerDay": 11.5,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -8820,7 +8820,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": true,
@@ -8941,7 +8941,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 16.8,
+        "postsPerDay": 27.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -8971,7 +8971,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 25.5,
+        "postsPerDay": 23.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -9488,7 +9488,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.4,
         "hasImages": true,
         "fullText": true,
@@ -9732,7 +9732,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 37.5,
+        "postsPerDay": 25.9,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -9854,7 +9854,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 8.5,
+        "postsPerDay": 9.4,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -10097,7 +10097,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 26.7,
+        "postsPerDay": 62.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -10158,7 +10158,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 5.0,
+        "postsPerDay": 5.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -10250,7 +10250,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 78.8,
+        "postsPerDay": 31.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -10280,7 +10280,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 21.9,
+        "postsPerDay": 20.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -10370,8 +10370,8 @@
         }
       ],
       "quality": {
-        "score": 0.96,
-        "postsPerDay": 3.7,
+        "score": 0.99,
+        "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -10675,8 +10675,8 @@
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 5.6,
+        "score": 0.47,
+        "postsPerDay": 5.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -10979,8 +10979,8 @@
         }
       ],
       "quality": {
-        "score": 0.91,
-        "postsPerDay": 2.0,
+        "score": 0.94,
+        "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -11071,7 +11071,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 13.6,
+        "postsPerDay": 33.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -11284,7 +11284,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.1,
+        "postsPerDay": 15.9,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -11559,7 +11559,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 7.5,
+        "postsPerDay": 7.8,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -11650,7 +11650,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 8.4,
+        "postsPerDay": 8.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -11742,7 +11742,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 130.6,
+        "postsPerDay": 135.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -11833,7 +11833,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 28.4,
+        "postsPerDay": 25.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -12291,7 +12291,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 41.5,
+        "postsPerDay": 33.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -12563,7 +12563,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 13.8,
+        "postsPerDay": 15.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -12594,7 +12594,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 13.0,
+        "postsPerDay": 11.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -12624,13 +12624,13 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.0,
         "postsPerDay": 3.1,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
-      "hidden": false,
+      "hidden": true,
       "allowReader": true
     },
     {
@@ -12745,10 +12745,10 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 7.6,
+        "postsPerDay": 7.5,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-04"
+        "lastOk": "2026-12-05"
       },
       "hidden": false,
       "allowReader": true
@@ -12837,7 +12837,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 27.5,
+        "postsPerDay": 26.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -13534,7 +13534,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 8.4,
+        "postsPerDay": 8.5,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -13594,7 +13594,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.69,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
@@ -13719,7 +13719,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 96.6,
+        "postsPerDay": 86.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -14086,7 +14086,7 @@
       ],
       "quality": {
         "score": 0.86,
-        "postsPerDay": 0.4,
+        "postsPerDay": 0.5,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -14268,7 +14268,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 8.6,
+        "postsPerDay": 8.4,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -14298,8 +14298,8 @@
         }
       ],
       "quality": {
-        "score": 0.93,
-        "postsPerDay": 2.7,
+        "score": 0.94,
+        "postsPerDay": 3.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -14390,8 +14390,8 @@
         }
       ],
       "quality": {
-        "score": 0.64,
-        "postsPerDay": 1.2,
+        "score": 0.52,
+        "postsPerDay": 2.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -14421,7 +14421,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 31.9,
+        "postsPerDay": 29.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -14756,7 +14756,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 37.3,
+        "postsPerDay": 10.0,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -14908,10 +14908,10 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 5.1,
+        "postsPerDay": 6.7,
         "hasImages": false,
         "fullText": false,
-        "lastOk": "2026-12-04"
+        "lastOk": "2026-12-05"
       },
       "hidden": false,
       "allowReader": true
@@ -15210,9 +15210,9 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 134.2,
+        "postsPerDay": 159.9,
         "hasImages": false,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -15332,7 +15332,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 34.1,
+        "postsPerDay": 33.3,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -15362,7 +15362,7 @@
       ],
       "quality": {
         "score": 0.94,
-        "postsPerDay": 2.9,
+        "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -15392,7 +15392,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 25.2,
+        "postsPerDay": 89.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -15636,9 +15636,9 @@
         }
       ],
       "quality": {
-        "score": 1.0,
-        "postsPerDay": 7.1,
-        "hasImages": true,
+        "score": 0.75,
+        "postsPerDay": 5.6,
+        "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
@@ -15667,7 +15667,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.86,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -16032,7 +16032,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.7,
+        "postsPerDay": 11.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -16305,7 +16305,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 224.6,
+        "postsPerDay": 81.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -16762,7 +16762,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 12.6,
+        "postsPerDay": 7.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -17039,7 +17039,7 @@
         "postsPerDay": 0.8,
         "hasImages": true,
         "fullText": true,
-        "lastOk": "2026-12-04"
+        "lastOk": "2026-12-05"
       },
       "hidden": false,
       "allowReader": true
@@ -17155,7 +17155,7 @@
         }
       ],
       "quality": {
-        "score": 0.62,
+        "score": 0.46,
         "postsPerDay": 0.6,
         "hasImages": false,
         "fullText": false,
@@ -17340,7 +17340,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 20.1,
+        "postsPerDay": 5.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -17492,7 +17492,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 37.5,
+        "postsPerDay": 26.3,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -17885,7 +17885,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": false,
@@ -17947,7 +17947,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -18099,7 +18099,7 @@
         }
       ],
       "quality": {
-        "score": 0.61,
+        "score": 0.45,
         "postsPerDay": 0.2,
         "hasImages": false,
         "fullText": false,
@@ -18434,7 +18434,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 29.9,
+        "postsPerDay": 29.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -18677,7 +18677,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 17.0,
+        "postsPerDay": 17.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -18738,7 +18738,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.0,
+        "postsPerDay": 9.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -18949,7 +18949,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.84,
         "postsPerDay": 15.1,
         "hasImages": true,
         "fullText": false,
@@ -18979,7 +18979,7 @@
         }
       ],
       "quality": {
-        "score": 0.71,
+        "score": 0.86,
         "postsPerDay": 0.5,
         "hasImages": true,
         "fullText": true,
@@ -19009,7 +19009,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.59,
         "postsPerDay": 7.8,
         "hasImages": false,
         "fullText": false,
@@ -19100,8 +19100,8 @@
         }
       ],
       "quality": {
-        "score": 0.86,
-        "postsPerDay": 0.5,
+        "score": 0.87,
+        "postsPerDay": 0.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -19558,7 +19558,7 @@
       ],
       "quality": {
         "score": 0.89,
-        "postsPerDay": 1.4,
+        "postsPerDay": 1.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -19589,7 +19589,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 22.2,
+        "postsPerDay": 25.9,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -19681,7 +19681,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.1,
+        "postsPerDay": 6.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -19922,7 +19922,7 @@
         }
       ],
       "quality": {
-        "score": 0.87,
+        "score": 0.71,
         "postsPerDay": 0.7,
         "hasImages": true,
         "fullText": false,
@@ -20019,7 +20019,7 @@
         "fullText": false,
         "lastOk": "2026-12-05"
       },
-      "hidden": false,
+      "hidden": true,
       "allowReader": true
     },
     {
@@ -20286,7 +20286,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 7.8,
+        "postsPerDay": 7.5,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -20377,7 +20377,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.0,
+        "postsPerDay": 9.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -20561,7 +20561,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 25.9,
+        "postsPerDay": 24.0,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -21204,7 +21204,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.4,
+        "postsPerDay": 9.3,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -21447,7 +21447,7 @@
       ],
       "quality": {
         "score": 0.88,
-        "postsPerDay": 1.0,
+        "postsPerDay": 1.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -21478,7 +21478,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 23.6,
+        "postsPerDay": 23.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -22053,7 +22053,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 240.0,
+        "postsPerDay": 168.1,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -22174,7 +22174,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.9,
+        "postsPerDay": 13.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -22265,7 +22265,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 167.1,
+        "postsPerDay": 88.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -22874,7 +22874,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": false,
@@ -23118,7 +23118,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 10.5,
+        "postsPerDay": 10.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -23421,8 +23421,8 @@
         }
       ],
       "quality": {
-        "score": 1.0,
-        "postsPerDay": 17.1,
+        "score": 0.96,
+        "postsPerDay": 3.8,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -23663,7 +23663,7 @@
         }
       ],
       "quality": {
-        "score": 0.44,
+        "score": 0.6,
         "postsPerDay": 0.0,
         "hasImages": false,
         "fullText": false,
@@ -23695,9 +23695,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 18.2,
+        "postsPerDay": 9.8,
         "hasImages": true,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -23725,8 +23725,8 @@
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 96.0,
+        "score": 0.73,
+        "postsPerDay": 4.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -23786,7 +23786,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 24.2,
+        "postsPerDay": 27.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -24211,8 +24211,8 @@
         }
       ],
       "quality": {
-        "score": 0.94,
-        "postsPerDay": 2.9,
+        "score": 1.0,
+        "postsPerDay": 5.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -24334,7 +24334,7 @@
         }
       ],
       "quality": {
-        "score": 0.57,
+        "score": 0.45,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -24547,7 +24547,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.69,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -24700,7 +24700,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 60.4,
+        "postsPerDay": 49.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -26096,7 +26096,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 85.4,
+        "postsPerDay": 244.0,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -26493,7 +26493,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 16.6,
+        "postsPerDay": 16.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -26586,7 +26586,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.6,
+        "postsPerDay": 11.7,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -27012,7 +27012,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 6.2,
+        "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -27254,7 +27254,7 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.57,
         "postsPerDay": 0.0,
         "hasImages": true,
         "fullText": true,
@@ -27558,7 +27558,7 @@
         }
       ],
       "quality": {
-        "score": 0.45,
+        "score": 0.61,
         "postsPerDay": 0.3,
         "hasImages": false,
         "fullText": false,
@@ -27680,7 +27680,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.69,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -27803,8 +27803,8 @@
         }
       ],
       "quality": {
-        "score": 0.73,
-        "postsPerDay": 4.4,
+        "score": 0.75,
+        "postsPerDay": 4.9,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -28199,7 +28199,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 6.0,
+        "postsPerDay": 5.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -28259,8 +28259,8 @@
         }
       ],
       "quality": {
-        "score": 0.88,
-        "postsPerDay": 1.1,
+        "score": 0.89,
+        "postsPerDay": 1.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -28351,7 +28351,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 7.4,
+        "postsPerDay": 6.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -28412,7 +28412,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 70.5,
+        "postsPerDay": 50.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -28776,7 +28776,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 21.1,
+        "postsPerDay": 94.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -30181,7 +30181,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.5,
+        "postsPerDay": 7.7,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -30271,7 +30271,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.7,
         "postsPerDay": 0.4,
         "hasImages": true,
         "fullText": true,
@@ -30577,7 +30577,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 5.3,
+        "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -30668,7 +30668,7 @@
         }
       ],
       "quality": {
-        "score": 0.6,
+        "score": 0.44,
         "postsPerDay": 0.1,
         "hasImages": false,
         "fullText": false,
@@ -30914,7 +30914,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 6.3,
+        "postsPerDay": 6.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -31066,10 +31066,10 @@
         }
       ],
       "quality": {
-        "score": 0.63,
-        "postsPerDay": 2.0,
+        "score": 0.88,
+        "postsPerDay": 1.1,
         "hasImages": true,
-        "fullText": false,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -31309,7 +31309,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 15.0,
+        "postsPerDay": 48.0,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -31339,7 +31339,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 9.4,
+        "postsPerDay": 10.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -31492,7 +31492,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 52.7,
+        "postsPerDay": 88.7,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -31554,7 +31554,7 @@
       ],
       "quality": {
         "score": 0.95,
-        "postsPerDay": 3.4,
+        "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -31829,7 +31829,7 @@
         }
       ],
       "quality": {
-        "score": 0.62,
+        "score": 0.46,
         "postsPerDay": 0.8,
         "hasImages": false,
         "fullText": false,
@@ -32376,8 +32376,8 @@
         }
       ],
       "quality": {
-        "score": 0.71,
-        "postsPerDay": 3.6,
+        "score": 0.74,
+        "postsPerDay": 4.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -32406,8 +32406,8 @@
         }
       ],
       "quality": {
-        "score": 0.99,
-        "postsPerDay": 4.8,
+        "score": 1.0,
+        "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -32652,7 +32652,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 12.3,
+        "postsPerDay": 16.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -32773,7 +32773,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.69,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -32835,7 +32835,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 33.7,
+        "postsPerDay": 23.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -33051,7 +33051,7 @@
         "score": 0.57,
         "postsPerDay": 0.0,
         "hasImages": true,
-        "fullText": false,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -33321,7 +33321,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 20.4,
+        "postsPerDay": 23.1,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -33834,7 +33834,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.59,
         "postsPerDay": 11.2,
         "hasImages": false,
         "fullText": false,
@@ -33957,7 +33957,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 57.2,
+        "postsPerDay": 194.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -33988,7 +33988,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 216.0,
+        "postsPerDay": 77.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34018,7 +34018,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 260.6,
+        "postsPerDay": 129.9,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -34049,7 +34049,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 12.1,
+        "postsPerDay": 13.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34111,7 +34111,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 55.6,
+        "postsPerDay": 142.3,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34234,7 +34234,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 74.3,
+        "postsPerDay": 73.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -34325,7 +34325,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 31.4,
+        "postsPerDay": 129.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34355,9 +34355,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 54.5,
+        "postsPerDay": 54.9,
         "hasImages": true,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -34384,13 +34384,13 @@
         }
       ],
       "quality": {
-        "score": 0.45,
+        "score": 0.6,
         "postsPerDay": 0.0,
-        "hasImages": true,
+        "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
       },
-      "hidden": true,
+      "hidden": false,
       "allowReader": true
     },
     {
@@ -34415,7 +34415,7 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.57,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
@@ -34477,9 +34477,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 161.8,
+        "postsPerDay": 88.9,
         "hasImages": true,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -34507,7 +34507,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 34.1,
+        "postsPerDay": 97.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -34537,7 +34537,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 6.0,
+        "postsPerDay": 5.8,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34567,7 +34567,7 @@
       ],
       "quality": {
         "score": 0.86,
-        "postsPerDay": 0.5,
+        "postsPerDay": 0.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34597,9 +34597,9 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 51.2,
+        "postsPerDay": 44.4,
         "hasImages": false,
-        "fullText": false,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -34659,7 +34659,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 41.4,
+        "postsPerDay": 68.9,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34901,7 +34901,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 318.8,
+        "postsPerDay": 353.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -34992,10 +34992,10 @@
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 21.3,
-        "hasImages": false,
-        "fullText": false,
+        "score": 1.0,
+        "postsPerDay": 67.3,
+        "hasImages": true,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -35084,7 +35084,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 16.3,
+        "postsPerDay": 35.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35144,9 +35144,9 @@
         }
       ],
       "quality": {
-        "score": 1.0,
-        "postsPerDay": 17.2,
-        "hasImages": true,
+        "score": 0.75,
+        "postsPerDay": 63.7,
+        "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
       },
@@ -35205,7 +35205,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 21.6,
+        "postsPerDay": 24.0,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -35295,7 +35295,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.75,
         "postsPerDay": 2.0,
         "hasImages": true,
         "fullText": true,
@@ -35326,7 +35326,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 116.6,
+        "postsPerDay": 55.7,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -35356,9 +35356,9 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 186.0,
+        "postsPerDay": 8.0,
         "hasImages": false,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -35386,7 +35386,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.4,
+        "postsPerDay": 37.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35568,7 +35568,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 9.7,
+        "postsPerDay": 5.7,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -35598,7 +35598,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 23.0,
+        "postsPerDay": 36.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35628,7 +35628,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 169.0,
+        "postsPerDay": 38.7,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35658,7 +35658,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 12.3,
+        "postsPerDay": 43.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35718,7 +35718,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 7.3,
+        "postsPerDay": 5.4,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35808,7 +35808,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 6.6,
+        "postsPerDay": 8.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -35838,7 +35838,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 15.7,
+        "postsPerDay": 18.2,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -35868,9 +35868,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 22.7,
+        "postsPerDay": 100.9,
         "hasImages": true,
-        "fullText": true,
+        "fullText": false,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -35897,7 +35897,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.59,
         "postsPerDay": 240.0,
         "hasImages": false,
         "fullText": true,
@@ -35928,7 +35928,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 150.8,
+        "postsPerDay": 117.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -36018,9 +36018,9 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 91.7,
+        "postsPerDay": 240.0,
         "hasImages": true,
-        "fullText": false,
+        "fullText": true,
         "lastOk": "2026-12-05"
       },
       "hidden": false,
@@ -36108,7 +36108,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 5.3,
+        "postsPerDay": 6.3,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-05"
@@ -36261,7 +36261,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 33.8,
+        "postsPerDay": 73.8,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -36321,7 +36321,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 32.7,
+        "postsPerDay": 71.3,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -36381,7 +36381,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 391.3,
+        "postsPerDay": 214.3,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -36441,7 +36441,7 @@
       ],
       "quality": {
         "score": 0.75,
-        "postsPerDay": 11.8,
+        "postsPerDay": 14.5,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-05"
@@ -36470,8 +36470,8 @@
         }
       ],
       "quality": {
-        "score": 0.73,
-        "postsPerDay": 4.4,
+        "score": 0.71,
+        "postsPerDay": 3.7,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-05"
