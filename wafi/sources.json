@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-05T19:04:11Z",
+  "version": 16,
+  "updatedAt": "2026-12-05T19:11:23Z",
   "categories": [
     {
       "id": "egypt",
@@ -141,7 +141,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.98,
         "postsPerDay": 0.0,
         "hasImages": true,
         "fullText": false,
@@ -171,7 +171,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.99,
         "postsPerDay": 0.5,
         "hasImages": true,
         "fullText": false,
@@ -610,7 +610,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.7,
         "hasImages": true,
         "fullText": false,
@@ -640,7 +640,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 54.8,
         "hasImages": true,
         "fullText": false,
@@ -816,7 +816,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 47.0,
         "hasImages": true,
         "fullText": true,
@@ -846,7 +846,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 22.1,
         "hasImages": false,
         "fullText": false,
@@ -986,7 +986,7 @@
         }
       ],
       "quality": {
-        "score": 0.84,
+        "score": 0.98,
         "postsPerDay": 11.3,
         "hasImages": true,
         "fullText": true,
@@ -1017,7 +1017,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.99,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -1048,7 +1048,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.99,
         "postsPerDay": 2.6,
         "hasImages": true,
         "fullText": true,
@@ -1079,7 +1079,7 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.97,
         "postsPerDay": 3.0,
         "hasImages": false,
         "fullText": false,
@@ -1221,7 +1221,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 480.0,
         "hasImages": false,
         "fullText": false,
@@ -1251,7 +1251,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 70.8,
         "hasImages": false,
         "fullText": false,
@@ -1356,7 +1356,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 75.0,
         "hasImages": false,
         "fullText": true,
@@ -1474,7 +1474,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 11.4,
         "hasImages": false,
         "fullText": false,
@@ -1536,7 +1536,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 20.5,
         "hasImages": true,
         "fullText": false,
@@ -1567,7 +1567,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.99,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": true,
@@ -1627,7 +1627,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 14.0,
         "hasImages": true,
         "fullText": false,
@@ -1657,7 +1657,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 24.5,
         "hasImages": true,
         "fullText": false,
@@ -1687,7 +1687,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": false,
@@ -1717,7 +1717,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 35.4,
         "hasImages": true,
         "fullText": false,
@@ -1747,7 +1747,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.8,
         "hasImages": true,
         "fullText": false,
@@ -1777,7 +1777,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": false,
@@ -1807,7 +1807,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.99,
         "postsPerDay": 0.4,
         "hasImages": true,
         "fullText": false,
@@ -1837,7 +1837,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": true,
@@ -1867,7 +1867,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 18.6,
         "hasImages": true,
         "fullText": false,
@@ -1897,7 +1897,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 14.1,
         "hasImages": true,
         "fullText": false,
@@ -1927,7 +1927,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 60.0,
         "hasImages": true,
         "fullText": false,
@@ -2047,7 +2047,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 6.6,
         "hasImages": false,
         "fullText": false,
@@ -2107,7 +2107,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 1.0,
         "postsPerDay": 4.5,
         "hasImages": true,
         "fullText": false,
@@ -2169,7 +2169,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 13.5,
         "hasImages": true,
         "fullText": true,
@@ -2296,7 +2296,7 @@
         }
       ],
       "quality": {
-        "score": 0.48,
+        "score": 0.95,
         "postsPerDay": 1.5,
         "hasImages": false,
         "fullText": false,
@@ -2381,7 +2381,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 67.6,
         "hasImages": true,
         "fullText": true,
@@ -2574,7 +2574,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.98,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
@@ -2927,7 +2927,7 @@
         }
       ],
       "quality": {
-        "score": 0.64,
+        "score": 0.96,
         "postsPerDay": 2.3,
         "hasImages": true,
         "fullText": false,
@@ -2988,7 +2988,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.8,
         "hasImages": true,
         "fullText": true,
@@ -3048,7 +3048,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 18.8,
         "hasImages": false,
         "fullText": false,
@@ -3108,7 +3108,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.99,
         "postsPerDay": 0.5,
         "hasImages": true,
         "fullText": false,
@@ -3168,7 +3168,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.1,
         "hasImages": true,
         "fullText": true,
@@ -3316,7 +3316,7 @@
         }
       ],
       "quality": {
-        "score": 0.88,
+        "score": 0.99,
         "postsPerDay": 1.1,
         "hasImages": true,
         "fullText": false,
@@ -3346,7 +3346,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.99,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": true,
@@ -3402,7 +3402,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.99,
         "postsPerDay": 3.1,
         "hasImages": true,
         "fullText": false,
@@ -3434,7 +3434,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 56.8,
         "hasImages": true,
         "fullText": false,
@@ -3465,7 +3465,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 187.0,
         "hasImages": true,
         "fullText": false,
@@ -3495,7 +3495,7 @@
         }
       ],
       "quality": {
-        "score": 0.57,
+        "score": 0.96,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -3550,7 +3550,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.38,
         "postsPerDay": 37.3,
         "hasImages": false,
         "fullText": false,
@@ -3769,7 +3769,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 500,
         "hasImages": true,
         "fullText": false,
@@ -3799,7 +3799,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 480.0,
         "hasImages": true,
         "fullText": false,
@@ -3829,7 +3829,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 500,
         "hasImages": true,
         "fullText": false,
@@ -4006,7 +4006,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.5,
         "hasImages": true,
         "fullText": false,
@@ -4036,7 +4036,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.0,
         "hasImages": true,
         "fullText": false,
@@ -4067,7 +4067,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.99,
         "postsPerDay": 2.1,
         "hasImages": true,
         "fullText": true,
@@ -4098,7 +4098,7 @@
         }
       ],
       "quality": {
-        "score": 0.63,
+        "score": 0.96,
         "postsPerDay": 2.0,
         "hasImages": true,
         "fullText": true,
@@ -4129,7 +4129,7 @@
         }
       ],
       "quality": {
-        "score": 0.87,
+        "score": 0.99,
         "postsPerDay": 0.6,
         "hasImages": true,
         "fullText": true,
@@ -4160,7 +4160,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -4190,7 +4190,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.99,
         "postsPerDay": 1.7,
         "hasImages": true,
         "fullText": true,
@@ -4220,7 +4220,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 25.4,
         "hasImages": true,
         "fullText": false,
@@ -4304,7 +4304,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 129.5,
         "hasImages": true,
         "fullText": false,
@@ -4334,7 +4334,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 57.9,
         "hasImages": true,
         "fullText": false,
@@ -4418,7 +4418,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 23.2,
         "hasImages": true,
         "fullText": false,
@@ -4479,7 +4479,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": true,
@@ -4570,7 +4570,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 8.7,
         "hasImages": false,
         "fullText": false,
@@ -4600,7 +4600,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -4660,7 +4660,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.7,
         "hasImages": true,
         "fullText": false,
@@ -4751,7 +4751,7 @@
         }
       ],
       "quality": {
-        "score": 0.89,
+        "score": 0.99,
         "postsPerDay": 1.4,
         "hasImages": true,
         "fullText": false,
@@ -4812,7 +4812,7 @@
         }
       ],
       "quality": {
-        "score": 0.88,
+        "score": 0.99,
         "postsPerDay": 0.9,
         "hasImages": true,
         "fullText": true,
@@ -4933,7 +4933,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 89.6,
         "hasImages": true,
         "fullText": true,
@@ -4963,7 +4963,7 @@
         }
       ],
       "quality": {
-        "score": 0.57,
+        "score": 0.96,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": true,
@@ -4994,7 +4994,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 48.8,
         "hasImages": true,
         "fullText": true,
@@ -5055,7 +5055,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": true,
@@ -5175,7 +5175,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.8,
         "hasImages": true,
         "fullText": true,
@@ -5236,7 +5236,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.9,
         "hasImages": true,
         "fullText": false,
@@ -5359,7 +5359,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.1,
         "hasImages": true,
         "fullText": true,
@@ -5479,7 +5479,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": true,
@@ -5570,7 +5570,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.2,
         "hasImages": true,
         "fullText": true,
@@ -5630,7 +5630,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.4,
         "hasImages": true,
         "fullText": true,
@@ -5995,7 +5995,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.9,
         "hasImages": true,
         "fullText": false,
@@ -6057,7 +6057,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -6364,7 +6364,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.4,
         "hasImages": true,
         "fullText": false,
@@ -6394,7 +6394,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": false,
@@ -6484,7 +6484,7 @@
         }
       ],
       "quality": {
-        "score": 0.97,
+        "score": 0.89,
         "postsPerDay": 4.1,
         "hasImages": true,
         "fullText": false,
@@ -6514,7 +6514,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.5,
         "hasImages": true,
         "fullText": true,
@@ -6636,7 +6636,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 60.0,
         "hasImages": true,
         "fullText": false,
@@ -6850,7 +6850,7 @@
         }
       ],
       "quality": {
-        "score": 0.87,
+        "score": 0.99,
         "postsPerDay": 0.7,
         "hasImages": true,
         "fullText": false,
@@ -6910,7 +6910,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 2.1,
         "hasImages": true,
         "fullText": false,
@@ -6940,7 +6940,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 240.0,
         "hasImages": true,
         "fullText": false,
@@ -7062,7 +7062,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.6,
         "hasImages": true,
         "fullText": false,
@@ -7092,7 +7092,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 1.9,
         "hasImages": true,
         "fullText": true,
@@ -7152,7 +7152,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 61.6,
         "hasImages": true,
         "fullText": false,
@@ -7183,7 +7183,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.6,
         "hasImages": true,
         "fullText": false,
@@ -7245,7 +7245,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": false,
@@ -7337,7 +7337,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.0,
         "hasImages": true,
         "fullText": false,
@@ -7730,7 +7730,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
@@ -8152,7 +8152,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.1,
         "hasImages": true,
         "fullText": true,
@@ -8214,7 +8214,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": true,
@@ -8245,7 +8245,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.6,
         "hasImages": true,
         "fullText": true,
@@ -8276,7 +8276,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.3,
         "hasImages": true,
         "fullText": true,
@@ -8430,7 +8430,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 40.0,
         "hasImages": true,
         "fullText": false,
@@ -8491,7 +8491,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.4,
         "hasImages": true,
         "fullText": false,
@@ -8643,7 +8643,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 29.4,
         "hasImages": true,
         "fullText": false,
@@ -8856,7 +8856,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": false,
@@ -8916,7 +8916,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.6,
         "hasImages": true,
         "fullText": true,
@@ -8946,7 +8946,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 27.9,
         "hasImages": true,
         "fullText": false,
@@ -8976,7 +8976,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 23.6,
         "hasImages": true,
         "fullText": false,
@@ -9007,7 +9007,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 13.3,
         "hasImages": true,
         "fullText": true,
@@ -9099,7 +9099,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.1,
         "hasImages": true,
         "fullText": false,
@@ -9160,7 +9160,7 @@
         }
       ],
       "quality": {
-        "score": 0.85,
+        "score": 0.98,
         "postsPerDay": 0.0,
         "hasImages": true,
         "fullText": false,
@@ -9312,7 +9312,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": false,
@@ -9343,7 +9343,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.1,
         "hasImages": true,
         "fullText": false,
@@ -9555,7 +9555,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.6,
         "hasImages": true,
         "fullText": false,
@@ -9859,7 +9859,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.4,
         "hasImages": true,
         "fullText": true,
@@ -10072,7 +10072,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 480.0,
         "hasImages": false,
         "fullText": false,
@@ -10102,7 +10102,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 62.2,
         "hasImages": true,
         "fullText": false,
@@ -10255,7 +10255,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 31.3,
         "hasImages": true,
         "fullText": true,
@@ -10285,7 +10285,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 20.9,
         "hasImages": true,
         "fullText": false,
@@ -10346,7 +10346,7 @@
         }
       ],
       "quality": {
-        "score": 0.69,
+        "score": 0.97,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
@@ -10376,7 +10376,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": true,
@@ -10528,7 +10528,7 @@
         }
       ],
       "quality": {
-        "score": 0.73,
+        "score": 0.97,
         "postsPerDay": 4.4,
         "hasImages": false,
         "fullText": false,
@@ -10559,7 +10559,7 @@
         }
       ],
       "quality": {
-        "score": 0.88,
+        "score": 0.99,
         "postsPerDay": 0.9,
         "hasImages": true,
         "fullText": true,
@@ -10651,7 +10651,7 @@
         }
       ],
       "quality": {
-        "score": 0.88,
+        "score": 0.99,
         "postsPerDay": 0.9,
         "hasImages": true,
         "fullText": true,
@@ -10802,7 +10802,7 @@
         }
       ],
       "quality": {
-        "score": 0.35,
+        "score": 0.94,
         "postsPerDay": 500,
         "hasImages": false,
         "fullText": false,
@@ -10862,7 +10862,7 @@
         }
       ],
       "quality": {
-        "score": 0.88,
+        "score": 0.99,
         "postsPerDay": 0.9,
         "hasImages": true,
         "fullText": false,
@@ -10985,7 +10985,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
@@ -11016,7 +11016,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.99,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": false,
@@ -11076,7 +11076,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 33.5,
         "hasImages": false,
         "fullText": false,
@@ -11137,7 +11137,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.8,
         "hasImages": true,
         "fullText": false,
@@ -11289,7 +11289,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.9,
         "hasImages": true,
         "fullText": true,
@@ -11351,7 +11351,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 13.0,
         "hasImages": true,
         "fullText": true,
@@ -11564,7 +11564,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.8,
         "hasImages": true,
         "fullText": true,
@@ -11655,7 +11655,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.0,
         "hasImages": true,
         "fullText": false,
@@ -11686,7 +11686,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 26.7,
         "hasImages": true,
         "fullText": false,
@@ -11747,7 +11747,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 135.1,
         "hasImages": true,
         "fullText": false,
@@ -11838,7 +11838,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 25.4,
         "hasImages": true,
         "fullText": false,
@@ -12113,7 +12113,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.99,
         "postsPerDay": 2.4,
         "hasImages": true,
         "fullText": true,
@@ -12296,7 +12296,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 33.8,
         "hasImages": true,
         "fullText": false,
@@ -12508,7 +12508,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.99,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": false,
@@ -12568,7 +12568,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.3,
         "hasImages": true,
         "fullText": true,
@@ -12811,7 +12811,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.4,
         "hasImages": true,
         "fullText": true,
@@ -12842,7 +12842,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 26.5,
         "hasImages": true,
         "fullText": false,
@@ -12873,7 +12873,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.99,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": false,
@@ -12994,7 +12994,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": true,
@@ -13054,7 +13054,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": true,
@@ -13115,7 +13115,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 11.4,
         "hasImages": true,
         "fullText": false,
@@ -13146,7 +13146,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 17.5,
         "hasImages": true,
         "fullText": false,
@@ -13206,7 +13206,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.99,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": true,
@@ -13266,7 +13266,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.8,
         "hasImages": true,
         "fullText": true,
@@ -13388,7 +13388,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.3,
         "hasImages": true,
         "fullText": true,
@@ -13631,7 +13631,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.8,
         "hasImages": true,
         "fullText": false,
@@ -13724,7 +13724,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 86.5,
         "hasImages": true,
         "fullText": false,
@@ -13878,7 +13878,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.4,
         "hasImages": true,
         "fullText": true,
@@ -14000,7 +14000,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.0,
         "hasImages": true,
         "fullText": false,
@@ -14152,7 +14152,7 @@
         }
       ],
       "quality": {
-        "score": 0.66,
+        "score": 0.97,
         "postsPerDay": 2.1,
         "hasImages": false,
         "fullText": false,
@@ -14273,7 +14273,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.4,
         "hasImages": true,
         "fullText": true,
@@ -14304,7 +14304,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.1,
         "hasImages": true,
         "fullText": true,
@@ -14426,7 +14426,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 29.0,
         "hasImages": true,
         "fullText": false,
@@ -14670,7 +14670,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 240.0,
         "hasImages": true,
         "fullText": false,
@@ -15034,7 +15034,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": true,
@@ -15276,7 +15276,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": true,
@@ -15307,7 +15307,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 2.9,
         "hasImages": true,
         "fullText": false,
@@ -15337,7 +15337,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 33.3,
         "hasImages": true,
         "fullText": false,
@@ -15367,7 +15367,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
@@ -15397,7 +15397,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 89.6,
         "hasImages": true,
         "fullText": true,
@@ -15489,7 +15489,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": false,
@@ -15796,7 +15796,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.4,
         "hasImages": true,
         "fullText": true,
@@ -15976,7 +15976,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.1,
         "hasImages": true,
         "fullText": true,
@@ -16037,7 +16037,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 11.2,
         "hasImages": true,
         "fullText": false,
@@ -16068,7 +16068,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.6,
         "hasImages": true,
         "fullText": false,
@@ -16098,7 +16098,7 @@
         }
       ],
       "quality": {
-        "score": 0.94,
+        "score": 0.89,
         "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
@@ -16128,7 +16128,7 @@
         }
       ],
       "quality": {
-        "score": 0.84,
+        "score": 0.42,
         "postsPerDay": 17.7,
         "hasImages": true,
         "fullText": true,
@@ -16433,7 +16433,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.2,
         "hasImages": true,
         "fullText": false,
@@ -16493,7 +16493,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": false,
@@ -16645,7 +16645,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": false,
@@ -16767,7 +16767,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.1,
         "hasImages": true,
         "fullText": false,
@@ -16919,7 +16919,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 480.2,
         "hasImages": true,
         "fullText": false,
@@ -17345,7 +17345,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 5.4,
         "hasImages": false,
         "fullText": false,
@@ -17436,7 +17436,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": false,
@@ -17588,7 +17588,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.8,
         "hasImages": true,
         "fullText": true,
@@ -17801,7 +17801,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.6,
         "hasImages": true,
         "fullText": false,
@@ -18014,7 +18014,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 20.1,
         "hasImages": true,
         "fullText": false,
@@ -18227,7 +18227,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": false,
@@ -18439,7 +18439,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 29.6,
         "hasImages": true,
         "fullText": false,
@@ -18470,7 +18470,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.7,
         "hasImages": true,
         "fullText": false,
@@ -18562,7 +18562,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.3,
         "hasImages": true,
         "fullText": false,
@@ -18652,7 +18652,7 @@
         }
       ],
       "quality": {
-        "score": 0.89,
+        "score": 0.99,
         "postsPerDay": 1.3,
         "hasImages": true,
         "fullText": false,
@@ -18682,7 +18682,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 17.2,
         "hasImages": true,
         "fullText": true,
@@ -18743,7 +18743,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.1,
         "hasImages": true,
         "fullText": true,
@@ -18865,7 +18865,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -19045,7 +19045,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 13.5,
         "hasImages": true,
         "fullText": true,
@@ -19198,7 +19198,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.2,
         "hasImages": true,
         "fullText": false,
@@ -19290,7 +19290,7 @@
         }
       ],
       "quality": {
-        "score": 0.9,
+        "score": 0.89,
         "postsPerDay": 1.5,
         "hasImages": true,
         "fullText": false,
@@ -19443,7 +19443,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.4,
         "hasImages": true,
         "fullText": false,
@@ -19624,7 +19624,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 480.0,
         "hasImages": true,
         "fullText": true,
@@ -19686,7 +19686,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.7,
         "hasImages": true,
         "fullText": false,
@@ -19868,7 +19868,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 24.2,
         "hasImages": true,
         "fullText": true,
@@ -20049,7 +20049,7 @@
         }
       ],
       "quality": {
-        "score": 0.57,
+        "score": 0.96,
         "postsPerDay": 0.1,
         "hasImages": true,
         "fullText": false,
@@ -20229,7 +20229,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 183.8,
         "hasImages": true,
         "fullText": true,
@@ -20382,7 +20382,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.2,
         "hasImages": true,
         "fullText": false,
@@ -20443,7 +20443,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.7,
         "hasImages": true,
         "fullText": false,
@@ -20504,7 +20504,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.3,
         "hasImages": true,
         "fullText": false,
@@ -20659,7 +20659,7 @@
         }
       ],
       "quality": {
-        "score": 0.97,
+        "score": 0.89,
         "postsPerDay": 4.0,
         "hasImages": true,
         "fullText": false,
@@ -20903,7 +20903,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 12.7,
         "hasImages": true,
         "fullText": false,
@@ -21119,7 +21119,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.4,
         "hasImages": true,
         "fullText": false,
@@ -21209,7 +21209,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.3,
         "hasImages": true,
         "fullText": false,
@@ -21543,7 +21543,7 @@
         }
       ],
       "quality": {
-        "score": 0.89,
+        "score": 0.45,
         "postsPerDay": 1.2,
         "hasImages": true,
         "fullText": true,
@@ -21694,7 +21694,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.1,
         "hasImages": true,
         "fullText": false,
@@ -22179,7 +22179,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 13.0,
         "hasImages": true,
         "fullText": true,
@@ -22270,7 +22270,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 88.1,
         "hasImages": true,
         "fullText": true,
@@ -22576,7 +22576,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 500,
         "hasImages": true,
         "fullText": false,
@@ -23123,7 +23123,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.8,
         "hasImages": true,
         "fullText": false,
@@ -23304,7 +23304,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 15.2,
         "hasImages": true,
         "fullText": false,
@@ -23427,7 +23427,7 @@
         }
       ],
       "quality": {
-        "score": 0.96,
+        "score": 0.89,
         "postsPerDay": 3.8,
         "hasImages": true,
         "fullText": true,
@@ -23517,7 +23517,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.7,
         "hasImages": true,
         "fullText": false,
@@ -23700,7 +23700,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.8,
         "hasImages": true,
         "fullText": false,
@@ -23761,7 +23761,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.2,
         "hasImages": true,
         "fullText": true,
@@ -23791,7 +23791,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 27.8,
         "hasImages": true,
         "fullText": false,
@@ -23881,7 +23881,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.5,
         "hasImages": true,
         "fullText": true,
@@ -23973,7 +23973,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.0,
         "hasImages": true,
         "fullText": false,
@@ -24065,7 +24065,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 19.5,
         "hasImages": true,
         "fullText": false,
@@ -24217,7 +24217,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.2,
         "hasImages": true,
         "fullText": true,
@@ -24309,7 +24309,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.5,
         "hasImages": true,
         "fullText": false,
@@ -24705,7 +24705,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 49.1,
         "hasImages": true,
         "fullText": false,
@@ -24827,7 +24827,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 10.0,
         "hasImages": true,
         "fullText": true,
@@ -24857,7 +24857,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 16.2,
         "hasImages": true,
         "fullText": true,
@@ -24918,7 +24918,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": false,
@@ -25008,7 +25008,7 @@
         }
       ],
       "quality": {
-        "score": 0.97,
+        "score": 1.0,
         "postsPerDay": 3.9,
         "hasImages": true,
         "fullText": false,
@@ -25280,7 +25280,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.7,
         "hasImages": true,
         "fullText": false,
@@ -25340,7 +25340,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 7.6,
         "hasImages": false,
         "fullText": false,
@@ -25552,7 +25552,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 1.9,
         "hasImages": true,
         "fullText": true,
@@ -25765,7 +25765,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.2,
         "hasImages": true,
         "fullText": true,
@@ -26070,7 +26070,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.1,
         "hasImages": true,
         "fullText": false,
@@ -26255,7 +26255,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 2.0,
         "hasImages": true,
         "fullText": false,
@@ -26591,7 +26591,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 11.7,
         "hasImages": true,
         "fullText": true,
@@ -26622,7 +26622,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -26713,7 +26713,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.7,
         "hasImages": true,
         "fullText": false,
@@ -27017,7 +27017,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": false,
@@ -27047,7 +27047,7 @@
         }
       ],
       "quality": {
-        "score": 0.96,
+        "score": 0.89,
         "postsPerDay": 3.7,
         "hasImages": true,
         "fullText": true,
@@ -27321,7 +27321,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.4,
         "hasImages": true,
         "fullText": true,
@@ -27870,7 +27870,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 1.9,
         "hasImages": true,
         "fullText": false,
@@ -28387,7 +28387,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.1,
         "hasImages": true,
         "fullText": false,
@@ -28417,7 +28417,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 50.0,
         "hasImages": true,
         "fullText": false,
@@ -28690,7 +28690,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 50.5,
         "hasImages": true,
         "fullText": false,
@@ -28781,7 +28781,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 94.4,
         "hasImages": true,
         "fullText": false,
@@ -28963,7 +28963,7 @@
         }
       ],
       "quality": {
-        "score": 0.66,
+        "score": 0.97,
         "postsPerDay": 3.0,
         "hasImages": true,
         "fullText": true,
@@ -28994,7 +28994,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 13.3,
         "hasImages": false,
         "fullText": false,
@@ -29757,7 +29757,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.8,
         "hasImages": true,
         "fullText": false,
@@ -30003,7 +30003,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -30125,7 +30125,7 @@
         }
       ],
       "quality": {
-        "score": 0.87,
+        "score": 0.99,
         "postsPerDay": 0.7,
         "hasImages": true,
         "fullText": true,
@@ -30582,7 +30582,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": true,
@@ -30889,7 +30889,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 11.1,
         "hasImages": true,
         "fullText": false,
@@ -30919,7 +30919,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.2,
         "hasImages": true,
         "fullText": true,
@@ -31102,7 +31102,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.8,
         "hasImages": true,
         "fullText": false,
@@ -31163,7 +31163,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": false,
@@ -31254,7 +31254,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -31528,7 +31528,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.2,
         "hasImages": true,
         "fullText": false,
@@ -31559,7 +31559,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": true,
@@ -31681,7 +31681,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 240.0,
         "hasImages": true,
         "fullText": true,
@@ -31865,7 +31865,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.7,
         "hasImages": true,
         "fullText": false,
@@ -31987,7 +31987,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": false,
@@ -32382,7 +32382,7 @@
         }
       ],
       "quality": {
-        "score": 0.74,
+        "score": 0.97,
         "postsPerDay": 4.5,
         "hasImages": false,
         "fullText": false,
@@ -32412,7 +32412,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.0,
         "hasImages": true,
         "fullText": true,
@@ -32717,7 +32717,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.1,
         "hasImages": true,
         "fullText": true,
@@ -32809,7 +32809,7 @@
         }
       ],
       "quality": {
-        "score": 0.93,
+        "score": 0.89,
         "postsPerDay": 2.5,
         "hasImages": true,
         "fullText": true,
@@ -32840,7 +32840,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 23.0,
         "hasImages": true,
         "fullText": true,
@@ -32992,7 +32992,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 5.5,
         "hasImages": false,
         "fullText": false,
@@ -33084,7 +33084,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.98,
         "postsPerDay": 2.0,
         "hasImages": true,
         "fullText": true,
@@ -33144,7 +33144,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.9,
         "hasImages": true,
         "fullText": true,
@@ -33296,7 +33296,7 @@
         }
       ],
       "quality": {
-        "score": 0.91,
+        "score": 0.89,
         "postsPerDay": 2.0,
         "hasImages": true,
         "fullText": false,
@@ -33326,7 +33326,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 23.1,
         "hasImages": true,
         "fullText": false,
@@ -33356,7 +33356,7 @@
         }
       ],
       "quality": {
-        "score": 0.86,
+        "score": 0.99,
         "postsPerDay": 0.2,
         "hasImages": true,
         "fullText": true,
@@ -33447,7 +33447,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 6.6,
         "hasImages": true,
         "fullText": true,
@@ -33627,7 +33627,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.89,
         "postsPerDay": 4.8,
         "hasImages": true,
         "fullText": true,
@@ -33689,7 +33689,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 7.5,
         "hasImages": true,
         "fullText": false,
@@ -33780,7 +33780,7 @@
         }
       ],
       "quality": {
-        "score": 0.92,
+        "score": 0.89,
         "postsPerDay": 2.2,
         "hasImages": true,
         "fullText": true,
@@ -33962,7 +33962,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 194.0,
         "hasImages": true,
         "fullText": true,
@@ -33992,7 +33992,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 129.9,
         "hasImages": true,
         "fullText": true,
@@ -34178,7 +34178,7 @@
         }
       ],
       "quality": {
-        "score": 0.7,
+        "score": 0.97,
         "postsPerDay": 0.3,
         "hasImages": true,
         "fullText": false,
@@ -34208,7 +34208,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 73.6,
         "hasImages": true,
         "fullText": true,
@@ -34299,7 +34299,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 129.5,
         "hasImages": true,
         "fullText": false,
@@ -34329,7 +34329,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 54.9,
         "hasImages": true,
         "fullText": false,
@@ -34451,7 +34451,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 88.9,
         "hasImages": true,
         "fullText": false,
@@ -34663,7 +34663,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 92.2,
         "hasImages": true,
         "fullText": false,
@@ -34845,7 +34845,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": true,
@@ -34967,7 +34967,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 67.3,
         "hasImages": true,
         "fullText": true,
@@ -35028,7 +35028,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.9,
         "hasImages": true,
         "fullText": true,
@@ -35058,7 +35058,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 35.4,
         "hasImages": true,
         "fullText": false,
@@ -35088,7 +35088,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 4.9,
         "hasImages": true,
         "fullText": true,
@@ -35149,7 +35149,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 9.2,
         "hasImages": true,
         "fullText": false,
@@ -35179,7 +35179,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 24.0,
         "hasImages": true,
         "fullText": true,
@@ -35300,7 +35300,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 55.7,
         "hasImages": true,
         "fullText": true,
@@ -35360,7 +35360,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 37.9,
         "hasImages": true,
         "fullText": false,
@@ -35542,7 +35542,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 5.7,
         "hasImages": true,
         "fullText": true,
@@ -35572,7 +35572,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 36.2,
         "hasImages": true,
         "fullText": false,
@@ -35602,7 +35602,7 @@
         }
       ],
       "quality": {
-        "score": 0.75,
+        "score": 0.38,
         "postsPerDay": 38.7,
         "hasImages": false,
         "fullText": false,
@@ -35632,7 +35632,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 43.9,
         "hasImages": true,
         "fullText": false,
@@ -35662,7 +35662,7 @@
         }
       ],
       "quality": {
-        "score": 0.95,
+        "score": 0.89,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": true,
@@ -35782,7 +35782,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 8.2,
         "hasImages": true,
         "fullText": false,
@@ -35842,7 +35842,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 100.9,
         "hasImages": true,
         "fullText": false,
@@ -35902,7 +35902,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 117.6,
         "hasImages": true,
         "fullText": true,
@@ -35992,7 +35992,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 240.0,
         "hasImages": true,
         "fullText": true,
@@ -36052,7 +36052,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 500,
         "hasImages": true,
         "fullText": false,
@@ -36294,7 +36294,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.89,
         "postsPerDay": 214.3,
         "hasImages": true,
         "fullText": false,
