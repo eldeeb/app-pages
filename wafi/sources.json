@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-05T19:15:11Z",
+  "version": 18,
+  "updatedAt": "2026-12-06T05:44:35Z",
   "categories": [
     {
       "id": "egypt",
@@ -36692,6 +36692,2385 @@
       },
       "hidden": false,
       "allowReader": true
+    },
+    {
+      "id": "dostor",
+      "name": "Al-Dostour",
+      "nameAr": "الدستور",
+      "homepage": "https://www.dostor.org",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian daily newspaper.",
+      "descriptionAr": "صحيفة يومية مصرية.",
+      "feeds": [
+        {
+          "url": "https://www.dostor.org/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 180.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alwafd",
+      "name": "Al-Wafd",
+      "nameAr": "الوفد",
+      "homepage": "https://alwafd.news",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian daily of the Wafd party.",
+      "descriptionAr": "صحيفة يومية مصرية يصدرها حزب الوفد.",
+      "feeds": [
+        {
+          "url": "https://www.alwafd.news/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 102.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "albawaba-news",
+      "name": "Al Bawaba News",
+      "nameAr": "البوابة نيوز",
+      "homepage": "https://www.albawabhnews.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news site.",
+      "descriptionAr": "موقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://www.albawabhnews.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 102.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "rosaelyoussef",
+      "name": "Rose El-Youssef",
+      "nameAr": "روز اليوسف",
+      "homepage": "https://www.rosaelyoussef.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian state-owned daily and magazine.",
+      "descriptionAr": "صحيفة ومجلة مصرية قومية.",
+      "feeds": [
+        {
+          "url": "https://www.rosaelyoussef.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 82.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gomhuria",
+      "name": "Al Gomhuria",
+      "nameAr": "الجمهورية",
+      "homepage": "https://www.gomhuriaonline.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian state-owned daily.",
+      "descriptionAr": "صحيفة يومية مصرية قومية.",
+      "feeds": [
+        {
+          "url": "https://www.gomhuriaonline.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 157.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "elaosboa",
+      "name": "El Aosboa",
+      "nameAr": "الأسبوع",
+      "homepage": "https://www.elaosboa.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian weekly and news site.",
+      "descriptionAr": "صحيفة أسبوعية وموقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://www.elaosboa.com/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 89.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "elmogaz",
+      "name": "El Mogaz",
+      "nameAr": "الموجز",
+      "homepage": "https://www.elmogaz.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news site.",
+      "descriptionAr": "موقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://www.elmogaz.com/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 9.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "elnabaa",
+      "name": "Al Nabaa",
+      "nameAr": "النبأ",
+      "homepage": "https://www.elnabaa.net",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "egypt"
+      ],
+      "region": "eg",
+      "description": "Egyptian news site.",
+      "descriptionAr": "موقع أخبار مصري.",
+      "feeds": [
+        {
+          "url": "https://www.elnabaa.net/rss.aspx",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 82.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "okaz",
+      "name": "Okaz",
+      "nameAr": "عكاظ",
+      "homepage": "https://www.okaz.com.sa",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi daily newspaper.",
+      "descriptionAr": "صحيفة يومية سعودية.",
+      "feeds": [
+        {
+          "url": "https://www.okaz.com.sa/rssFeed/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 138.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sabq",
+      "name": "Sabq",
+      "nameAr": "سبق",
+      "homepage": "https://sabq.org",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi online newspaper.",
+      "descriptionAr": "صحيفة سعودية إلكترونية.",
+      "feeds": [
+        {
+          "url": "https://sabq.org/api/rss/articles",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 87.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alwatan-sa",
+      "name": "Al Watan (Saudi)",
+      "nameAr": "الوطن السعودية",
+      "homepage": "https://www.alwatan.com.sa",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi daily newspaper.",
+      "descriptionAr": "صحيفة يومية سعودية.",
+      "feeds": [
+        {
+          "url": "https://www.alwatan.com.sa/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 108.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ajel",
+      "name": "Ajel",
+      "nameAr": "عاجل",
+      "homepage": "https://ajel.sa",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi online newspaper.",
+      "descriptionAr": "صحيفة سعودية إلكترونية.",
+      "feeds": [
+        {
+          "url": "https://ajel.sa/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 115.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "almadina",
+      "name": "Al Madina",
+      "nameAr": "المدينة",
+      "homepage": "https://www.al-madina.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi daily newspaper.",
+      "descriptionAr": "صحيفة يومية سعودية.",
+      "feeds": [
+        {
+          "url": "https://www.al-madina.com/rss/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 103.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "makkah",
+      "name": "Makkah Newspaper",
+      "nameAr": "صحيفة مكة",
+      "homepage": "https://makkahnewspaper.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi daily newspaper.",
+      "descriptionAr": "صحيفة يومية سعودية.",
+      "feeds": [
+        {
+          "url": "https://makkahnewspaper.com/rss/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 24.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "akhbaar24",
+      "name": "Akhbaar 24",
+      "nameAr": "أخبار 24",
+      "homepage": "https://akhbaar24.argaam.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi news site by Argaam.",
+      "descriptionAr": "موقع أخبار سعودي من أرقام.",
+      "feeds": [
+        {
+          "url": "https://akhbaar24.argaam.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 114.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "almarsd",
+      "name": "Al Marsd",
+      "nameAr": "المرصد",
+      "homepage": "https://al-marsd.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Saudi news site.",
+      "descriptionAr": "موقع أخبار سعودي.",
+      "feeds": [
+        {
+          "url": "https://al-marsd.com/rssFeed/7",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.88,
+        "postsPerDay": 0.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "asharq-news",
+      "name": "Asharq News",
+      "nameAr": "الشرق للأخبار",
+      "homepage": "https://asharq.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Pan-Arab news channel (SRMG).",
+      "descriptionAr": "قناة إخبارية عربية من المجموعة السعودية للأبحاث والإعلام.",
+      "feeds": [
+        {
+          "url": "https://asharq.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 71.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alrai-kw",
+      "name": "Al Rai (Kuwait)",
+      "nameAr": "الراي",
+      "homepage": "https://www.alraimedia.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Kuwaiti daily newspaper.",
+      "descriptionAr": "صحيفة يومية كويتية.",
+      "feeds": [
+        {
+          "url": "https://www.alraimedia.com/rssFeed/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 132.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "aljarida",
+      "name": "Al Jarida",
+      "nameAr": "الجريدة",
+      "homepage": "https://www.aljarida.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Kuwaiti daily newspaper.",
+      "descriptionAr": "صحيفة يومية كويتية.",
+      "feeds": [
+        {
+          "url": "https://www.aljarida.com/rssFeed/1",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 22.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alseyassah",
+      "name": "Al Seyassah",
+      "nameAr": "السياسة",
+      "homepage": "https://alseyassah.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Kuwaiti daily newspaper.",
+      "descriptionAr": "صحيفة يومية كويتية.",
+      "feeds": [
+        {
+          "url": "https://alseyassah.com/rssFeed/0/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 50.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alkhaleej",
+      "name": "Al Khaleej",
+      "nameAr": "الخليج",
+      "homepage": "https://www.alkhaleej.ae",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Emirati daily newspaper.",
+      "descriptionAr": "صحيفة يومية إماراتية.",
+      "feeds": [
+        {
+          "url": "https://www.alkhaleej.ae/rssFeed/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 500,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alittihad",
+      "name": "Al Ittihad",
+      "nameAr": "الاتحاد",
+      "homepage": "https://www.aletihad.ae",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Emirati state-owned daily.",
+      "descriptionAr": "صحيفة يومية إماراتية حكومية.",
+      "feeds": [
+        {
+          "url": "https://www.aletihad.ae/feed.rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 122.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "emaratalyoum",
+      "name": "Emarat Al Youm",
+      "nameAr": "الإمارات اليوم",
+      "homepage": "https://www.emaratalyoum.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Emirati daily newspaper (Dubai Media).",
+      "descriptionAr": "صحيفة يومية إماراتية من دبي للإعلام.",
+      "feeds": [
+        {
+          "url": "https://www.emaratalyoum.com/arc/outboundfeeds/rss/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 103.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alsharq-qa",
+      "name": "Al Sharq (Qatar)",
+      "nameAr": "الشرق القطرية",
+      "homepage": "https://al-sharq.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Qatari daily newspaper.",
+      "descriptionAr": "صحيفة يومية قطرية.",
+      "feeds": [
+        {
+          "url": "https://al-sharq.com/rss/latestNews",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 378.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lusail",
+      "name": "Lusail News",
+      "nameAr": "لوسيل",
+      "homepage": "https://lusailnews.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "business",
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Qatari business daily.",
+      "descriptionAr": "صحيفة اقتصادية قطرية.",
+      "feeds": [
+        {
+          "url": "https://lusailnews.net/rss/latestNews",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 12.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "albilad-bh",
+      "name": "Al Bilad (Bahrain)",
+      "nameAr": "البلاد البحرينية",
+      "homepage": "https://www.albiladpress.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Bahraini daily newspaper.",
+      "descriptionAr": "صحيفة يومية بحرينية.",
+      "feeds": [
+        {
+          "url": "https://www.albiladpress.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 77.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "omandaily",
+      "name": "Oman Daily",
+      "nameAr": "عُمان",
+      "homepage": "https://www.omandaily.om",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Omani state-owned daily.",
+      "descriptionAr": "صحيفة يومية عمانية حكومية.",
+      "feeds": [
+        {
+          "url": "https://www.omandaily.om/rssFeed/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 118.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alwatan-om",
+      "name": "Al Watan (Oman)",
+      "nameAr": "الوطن العمانية",
+      "homepage": "https://alwatan.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Omani daily newspaper.",
+      "descriptionAr": "صحيفة يومية عمانية.",
+      "feeds": [
+        {
+          "url": "https://alwatan.com/rssFeed/0",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 81.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "atheer",
+      "name": "Atheer",
+      "nameAr": "أثير",
+      "homepage": "https://www.atheer.om",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Omani online newspaper.",
+      "descriptionAr": "صحيفة عمانية إلكترونية.",
+      "feeds": [
+        {
+          "url": "https://www.atheer.om/arc/outboundfeeds/rss/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.85,
+        "postsPerDay": 0.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alghad",
+      "name": "Al Ghad",
+      "nameAr": "الغد",
+      "homepage": "https://alghad.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Jordanian daily newspaper.",
+      "descriptionAr": "صحيفة يومية أردنية.",
+      "feeds": [
+        {
+          "url": "https://alghad.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 101.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ammonnews",
+      "name": "Ammon News",
+      "nameAr": "عمون",
+      "homepage": "https://www.ammonnews.net",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Jordanian news agency site.",
+      "descriptionAr": "وكالة أنباء أردنية إلكترونية.",
+      "feeds": [
+        {
+          "url": "https://www.ammonnews.net/rss.php?type=news&id=3",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 15.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "jo24",
+      "name": "Jo24",
+      "nameAr": "جو 24",
+      "homepage": "https://jo24.net",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Jordanian news site.",
+      "descriptionAr": "موقع أخبار أردني.",
+      "feeds": [
+        {
+          "url": "https://jo24.net/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 67.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "almamlaka",
+      "name": "Al Mamlaka",
+      "nameAr": "المملكة",
+      "homepage": "https://www.almamlakatv.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Jordanian public broadcaster.",
+      "descriptionAr": "قناة الأردن العامة.",
+      "feeds": [
+        {
+          "url": "https://www.almamlakatv.com/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 39.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "samanews",
+      "name": "Sama News",
+      "nameAr": "سما",
+      "homepage": "https://samanews.ps",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Palestinian news agency.",
+      "descriptionAr": "وكالة أنباء فلسطينية.",
+      "feeds": [
+        {
+          "url": "https://samanews.ps/ar/rss.php",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.51,
+        "postsPerDay": 2.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "qudsn",
+      "name": "Quds News Network",
+      "nameAr": "شبكة قدس",
+      "homepage": "https://qudsn.co",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Palestinian news network.",
+      "descriptionAr": "شبكة أخبار فلسطينية.",
+      "feeds": [
+        {
+          "url": "https://qudsn.co/rss/category/all",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 19.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "metras",
+      "name": "Metras",
+      "nameAr": "متراس",
+      "homepage": "https://metras.co",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "opinion"
+      ],
+      "region": "mena",
+      "description": "Palestinian long-form journalism.",
+      "descriptionAr": "صحافة فلسطينية معمّقة.",
+      "feeds": [
+        {
+          "url": "https://metras.co/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "annahar-lb",
+      "name": "Annahar (Lebanon)",
+      "nameAr": "النهار",
+      "homepage": "https://www.annahar.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "description": "Lebanese daily newspaper.",
+      "descriptionAr": "صحيفة يومية لبنانية.",
+      "feeds": [
+        {
+          "url": "https://www.annahar.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 93.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lbci",
+      "name": "LBCI",
+      "nameAr": "إل بي سي آي",
+      "homepage": "https://www.lbcgroup.tv",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Lebanese TV news.",
+      "descriptionAr": "أخبار تلفزيون لبنان.",
+      "feeds": [
+        {
+          "url": "https://www.lbcgroup.tv/Rss/latest-news/ar",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 183.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "aliwaa",
+      "name": "Al Liwaa",
+      "nameAr": "اللواء",
+      "homepage": "https://aliwaa.com.lb",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Lebanese daily newspaper.",
+      "descriptionAr": "صحيفة يومية لبنانية.",
+      "feeds": [
+        {
+          "url": "https://aliwaa.com.lb/feed.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 119.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lebanon24",
+      "name": "Lebanon 24",
+      "nameAr": "لبنان 24",
+      "homepage": "https://www.lebanon24.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Lebanese news site.",
+      "descriptionAr": "موقع أخبار لبناني.",
+      "feeds": [
+        {
+          "url": "https://www.lebanon24.com/Rss/News/3/%D8%AE%D8%A7%D8%B5",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 25.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "janoubia",
+      "name": "Janoubia",
+      "nameAr": "جنوبية",
+      "homepage": "https://janoubia.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Lebanese news and opinion site.",
+      "descriptionAr": "موقع أخبار ورأي لبناني.",
+      "feeds": [
+        {
+          "url": "https://janoubia.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 78.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daraj",
+      "name": "Daraj",
+      "nameAr": "درج",
+      "homepage": "https://daraj.media",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "opinion"
+      ],
+      "region": "mena",
+      "description": "Independent Arab investigative media.",
+      "descriptionAr": "منصة إعلامية عربية مستقلة للتحقيقات.",
+      "feeds": [
+        {
+          "url": "https://daraj.media/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.74,
+        "postsPerDay": 4.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "megaphone",
+      "name": "Megaphone",
+      "nameAr": "ميغافون",
+      "homepage": "https://megaphone.news",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Independent Lebanese news platform.",
+      "descriptionAr": "منصة أخبار لبنانية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://megaphone.news/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "enabbaladi",
+      "name": "Enab Baladi",
+      "nameAr": "عنب بلدي",
+      "homepage": "https://www.enabbaladi.net",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Independent Syrian newspaper.",
+      "descriptionAr": "صحيفة سورية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://www.enabbaladi.net/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 20.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "syria-tv",
+      "name": "Syria TV",
+      "nameAr": "تلفزيون سوريا",
+      "homepage": "https://www.syria.tv",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Syrian TV news.",
+      "descriptionAr": "أخبار تلفزيون سوريا.",
+      "feeds": [
+        {
+          "url": "https://www.syria.tv/rss2",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 57.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "zamanalwsl",
+      "name": "Zaman Al Wasl",
+      "nameAr": "زمان الوصل",
+      "homepage": "https://www.zamanalwsl.net",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Syrian news site.",
+      "descriptionAr": "موقع أخبار سوري.",
+      "feeds": [
+        {
+          "url": "https://www.zamanalwsl.net/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.85,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "halab-today",
+      "name": "Halab Today",
+      "nameAr": "حلب اليوم",
+      "homepage": "https://halabtodaytv.net",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Syrian TV news.",
+      "descriptionAr": "أخبار قناة حلب اليوم.",
+      "feeds": [
+        {
+          "url": "https://halabtodaytv.net/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 3.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "shafaq",
+      "name": "Shafaq News",
+      "nameAr": "شفق نيوز",
+      "homepage": "https://shafaq.com/ar",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Iraqi news agency.",
+      "descriptionAr": "وكالة أنباء عراقية.",
+      "feeds": [
+        {
+          "url": "https://shafaq.com/ar?rss=1",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 49.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "baghdadtoday",
+      "name": "Baghdad Today",
+      "nameAr": "بغداد اليوم",
+      "homepage": "https://baghdadtoday.news",
+      "logo": null,
+      "color": "#15803D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Iraqi news agency.",
+      "descriptionAr": "وكالة أنباء عراقية.",
+      "feeds": [
+        {
+          "url": "https://baghdadtoday.news/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 27.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "964media",
+      "name": "964",
+      "nameAr": "964",
+      "homepage": "https://964media.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Iraqi news network.",
+      "descriptionAr": "شبكة أخبار عراقية.",
+      "feeds": [
+        {
+          "url": "https://964media.com/feed/?for=public&access=dcf191addb8e5554d7986d6603ab8a26583615a3",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 34.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alsabaah",
+      "name": "Al Sabaah",
+      "nameAr": "الصباح",
+      "homepage": "https://alsabaah.iq",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Iraqi state-owned daily.",
+      "descriptionAr": "صحيفة يومية عراقية حكومية.",
+      "feeds": [
+        {
+          "url": "https://alsabaah.iq/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 240.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alayyam-ye",
+      "name": "Al Ayyam (Yemen)",
+      "nameAr": "الأيام اليمنية",
+      "homepage": "https://www.alayyam.info",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Yemeni daily newspaper.",
+      "descriptionAr": "صحيفة يومية يمنية.",
+      "feeds": [
+        {
+          "url": "https://www.alayyam.info/rss/all",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.54,
+        "postsPerDay": 2.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "yemenmonitor",
+      "name": "Yemen Monitor",
+      "nameAr": "يمن مونيتور",
+      "homepage": "https://www.yemenmonitor.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Yemeni news site.",
+      "descriptionAr": "موقع أخبار يمني.",
+      "feeds": [
+        {
+          "url": "https://www.yemenmonitor.com/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 34.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sabanew",
+      "name": "Saba News Agency",
+      "nameAr": "سبأ",
+      "homepage": "https://www.sabanew.net",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Yemeni news agency (Saba).",
+      "descriptionAr": "وكالة الأنباء اليمنية سبأ.",
+      "feeds": [
+        {
+          "url": "https://www.sabanew.net/rss.php?lang=ar",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 34.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sudantribune-ar",
+      "name": "Sudan Tribune",
+      "nameAr": "سودان تربيون",
+      "homepage": "https://sudantribune.net",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Sudanese news site.",
+      "descriptionAr": "موقع أخبار سوداني.",
+      "feeds": [
+        {
+          "url": "https://sudantribune.net/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "dabanga-ar",
+      "name": "Radio Dabanga",
+      "nameAr": "راديو دبنقا",
+      "homepage": "https://www.dabangasudan.org/ar",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Independent Sudanese radio and news.",
+      "descriptionAr": "إذاعة وأخبار سودانية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://www.dabangasudan.org/ar/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 8.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alsudani",
+      "name": "Al Sudani",
+      "nameAr": "السوداني",
+      "homepage": "https://alsudaninews.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Sudanese daily newspaper.",
+      "descriptionAr": "صحيفة يومية سودانية.",
+      "feeds": [
+        {
+          "url": "https://alsudaninews.com/?feed=rss2",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 8.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "baj-news",
+      "name": "Baj News",
+      "nameAr": "باج نيوز",
+      "homepage": "https://bajnews.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Sudanese news site.",
+      "descriptionAr": "موقع أخبار سوداني.",
+      "feeds": [
+        {
+          "url": "https://bajnews.net/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "mosaiquefm",
+      "name": "Mosaique FM",
+      "nameAr": "موزاييك إف إم",
+      "homepage": "https://www.mosaiquefm.net/ar",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Tunisian radio news.",
+      "descriptionAr": "أخبار إذاعة موزاييك التونسية.",
+      "feeds": [
+        {
+          "url": "https://www.mosaiquefm.net/ar/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 76.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "assabah-tn",
+      "name": "Assabah (Tunisia)",
+      "nameAr": "الصباح التونسية",
+      "homepage": "https://www.assabahnews.tn",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Tunisian daily newspaper.",
+      "descriptionAr": "صحيفة يومية تونسية.",
+      "feeds": [
+        {
+          "url": "https://www.assabahnews.tn/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 87.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alchourouk",
+      "name": "Al Chourouk (Tunisia)",
+      "nameAr": "الشروق التونسية",
+      "homepage": "https://www.alchourouk.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Tunisian daily newspaper.",
+      "descriptionAr": "صحيفة يومية تونسية.",
+      "feeds": [
+        {
+          "url": "https://www.alchourouk.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 69.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "babnet",
+      "name": "Babnet",
+      "nameAr": "باب نات",
+      "homepage": "https://www.babnet.net",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Tunisian news site.",
+      "descriptionAr": "موقع أخبار تونسي.",
+      "feeds": [
+        {
+          "url": "https://www.babnet.net/feed.php",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 2.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "nawaat-ar",
+      "name": "Nawaat",
+      "nameAr": "نواة",
+      "homepage": "https://nawaat.org/ar",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "middleeast",
+        "opinion"
+      ],
+      "region": "mena",
+      "description": "Independent Tunisian media.",
+      "descriptionAr": "منصة إعلامية تونسية مستقلة.",
+      "feeds": [
+        {
+          "url": "https://nawaat.org/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 2.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "elkhabar",
+      "name": "El Khabar",
+      "nameAr": "الخبر",
+      "homepage": "https://www.elkhabar.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Algerian daily newspaper.",
+      "descriptionAr": "صحيفة يومية جزائرية.",
+      "feeds": [
+        {
+          "url": "https://www.elkhabar.com/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.51,
+        "postsPerDay": 2.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "hibapress",
+      "name": "Hibapress",
+      "nameAr": "هبة بريس",
+      "homepage": "https://ar.hibapress.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Moroccan news site.",
+      "descriptionAr": "موقع أخبار مغربي.",
+      "feeds": [
+        {
+          "url": "https://ar.hibapress.com/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 109.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "barlamane",
+      "name": "Barlamane",
+      "nameAr": "برلمان.كوم",
+      "homepage": "https://www.barlamane.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Moroccan news site.",
+      "descriptionAr": "موقع أخبار مغربي.",
+      "feeds": [
+        {
+          "url": "https://barlamane.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 33.9,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lakome2",
+      "name": "Lakome2",
+      "nameAr": "لكم",
+      "homepage": "https://lakome2.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Moroccan news and opinion site.",
+      "descriptionAr": "موقع أخبار ورأي مغربي.",
+      "feeds": [
+        {
+          "url": "https://lakome2.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 40.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "madar21",
+      "name": "Madar21",
+      "nameAr": "مدار 21",
+      "homepage": "https://madar21.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Moroccan news site.",
+      "descriptionAr": "موقع أخبار مغربي.",
+      "feeds": [
+        {
+          "url": "https://madar21.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 32.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alakhbar-mr",
+      "name": "Al Akhbar (Mauritania)",
+      "nameAr": "الأخبار الموريتانية",
+      "homepage": "https://alakhbar.info",
+      "logo": null,
+      "color": "#B45309",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Mauritanian news agency.",
+      "descriptionAr": "وكالة أنباء موريتانية.",
+      "feeds": [
+        {
+          "url": "https://www.alakhbar.info/latest/rss/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 39.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "saharamedias",
+      "name": "Sahara Medias",
+      "nameAr": "صحراء ميديا",
+      "homepage": "https://www.saharamedias.net",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Mauritanian news agency.",
+      "descriptionAr": "وكالة أنباء موريتانية.",
+      "feeds": [
+        {
+          "url": "https://saharamedias.net/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 10.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "essirage",
+      "name": "Essirage",
+      "nameAr": "السراج",
+      "homepage": "https://essirage.net",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "description": "Mauritanian news site.",
+      "descriptionAr": "موقع أخبار موريتاني.",
+      "feeds": [
+        {
+          "url": "https://essirage.net/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 27.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sputnik-ar",
+      "name": "Sputnik Arabic",
+      "nameAr": "سبوتنيك عربي",
+      "homepage": "https://sputnikarabic.ae",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "world"
+      ],
+      "region": "global",
+      "description": "Russian state news agency in Arabic.",
+      "descriptionAr": "وكالة الأنباء الروسية الحكومية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://sarabic.ae/export/rss2/archive/index.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 62.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "trt-arabi",
+      "name": "TRT Arabi",
+      "nameAr": "تي آر تي عربي",
+      "homepage": "https://www.trtarabi.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "ar",
+      "categories": [
+        "world",
+        "middleeast"
+      ],
+      "region": "global",
+      "description": "Turkish state broadcaster in Arabic.",
+      "descriptionAr": "هيئة الإذاعة التركية الحكومية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.trtarabi.com/feed/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 20.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "dailymedicalinfo",
+      "name": "Daily Medical Info",
+      "nameAr": "المعلومات الطبية اليومية",
+      "homepage": "https://www.dailymedicalinfo.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "health"
+      ],
+      "region": "mena",
+      "description": "Arabic medical news.",
+      "descriptionAr": "أخبار طبية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.dailymedicalinfo.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.32,
+        "postsPerDay": 0.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "arabgt",
+      "name": "ArabGT",
+      "nameAr": "عرب جي تي",
+      "homepage": "https://www.arabgt.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Arabic car news and reviews.",
+      "descriptionAr": "أخبار ومراجعات السيارات بالعربية.",
+      "feeds": [
+        {
+          "url": "https://arabgt.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 8.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "saudiauto",
+      "name": "Saudi Auto",
+      "nameAr": "سعودي أوتو",
+      "homepage": "https://saudiauto.com.sa",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "tech"
+      ],
+      "region": "mena",
+      "description": "Saudi car news.",
+      "descriptionAr": "أخبار السيارات في السعودية.",
+      "feeds": [
+        {
+          "url": "https://saudiauto.com.sa/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.49,
+        "postsPerDay": 1.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "alelm",
+      "name": "Al Elm",
+      "nameAr": "العلم",
+      "homepage": "https://www.alelm.net",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "ar",
+      "categories": [
+        "science",
+        "culture"
+      ],
+      "region": "mena",
+      "description": "Arabic science and knowledge stories.",
+      "descriptionAr": "قصص علمية ومعرفية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://alelm.net/rss.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 19.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "winwin",
+      "name": "winwin",
+      "nameAr": "وين وين",
+      "homepage": "https://www.winwin.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "ar",
+      "categories": [
+        "football"
+      ],
+      "region": "mena",
+      "description": "Arabic sports news.",
+      "descriptionAr": "أخبار رياضية بالعربية.",
+      "feeds": [
+        {
+          "url": "https://www.winwin.com/rss",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 183.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "manshoor",
+      "name": "Manshoor",
+      "nameAr": "منشور",
+      "homepage": "https://manshoor.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "ar",
+      "categories": [
+        "culture",
+        "opinion"
+      ],
+      "region": "mena",
+      "description": "Arabic culture and society magazine.",
+      "descriptionAr": "مجلة عربية للثقافة والمجتمع.",
+      "feeds": [
+        {
+          "url": "https://manshoor.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.88,
+        "postsPerDay": 1.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
     }
   ]
 }
