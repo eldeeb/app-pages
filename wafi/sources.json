@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "updatedAt": "2026-12-06T18:19:32Z",
+  "version": 24,
+  "updatedAt": "2026-12-06T18:51:00Z",
   "categories": [
     {
       "id": "egypt",
@@ -111,6 +111,16 @@
       "id": "oceania",
       "name": "Australia & NZ",
       "nameAr": "أستراليا ونيوزيلندا"
+    },
+    {
+      "id": "asia",
+      "name": "Asia",
+      "nameAr": "آسيا"
+    },
+    {
+      "id": "africa",
+      "name": "Africa",
+      "nameAr": "أفريقيا"
     }
   ],
   "sources": [
@@ -101443,6 +101453,7209 @@
       "quality": {
         "score": 0.895,
         "postsPerDay": 14.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-indian-express",
+      "name": "The Indian Express",
+      "nameAr": "ذا إنديان إكسبرس",
+      "homepage": "https://indianexpress.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "News, business, technology, sports, and opinion from India.",
+      "descriptionAr": "أخبار واقتصاد وتقنية ورياضة ومقالات رأي من الهند.",
+      "feeds": [
+        {
+          "url": "https://indianexpress.com/section/india/feed/",
+          "section": "india"
+        },
+        {
+          "url": "https://indianexpress.com/section/world/feed/",
+          "section": "world"
+        },
+        {
+          "url": "https://indianexpress.com/section/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://indianexpress.com/section/technology/feed/",
+          "section": "technology"
+        },
+        {
+          "url": "https://indianexpress.com/section/sports/feed/",
+          "section": "sports"
+        },
+        {
+          "url": "https://indianexpress.com/section/opinion/feed/",
+          "section": "opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 84.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "hindustan-times",
+      "name": "Hindustan Times",
+      "nameAr": "هندوستان تايمز",
+      "homepage": "https://www.hindustantimes.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "News, business, and sports from India.",
+      "descriptionAr": "أخبار واقتصاد ورياضة من الهند.",
+      "feeds": [
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+          "section": "india"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+          "section": "business"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 101.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "nameAr": "ذا واير",
+      "homepage": "https://thewire.in",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Independent news and analysis from India.",
+      "descriptionAr": "أخبار وتحليلات مستقلة من الهند.",
+      "feeds": [
+        {
+          "url": "https://feeds.thewire.in/home.xml",
+          "section": "general"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 9.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "theprint",
+      "name": "ThePrint",
+      "nameAr": "ذا برينت",
+      "homepage": "https://theprint.in",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "News, economy, and opinion from India.",
+      "descriptionAr": "أخبار واقتصاد ومقالات رأي من الهند.",
+      "feeds": [
+        {
+          "url": "https://theprint.in/category/india/feed/",
+          "section": "india"
+        },
+        {
+          "url": "https://theprint.in/category/economy/feed/",
+          "section": "economy"
+        },
+        {
+          "url": "https://theprint.in/category/opinion/feed/",
+          "section": "opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 264.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "medianama",
+      "name": "MediaNama",
+      "nameAr": "ميديا ناما",
+      "homepage": "https://www.medianama.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Technology and digital policy news from India.",
+      "descriptionAr": "أخبار التقنية والسياسات الرقمية من الهند.",
+      "feeds": [
+        {
+          "url": "https://www.medianama.com/feed/",
+          "section": "tech-policy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 13.3,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "inc42",
+      "name": "Inc42",
+      "nameAr": "إنك 42",
+      "homepage": "https://inc42.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Startup and technology business news from India.",
+      "descriptionAr": "أخبار الشركات الناشئة وأعمال التقنية من الهند.",
+      "feeds": [
+        {
+          "url": "https://inc42.com/startups/feed/",
+          "section": "startups"
+        },
+        {
+          "url": "https://inc42.com/buzz/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 10.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sportstar",
+      "name": "Sportstar",
+      "nameAr": "سبورت ستار",
+      "homepage": "https://sportstar.thehindu.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Sports news from India.",
+      "descriptionAr": "أخبار رياضية من الهند.",
+      "feeds": [
+        {
+          "url": "https://sportstar.thehindu.com/feeder/default.rss",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 76.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "khel-now",
+      "name": "Khel Now",
+      "nameAr": "خيل ناو",
+      "homepage": "https://khelnow.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Football and sports news from India.",
+      "descriptionAr": "أخبار كرة القدم والرياضة من الهند.",
+      "feeds": [
+        {
+          "url": "https://khelnow.com/feed",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 80.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-standard-ke",
+      "name": "The Standard",
+      "nameAr": "ذا ستاندرد",
+      "homepage": "https://www.standardmedia.co.ke",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football",
+        "opinion"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "News, business, sports, and opinion from Kenya.",
+      "descriptionAr": "أخبار واقتصاد ورياضة ومقالات رأي من كينيا.",
+      "feeds": [
+        {
+          "url": "https://www.standardmedia.co.ke/rss/kenya.php",
+          "section": "kenya"
+        },
+        {
+          "url": "https://www.standardmedia.co.ke/rss/business.php",
+          "section": "business"
+        },
+        {
+          "url": "https://www.standardmedia.co.ke/rss/sports.php",
+          "section": "sports"
+        },
+        {
+          "url": "https://www.standardmedia.co.ke/rss/opinion.php",
+          "section": "opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 16.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kenya-broadcasting-corporation-kbc",
+      "name": "Kenya Broadcasting Corporation (KBC)",
+      "nameAr": "هيئة الإذاعة الكينية (KBC)",
+      "homepage": "https://www.kbc.co.ke",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Public broadcasting news and business from Kenya.",
+      "descriptionAr": "أخبار واقتصاد من هيئة الإذاعة العامة الكينية.",
+      "feeds": [
+        {
+          "url": "https://www.kbc.co.ke/category/news/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://www.kbc.co.ke/category/business/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 18.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "capital-fm-news",
+      "name": "Capital FM News",
+      "nameAr": "كابيتال إف إم نيوز",
+      "homepage": "https://www.capitalfm.co.ke/news/",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "News, business, and sports from Kenya.",
+      "descriptionAr": "أخبار واقتصاد ورياضة من كينيا.",
+      "feeds": [
+        {
+          "url": "https://www.capitalfm.co.ke/news/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://www.capitalfm.co.ke/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://www.capitalfm.co.ke/sports/feed/",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 43.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "business-today-kenya",
+      "name": "Business Today Kenya",
+      "nameAr": "بيزنس توداي كينيا",
+      "homepage": "https://businesstoday.co.ke",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Business and finance news from Kenya.",
+      "descriptionAr": "أخبار الأعمال والمال من كينيا.",
+      "feeds": [
+        {
+          "url": "https://businesstoday.co.ke/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 13.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techtrendske",
+      "name": "TechTrendsKE",
+      "nameAr": "تيك تريندز كينيا",
+      "homepage": "https://techtrendske.co.ke",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Technology and startup news from Kenya.",
+      "descriptionAr": "أخبار التقنية والشركات الناشئة من كينيا.",
+      "feeds": [
+        {
+          "url": "https://techtrendske.co.ke/feed/",
+          "section": "tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 8.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-news-tz",
+      "name": "Daily News",
+      "nameAr": "ديلي نيوز",
+      "homepage": "https://dailynews.co.tz",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "tz",
+      "description": "Business and economic news from Tanzania.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من تنزانيا.",
+      "feeds": [
+        {
+          "url": "https://dailynews.co.tz/category/business/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.47,
+        "postsPerDay": 3.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-chanzo",
+      "name": "The Chanzo",
+      "nameAr": "ذا تشانزو",
+      "homepage": "https://thechanzo.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "tz",
+      "description": "Independent news and analysis from Tanzania.",
+      "descriptionAr": "أخبار وتحليلات مستقلة من تنزانيا.",
+      "feeds": [
+        {
+          "url": "https://thechanzo.com/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.59,
+        "postsPerDay": 8.9,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "tanzaniainvest",
+      "name": "TanzaniaInvest",
+      "nameAr": "تنزانيا إنفست",
+      "homepage": "https://www.tanzaniainvest.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "tz",
+      "description": "Business, finance, and investment news from Tanzania.",
+      "descriptionAr": "أخبار الأعمال والمال والاستثمار من تنزانيا.",
+      "feeds": [
+        {
+          "url": "https://www.tanzaniainvest.com/feed",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "tanzania-times",
+      "name": "Tanzania Times",
+      "nameAr": "تنزانيا تايمز",
+      "homepage": "https://tanzaniatimes.net",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "tz",
+      "description": "General news from Tanzania.",
+      "descriptionAr": "أخبار عامة من تنزانيا.",
+      "feeds": [
+        {
+          "url": "https://tanzaniatimes.net/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 3.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-arusha-news",
+      "name": "The Arusha News",
+      "nameAr": "ذا أروشا نيوز",
+      "homepage": "https://arushanews.co.tz",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "tz",
+      "description": "Local and national news from Arusha, Tanzania.",
+      "descriptionAr": "أخبار محلية ووطنية من أروشا في تنزانيا.",
+      "feeds": [
+        {
+          "url": "https://arushanews.co.tz/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 240.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-independent-uganda",
+      "name": "The Independent Uganda",
+      "nameAr": "ذا إندبندنت أوغندا",
+      "homepage": "https://www.independent.co.ug",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "News and business from Uganda.",
+      "descriptionAr": "أخبار واقتصاد من أوغندا.",
+      "feeds": [
+        {
+          "url": "https://www.independent.co.ug/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://www.independent.co.ug/business-news/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 22.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "uganda-broadcasting-corporation-ubc",
+      "name": "Uganda Broadcasting Corporation (UBC)",
+      "nameAr": "هيئة الإذاعة الأوغندية (UBC)",
+      "homepage": "https://ubc.go.ug",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "Public broadcasting news from Uganda.",
+      "descriptionAr": "أخبار من هيئة الإذاعة العامة الأوغندية.",
+      "feeds": [
+        {
+          "url": "https://ubc.go.ug/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 3.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "softpower-news",
+      "name": "SoftPower News",
+      "nameAr": "سوفت باور نيوز",
+      "homepage": "https://softpower.ug",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "General news from Uganda.",
+      "descriptionAr": "أخبار عامة من أوغندا.",
+      "feeds": [
+        {
+          "url": "https://softpower.ug/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 4.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ceo-east-africa",
+      "name": "CEO East Africa",
+      "nameAr": "سي إي أو شرق أفريقيا",
+      "homepage": "https://www.ceo.co.ug",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "Business and executive news from Uganda and East Africa.",
+      "descriptionAr": "أخبار الأعمال والإدارة التنفيذية من أوغندا وشرق أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.ceo.co.ug/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.74,
+        "postsPerDay": 4.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kawowo-sports",
+      "name": "Kawowo Sports",
+      "nameAr": "كاوواو سبورتس",
+      "homepage": "https://kawowo.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "Sports news from Uganda.",
+      "descriptionAr": "أخبار رياضية من أوغندا.",
+      "feeds": [
+        {
+          "url": "https://kawowo.com/feed/",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 25.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "uganda-muslim-supreme-council-umsc",
+      "name": "Uganda Muslim Supreme Council (UMSC)",
+      "nameAr": "المجلس الإسلامي الأعلى في أوغندا",
+      "homepage": "https://umsc.or.ug",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "ug",
+      "description": "Islamic community news from Uganda.",
+      "descriptionAr": "أخبار المجتمع الإسلامي في أوغندا.",
+      "feeds": [
+        {
+          "url": "https://umsc.or.ug/feed/",
+          "section": "islamic"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "addis-fortune",
+      "name": "Addis Fortune",
+      "nameAr": "أديس فورتشن",
+      "homepage": "https://addisfortune.news",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "Business and economic news from Ethiopia.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://addisfortune.news/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "capital-ethiopia",
+      "name": "Capital Ethiopia",
+      "nameAr": "كابيتال إثيوبيا",
+      "homepage": "https://www.capitalethiopia.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "Business and economic news from Ethiopia.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://www.capitalethiopia.com/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 9.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ethiopia-insight",
+      "name": "Ethiopia Insight",
+      "nameAr": "إثيوبيا إنسايت",
+      "homepage": "https://www.ethiopia-insight.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "opinion"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "Political analysis and opinion from Ethiopia.",
+      "descriptionAr": "تحليلات سياسية ومقالات رأي من إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://www.ethiopia-insight.com/feed/",
+          "section": "opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.69,
+        "postsPerDay": 0.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "fana-media-corporation",
+      "name": "Fana Media Corporation",
+      "nameAr": "فانا الإعلامية",
+      "homepage": "https://www.fanamc.com/english/",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "State-affiliated news from Ethiopia.",
+      "descriptionAr": "أخبار من مؤسسة فانا الإعلامية في إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://www.fanamc.com/english/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 8.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "new-business-ethiopia",
+      "name": "New Business Ethiopia",
+      "nameAr": "نيو بيزنس إثيوبيا",
+      "homepage": "https://newbusinessethiopia.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "Business and economic news from Ethiopia.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://newbusinessethiopia.com/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.45,
+        "postsPerDay": 0.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ethiopian-business-review",
+      "name": "Ethiopian Business Review",
+      "nameAr": "إثيوبيان بيزنس ريفيو",
+      "homepage": "https://ethiopianbusinessreview.net",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "et",
+      "description": "Business and finance magazine from Ethiopia.",
+      "descriptionAr": "مجلة أعمال ومال من إثيوبيا.",
+      "feeds": [
+        {
+          "url": "https://ethiopianbusinessreview.net/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.73,
+        "postsPerDay": 4.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-new-times",
+      "name": "The New Times",
+      "nameAr": "ذا نيو تايمز",
+      "homepage": "https://www.newtimes.co.rw",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "rw",
+      "description": "General news from Rwanda.",
+      "descriptionAr": "أخبار عامة من رواندا.",
+      "feeds": [
+        {
+          "url": "https://www.newtimes.co.rw/rss/section/1",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.45,
+        "postsPerDay": 1.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kt-press",
+      "name": "KT Press",
+      "nameAr": "كي تي برس",
+      "homepage": "https://www.ktpress.rw",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "rw",
+      "description": "General news from Rwanda.",
+      "descriptionAr": "أخبار عامة من رواندا.",
+      "feeds": [
+        {
+          "url": "https://www.ktpress.rw/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.74,
+        "postsPerDay": 4.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "taarifa-rwanda",
+      "name": "Taarifa Rwanda",
+      "nameAr": "تاريفا رواندا",
+      "homepage": "https://taarifa.rw",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "rw",
+      "description": "News and analysis from Rwanda.",
+      "descriptionAr": "أخبار وتحليلات من رواندا.",
+      "feeds": [
+        {
+          "url": "https://taarifa.rw/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 3.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "top-africa-news",
+      "name": "Top Africa News",
+      "nameAr": "توب أفريكا نيوز",
+      "homepage": "https://www.topafricanews.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "world",
+        "business"
+      ],
+      "region": "africa",
+      "country": "rw",
+      "description": "News and development coverage from Rwanda and Africa.",
+      "descriptionAr": "أخبار وتغطية تنموية من رواندا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.topafricanews.com/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.68,
+        "postsPerDay": 2.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "into-rwanda",
+      "name": "Into Rwanda",
+      "nameAr": "إنتو رواندا",
+      "homepage": "https://intorwanda.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "rw",
+      "description": "News and economic coverage from Rwanda.",
+      "descriptionAr": "أخبار وتغطية اقتصادية من رواندا.",
+      "feeds": [
+        {
+          "url": "https://intorwanda.com/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.45,
+        "postsPerDay": 0.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "free-malaysia-today",
+      "name": "Free Malaysia Today",
+      "nameAr": "فري ماليزيا توداي",
+      "homepage": "https://www.freemalaysiatoday.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "News, business, sports, and opinion from Malaysia.",
+      "descriptionAr": "أخبار واقتصاد ورياضة ومقالات رأي من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://www.freemalaysiatoday.com/feeds/rss/nation",
+          "section": "Nation"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/feeds/rss/business",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/feeds/rss/sports",
+          "section": "Sports"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/feeds/rss/opinion",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 80.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "malay-mail",
+      "name": "Malay Mail",
+      "nameAr": "ملاي ميل",
+      "homepage": "https://www.malaymail.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech",
+        "football"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "News, finance, technology, and sports from Malaysia.",
+      "descriptionAr": "أخبار ومال وتقنية ورياضة من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://www.malaymail.com/feed/rss/malaysia",
+          "section": "Malaysia"
+        },
+        {
+          "url": "https://www.malaymail.com/feed/rss/money",
+          "section": "Money"
+        },
+        {
+          "url": "https://www.malaymail.com/feed/rss/tech-gadgets",
+          "section": "Tech"
+        },
+        {
+          "url": "https://www.malaymail.com/feed/rss/sports",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 145.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "malaysiakini",
+      "name": "Malaysiakini",
+      "nameAr": "ماليزيا كيني",
+      "homepage": "https://www.malaysiakini.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "Independent news and commentary from Malaysia.",
+      "descriptionAr": "أخبار وتعليقات مستقلة من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://www.malaysiakini.com/rss/en/news.rss",
+          "section": "News"
+        },
+        {
+          "url": "https://www.malaysiakini.com/rss/en/columns.rss",
+          "section": "Columns"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 12.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-sun-malaysia",
+      "name": "The Sun Malaysia",
+      "nameAr": "ذا صن ماليزيا",
+      "homepage": "https://www.thesun.my",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "General news from Malaysia.",
+      "descriptionAr": "أخبار عامة من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://www.thesun.my/rss",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 73.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lowyat-net",
+      "name": "Lowyat.NET",
+      "nameAr": "لو يات نت",
+      "homepage": "https://www.lowyat.net",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "Technology and consumer electronics news from Malaysia.",
+      "descriptionAr": "أخبار التقنية والإلكترونيات الاستهلاكية من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://www.lowyat.net/feed/",
+          "section": "Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "soyacincau",
+      "name": "SoyaCincau",
+      "nameAr": "سويا سينكاو",
+      "homepage": "https://soyacincau.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "Technology, telecom, and EV news from Malaysia.",
+      "descriptionAr": "أخبار التقنية والاتصالات والسيارات الكهربائية من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://soyacincau.com/feed/",
+          "section": "Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "fintech-news-malaysia",
+      "name": "Fintech News Malaysia",
+      "nameAr": "فينتك نيوز ماليزيا",
+      "homepage": "https://fintechnews.my",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "Fintech and financial services news from Malaysia.",
+      "descriptionAr": "أخبار التقنية المالية والخدمات المصرفية من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://fintechnews.my/feed/",
+          "section": "Fintech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 5.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "twentytwo13",
+      "name": "Twentytwo13",
+      "nameAr": "توينتي تو 13",
+      "homepage": "https://twentytwo13.my",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "my",
+      "description": "Independent news and sports from Malaysia.",
+      "descriptionAr": "أخبار ورياضة مستقلة من ماليزيا.",
+      "feeds": [
+        {
+          "url": "https://twentytwo13.my/category/news/feed/",
+          "section": "News"
+        },
+        {
+          "url": "https://twentytwo13.my/category/sports/feed/",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.7,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "antara-news",
+      "name": "Antara News",
+      "nameAr": "وكالة أنباء أنتارا",
+      "homepage": "https://en.antaranews.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "Official Indonesian news agency covering world and business news.",
+      "descriptionAr": "وكالة الأنباء الإندونيسية الرسمية لتغطية الأخبار العالمية والاقتصادية.",
+      "feeds": [
+        {
+          "url": "https://en.antaranews.com/rss/business-investment.xml",
+          "section": "Business & Investment"
+        },
+        {
+          "url": "https://en.antaranews.com/rss/world.xml",
+          "section": "World"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 16.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "independent-observer",
+      "name": "Independent Observer",
+      "nameAr": "إندبندنت أوبزرفر",
+      "homepage": "https://observerid.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "News and opinion from Indonesia.",
+      "descriptionAr": "أخبار ومقالات رأي من إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://observerid.com/feed/",
+          "section": "News & Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 9.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "fintech-news-indonesia",
+      "name": "Fintech News Indonesia",
+      "nameAr": "فينتك نيوز إندونيسيا",
+      "homepage": "https://fintechnews.id",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "Fintech and banking news from Indonesia.",
+      "descriptionAr": "أخبار التقنية المالية والمصرفية من إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://fintechnews.id/feed/",
+          "section": "Fintech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.48,
+        "postsPerDay": 1.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-bali-times",
+      "name": "The Bali Times",
+      "nameAr": "ذا بالي تايمز",
+      "homepage": "https://www.thebalitimes.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "Local news from Bali, Indonesia.",
+      "descriptionAr": "أخبار محلية من بالي في إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://www.thebalitimes.com/feed/",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.67,
+        "postsPerDay": 2.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "indonesia-expat",
+      "name": "Indonesia Expat",
+      "nameAr": "إندونيسيا إكسبات",
+      "homepage": "https://indonesiaexpat.id",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "News for expatriates and residents in Indonesia.",
+      "descriptionAr": "أخبار للمقيمين والمغتربين في إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://indonesiaexpat.id/category/news/feed/",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.47,
+        "postsPerDay": 0.9,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "cna",
+      "name": "CNA",
+      "nameAr": "سي إن إيه",
+      "homepage": "https://www.channelnewsasia.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "sg",
+      "description": "News, business, sports, and world coverage from Singapore.",
+      "descriptionAr": "أخبار واقتصاد ورياضة وتغطية عالمية من سنغافورة.",
+      "feeds": [
+        {
+          "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416",
+          "section": "Singapore"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10296",
+          "section": "Sport"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+          "section": "World"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 51.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "singapore-business-review",
+      "name": "Singapore Business Review",
+      "nameAr": "سنغافورة بيزنس ريفيو",
+      "homepage": "https://sbr.com.sg",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "sg",
+      "description": "Business and financial news from Singapore.",
+      "descriptionAr": "أخبار الأعمال والمال من سنغافورة.",
+      "feeds": [
+        {
+          "url": "https://sbr.com.sg/rss.xml",
+          "section": "Business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.59,
+        "postsPerDay": 22.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "e27",
+      "name": "e27",
+      "nameAr": "إي 27",
+      "homepage": "https://e27.co",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "sg",
+      "description": "Startup and technology news from Singapore and Southeast Asia.",
+      "descriptionAr": "أخبار الشركات الناشئة والتقنية من سنغافورة وجنوب شرق آسيا.",
+      "feeds": [
+        {
+          "url": "https://e27.co/index_wp.php/feed/",
+          "section": "Startups & Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 12.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "technode-global",
+      "name": "TechNode Global",
+      "nameAr": "تيك نود غلوبال",
+      "homepage": "https://technode.global",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "sg",
+      "description": "Technology and startup news from Singapore and Asia.",
+      "descriptionAr": "أخبار التقنية والشركات الناشئة من سنغافورة وآسيا.",
+      "feeds": [
+        {
+          "url": "https://technode.global/feed/",
+          "section": "Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 15.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "fintech-news-singapore",
+      "name": "Fintech News Singapore",
+      "nameAr": "فينتك نيوز سنغافورة",
+      "homepage": "https://fintechnews.sg",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "sg",
+      "description": "Fintech and banking news from Singapore.",
+      "descriptionAr": "أخبار التقنية المالية والمصرفية من سنغافورة.",
+      "feeds": [
+        {
+          "url": "https://fintechnews.sg/feed/",
+          "section": "Fintech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 10.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-scoop",
+      "name": "The Scoop",
+      "nameAr": "ذا سكوب",
+      "homepage": "https://thescoop.co",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "bn",
+      "description": "General news from Brunei.",
+      "descriptionAr": "أخبار عامة من بروناي.",
+      "feeds": [
+        {
+          "url": "https://thescoop.co/category/news/feed/",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.32,
+        "postsPerDay": 0.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-bruneian",
+      "name": "The Bruneian",
+      "nameAr": "ذا برونايان",
+      "homepage": "https://thebruneian.news",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "bn",
+      "description": "Business and technology news from Brunei.",
+      "descriptionAr": "أخبار الأعمال والتكنولوجيا من بروناي.",
+      "feeds": [
+        {
+          "url": "https://thebruneian.news/feed/",
+          "section": "News & Business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "biz-brunei",
+      "name": "Biz Brunei",
+      "nameAr": "بيز بروناي",
+      "homepage": "https://www.bizbrunei.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "bn",
+      "description": "Business and startup news from Brunei.",
+      "descriptionAr": "أخبار الأعمال والشركات الناشئة من بروناي.",
+      "feeds": [
+        {
+          "url": "https://www.bizbrunei.com/feed/",
+          "section": "Business & Startups"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.28,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "brusports-news",
+      "name": "BruSports News",
+      "nameAr": "بروسبورتس نيوز",
+      "homepage": "https://www.brusports.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "bn",
+      "description": "Sports news from Brunei.",
+      "descriptionAr": "أخبار الرياضة من بروناي.",
+      "feeds": [
+        {
+          "url": "https://www.brusports.com/feed/",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "philippine-daily-inquirer",
+      "name": "Philippine Daily Inquirer",
+      "nameAr": "فليبين ديلي إنكوايرر",
+      "homepage": "https://www.inquirer.net",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "tech",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "News, technology, sports, and opinion from the Philippines.",
+      "descriptionAr": "أخبار وتكنولوجيا ورياضة ومقالات رأي من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://newsinfo.inquirer.net/feed",
+          "section": "News"
+        },
+        {
+          "url": "https://technology.inquirer.net/feed",
+          "section": "Technology"
+        },
+        {
+          "url": "https://sports.inquirer.net/feed",
+          "section": "Sports"
+        },
+        {
+          "url": "https://opinion.inquirer.net/feed",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 87.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-philippine-star",
+      "name": "The Philippine Star",
+      "nameAr": "ذا فليبين ستار",
+      "homepage": "https://www.philstar.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "News, business, sports, and opinion from the Philippines.",
+      "descriptionAr": "أخبار وأعمال ورياضة ومقالات رأي من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://www.philstar.com/rss/headlines",
+          "section": "Headlines"
+        },
+        {
+          "url": "https://www.philstar.com/rss/business",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.philstar.com/rss/sports",
+          "section": "Sports"
+        },
+        {
+          "url": "https://www.philstar.com/rss/opinion",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 400.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "rappler",
+      "name": "Rappler",
+      "nameAr": "رابلر",
+      "homepage": "https://www.rappler.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech",
+        "football"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "News, business, technology, and sports from the Philippines.",
+      "descriptionAr": "أخبار وأعمال وتكنولوجيا ورياضة من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://www.rappler.com/nation/feed/",
+          "section": "Nation"
+        },
+        {
+          "url": "https://www.rappler.com/business/feed/",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.rappler.com/technology/feed/",
+          "section": "Technology"
+        },
+        {
+          "url": "https://www.rappler.com/sports/feed/",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 7.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gma-news-online",
+      "name": "GMA News Online",
+      "nameAr": "جي إم إيه نيوز أونلاين",
+      "homepage": "https://www.gmanetwork.com/news/",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech",
+        "football",
+        "science"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "News, business, sports, and science from the Philippines.",
+      "descriptionAr": "أخبار وأعمال ورياضة وعلوم من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://data.gmanews.tv/gno/rss/news/feed.xml",
+          "section": "News"
+        },
+        {
+          "url": "https://data.gmanews.tv/gno/rss/money/feed.xml",
+          "section": "Money"
+        },
+        {
+          "url": "https://data.gmanews.tv/gno/rss/sports/feed.xml",
+          "section": "Sports"
+        },
+        {
+          "url": "https://data.gmanews.tv/gno/rss/scitech/feed.xml",
+          "section": "SciTech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 49.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-manila-times",
+      "name": "The Manila Times",
+      "nameAr": "ذا مانيلا تايمز",
+      "homepage": "https://www.manilatimes.net",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "News, business, sports, and opinion from the Philippines.",
+      "descriptionAr": "أخبار وأعمال ورياضة ومقالات رأي من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://www.manilatimes.net/news/feed/",
+          "section": "News"
+        },
+        {
+          "url": "https://www.manilatimes.net/business/feed/",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.manilatimes.net/sports/feed/",
+          "section": "Sports"
+        },
+        {
+          "url": "https://www.manilatimes.net/opinion/feed/",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 119.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "businessworld",
+      "name": "BusinessWorld",
+      "nameAr": "بيزنس وورلد",
+      "homepage": "https://www.bworldonline.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "Business and economic news from the Philippines.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://www.bworldonline.com/feed/",
+          "section": "Business & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 500,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "mindanews",
+      "name": "MindaNews",
+      "nameAr": "ميندانيوز",
+      "homepage": "https://mindanews.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "Independent news and commentary from Mindanao in the Philippines.",
+      "descriptionAr": "أخبار وتعليقات مستقلة من مينداناو في الفلبين.",
+      "feeds": [
+        {
+          "url": "https://mindanews.com/feed/",
+          "section": "Mindanao & Bangsamoro News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 6.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "bangsamoro-information-office",
+      "name": "Bangsamoro Information Office",
+      "nameAr": "مكتب إعلام بانغسامورو",
+      "homepage": "https://bangsamoro.gov.ph",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "Official news from the Bangsamoro autonomous region in the Philippines.",
+      "descriptionAr": "أخبار رسمية من إقليم بانغسامورو ذي الحكم الذاتي في الفلبين.",
+      "feeds": [
+        {
+          "url": "https://bangsamoro.gov.ph/feed/",
+          "section": "Bangsamoro News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.42,
+        "postsPerDay": 60.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "yugatech",
+      "name": "YugaTech",
+      "nameAr": "يوغاتك",
+      "homepage": "https://www.yugatech.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "Technology news and gadget reviews from the Philippines.",
+      "descriptionAr": "أخبار التكنولوجيا ومراجعات الأجهزة من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://www.yugatech.com/feed/",
+          "section": "Technology"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 7.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "newsbytes-ph",
+      "name": "Newsbytes.PH",
+      "nameAr": "نيوزبايتس الفلبين",
+      "homepage": "https://newsbytes.ph",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "ICT and technology business news from the Philippines.",
+      "descriptionAr": "أخبار تكنولوجيا المعلومات والأعمال التقنية من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://newsbytes.ph/feed/",
+          "section": "ICT & Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 10.4,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "tiebreaker-times",
+      "name": "Tiebreaker Times",
+      "nameAr": "تايبريكر تايمز",
+      "homepage": "https://tiebreakertimes.com.ph",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "ph",
+      "description": "Sports news from the Philippines.",
+      "descriptionAr": "أخبار الرياضة من الفلبين.",
+      "feeds": [
+        {
+          "url": "https://tiebreakertimes.com.ph/feed",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 65.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "premium-times",
+      "name": "Premium Times",
+      "nameAr": "بريميوم تايمز",
+      "homepage": "https://www.premiumtimesng.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "News, business, and sports from Nigeria.",
+      "descriptionAr": "أخبار وأعمال ورياضة من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://www.premiumtimesng.com/category/news/feed",
+          "section": "news"
+        },
+        {
+          "url": "https://www.premiumtimesng.com/category/business/business-news/feed",
+          "section": "business"
+        },
+        {
+          "url": "https://www.premiumtimesng.com/category/sports/feed",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 45.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "nameAr": "فانغارد",
+      "homepage": "https://www.vanguardngr.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Business and sports news from Nigeria.",
+      "descriptionAr": "أخبار الأعمال والرياضة من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://www.vanguardngr.com/category/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://www.vanguardngr.com/category/sports/feed/",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 15.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-trust",
+      "name": "Daily Trust",
+      "nameAr": "ديلي تراست",
+      "homepage": "https://dailytrust.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "News from Nigeria.",
+      "descriptionAr": "أخبار من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://dailytrust.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 28.3,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership",
+      "nameAr": "ليدرشيب",
+      "homepage": "https://leadership.ng",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "News from Nigeria.",
+      "descriptionAr": "أخبار من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://leadership.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 184.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "nameAr": "بلوبرينت",
+      "homepage": "https://blueprint.ng",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "News from Nigeria.",
+      "descriptionAr": "أخبار من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://blueprint.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 200.7,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "businessday-nigeria",
+      "name": "BusinessDay Nigeria",
+      "nameAr": "بيزنس داي نيجيريا",
+      "homepage": "https://businessday.ng",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Business and economic news from Nigeria.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://businessday.ng/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 120.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "nairametrics",
+      "name": "Nairametrics",
+      "nameAr": "نايرامتريكس",
+      "homepage": "https://nairametrics.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Financial and business news from Nigeria.",
+      "descriptionAr": "أخبار المال والأعمال من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://nairametrics.com/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 17.7,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techcabal",
+      "name": "TechCabal",
+      "nameAr": "تيك كابال",
+      "homepage": "https://techcabal.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Technology and startup news from Nigeria and Africa.",
+      "descriptionAr": "أخبار التكنولوجيا والشركات الناشئة من نيجيريا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://techcabal.com/feed/",
+          "section": "tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 2.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "technext",
+      "name": "Technext",
+      "nameAr": "تيك نيكست",
+      "homepage": "https://technext24.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Technology and business news from Nigeria.",
+      "descriptionAr": "أخبار التكنولوجيا والأعمال من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://technext24.com/feed/",
+          "section": "tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 7.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "complete-sports",
+      "name": "Complete Sports",
+      "nameAr": "كومبليت سبورتس",
+      "homepage": "https://www.completesports.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Sports and football news from Nigeria.",
+      "descriptionAr": "أخبار الرياضة وكرة القدم من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://www.completesports.com/feed/",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 21.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "soccernet-ng",
+      "name": "Soccernet.ng",
+      "nameAr": "سوكرنت نيجيريا",
+      "homepage": "https://soccernet.ng",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Football news from Nigeria.",
+      "descriptionAr": "أخبار كرة القدم من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://soccernet.ng/feed/",
+          "section": "football"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 16.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "muslim-news-nigeria",
+      "name": "Muslim News Nigeria",
+      "nameAr": "مسلم نيوز نيجيريا",
+      "homepage": "https://muslimnews.com.ng",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Islamic and Muslim community news from Nigeria.",
+      "descriptionAr": "أخبار إسلامية وأخبار المجتمع المسلم في نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://muslimnews.com.ng/feed/",
+          "section": "islamic"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "myjoyonline",
+      "name": "MyJoyOnline",
+      "nameAr": "ماي جوي أونلاين",
+      "homepage": "https://www.myjoyonline.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://www.myjoyonline.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 55.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ghanaweb",
+      "name": "GhanaWeb",
+      "nameAr": "غانا ويب",
+      "homepage": "https://www.ghanaweb.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://cdn.ghanaweb.com/feed/newsfeed.xml",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 41.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "3news",
+      "name": "3News",
+      "nameAr": "ثري نيوز",
+      "homepage": "https://3news.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://3news.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 111.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gbc-ghana-online",
+      "name": "GBC Ghana Online",
+      "nameAr": "جي بي سي غانا أونلاين",
+      "homepage": "https://www.gbcghanaonline.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "Public broadcasting news from Ghana.",
+      "descriptionAr": "أخبار الإذاعة والتلفزيون العام في غانا.",
+      "feeds": [
+        {
+          "url": "https://www.gbcghanaonline.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 22.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ghanaian-times",
+      "name": "Ghanaian Times",
+      "nameAr": "غانايان تايمز",
+      "homepage": "https://ghanaiantimes.com.gh",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://ghanaiantimes.com.gh/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.29,
+        "postsPerDay": 12.7,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-guide-network",
+      "name": "Daily Guide Network",
+      "nameAr": "ديلي غايد نتورك",
+      "homepage": "https://dailyguidenetwork.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://dailyguidenetwork.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 7.1,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "starr-fm-online",
+      "name": "Starr FM Online",
+      "nameAr": "ستار إف إم أونلاين",
+      "homepage": "https://starrfm.com.gh",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://starrfm.com.gh/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "mynewsgh",
+      "name": "MyNewsGh",
+      "nameAr": "ماي نيوز غانا",
+      "homepage": "https://www.mynewsgh.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "News from Ghana.",
+      "descriptionAr": "أخبار من غانا.",
+      "feeds": [
+        {
+          "url": "https://www.mynewsgh.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 41.7,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ghana-business-news",
+      "name": "Ghana Business News",
+      "nameAr": "غانا بيزنس نيوز",
+      "homepage": "https://www.ghanabusinessnews.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "Business and economic news from Ghana.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من غانا.",
+      "feeds": [
+        {
+          "url": "https://www.ghanabusinessnews.com/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 8.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "norvan-reports",
+      "name": "Norvan Reports",
+      "nameAr": "نورفان ريبورتس",
+      "homepage": "https://norvanreports.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "Business and financial news from Ghana and Africa.",
+      "descriptionAr": "أخبار المال والأعمال من غانا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://norvanreports.com/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 108.2,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "tech-labari",
+      "name": "Tech Labari",
+      "nameAr": "تيك لاباري",
+      "homepage": "https://techlabari.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "Technology and startup news from Ghana and Africa.",
+      "descriptionAr": "أخبار التكنولوجيا والشركات الناشئة من غانا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://techlabari.com/feed/",
+          "section": "tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.66,
+        "postsPerDay": 1.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-ghanaian-minaret",
+      "name": "The Ghanaian Minaret",
+      "nameAr": "ذا غانايان ميناريت",
+      "homepage": "https://ghanaianminaret.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "gh",
+      "description": "Islamic and Muslim community news from Ghana.",
+      "descriptionAr": "أخبار إسلامية وأخبار المجتمع المسلم في غانا.",
+      "feeds": [
+        {
+          "url": "https://ghanaianminaret.com/feed/",
+          "section": "islamic"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.45,
+        "postsPerDay": 0.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-point",
+      "name": "The Point",
+      "nameAr": "ذا بوينت",
+      "homepage": "https://thepoint.gm",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gm",
+      "description": "News from The Gambia.",
+      "descriptionAr": "أخبار من غامبيا.",
+      "feeds": [
+        {
+          "url": "https://thepoint.gm/posts/rss/xml",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.59,
+        "postsPerDay": 192.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-alkamba-times",
+      "name": "The Alkamba Times",
+      "nameAr": "ذا ألكامبا تايمز",
+      "homepage": "https://alkambatimes.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gm",
+      "description": "News from The Gambia.",
+      "descriptionAr": "أخبار من غامبيا.",
+      "feeds": [
+        {
+          "url": "https://alkambatimes.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 8.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gambiana",
+      "name": "Gambiana",
+      "nameAr": "غامبيانا",
+      "homepage": "https://gambiana.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gm",
+      "description": "News from The Gambia.",
+      "descriptionAr": "أخبار من غامبيا.",
+      "feeds": [
+        {
+          "url": "https://gambiana.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 8.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-gambia-journal",
+      "name": "The Gambia Journal",
+      "nameAr": "ذا غامبيا جورنال",
+      "homepage": "https://gambiaj.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "gm",
+      "description": "News from The Gambia.",
+      "descriptionAr": "أخبار من غامبيا.",
+      "feeds": [
+        {
+          "url": "https://gambiaj.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 5.3,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gambia-football-federation",
+      "name": "Gambia Football Federation",
+      "nameAr": "اتحاد غامبيا لكرة القدم",
+      "homepage": "https://gambiaff.org",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "gm",
+      "description": "Official football news from The Gambia.",
+      "descriptionAr": "أخبار كرة القدم الرسمية من غامبيا.",
+      "feeds": [
+        {
+          "url": "https://gambiaff.org/feed/",
+          "section": "football"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.59,
+        "postsPerDay": 0.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-calabash-newspaper",
+      "name": "The Calabash Newspaper",
+      "nameAr": "ذا كالاباش",
+      "homepage": "https://thecalabashnewspaper.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News from Sierra Leone.",
+      "descriptionAr": "أخبار من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://thecalabashnewspaper.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.59,
+        "postsPerDay": 240.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-sierra-leone-telegraph",
+      "name": "The Sierra Leone Telegraph",
+      "nameAr": "ذا سيراليون تلغراف",
+      "homepage": "https://www.thesierraleonetelegraph.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "world",
+        "opinion"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News and opinion from Sierra Leone and West Africa.",
+      "descriptionAr": "أخبار ومقالات رأي من سيراليون وغرب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.thesierraleonetelegraph.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.35,
+        "postsPerDay": 0.9,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ayv-news",
+      "name": "AYV News",
+      "nameAr": "إيه واي في نيوز",
+      "homepage": "https://ayvnews.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News from Sierra Leone.",
+      "descriptionAr": "أخبار من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://ayvnews.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.79,
+        "postsPerDay": 3.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "cocorioko",
+      "name": "Cocorioko",
+      "nameAr": "كوكوريوكو",
+      "homepage": "https://cocorioko.net",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "opinion"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News and political commentary from Sierra Leone.",
+      "descriptionAr": "أخبار وتعليقات سياسية من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://cocorioko.net/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 4.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "critique-echo",
+      "name": "Critique Echo",
+      "nameAr": "كريتيك إيكو",
+      "homepage": "https://www.critiqueecho.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "opinion"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News and commentary from Sierra Leone.",
+      "descriptionAr": "أخبار وتعليقات من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://www.critiqueecho.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.32,
+        "postsPerDay": 0.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "salone-compass",
+      "name": "Salone Compass",
+      "nameAr": "سالون كومباس",
+      "homepage": "https://salonecompassnews.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "News from Sierra Leone.",
+      "descriptionAr": "أخبار من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://salonecompassnews.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.72,
+        "postsPerDay": 3.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "football-sierra-leone",
+      "name": "Football Sierra Leone",
+      "nameAr": "فوتبول سيراليون",
+      "homepage": "https://footballsierraleone.net",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "Football news from Sierra Leone and Africa.",
+      "descriptionAr": "أخبار كرة القدم من سيراليون وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://footballsierraleone.net/feed/",
+          "section": "football"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "one-islam-media-network",
+      "name": "One Islam Media Network",
+      "nameAr": "شبكة ون إسلام الإعلامية",
+      "homepage": "https://oneislammedia.net",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "sl",
+      "description": "Islamic news from Sierra Leone.",
+      "descriptionAr": "أخبار إسلامية من سيراليون.",
+      "feeds": [
+        {
+          "url": "https://oneislammedia.net/feed/",
+          "section": "islamic"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "nameAr": "داون",
+      "homepage": "https://www.dawn.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "News, business, sports, and opinion from Pakistan.",
+      "descriptionAr": "أخبار وأعمال ورياضة ومقالات رأي من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.dawn.com/feeds/pakistan",
+          "section": "Pakistan"
+        },
+        {
+          "url": "https://www.dawn.com/feeds/world",
+          "section": "World"
+        },
+        {
+          "url": "https://www.dawn.com/feeds/business",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.dawn.com/feeds/tech",
+          "section": "Tech"
+        },
+        {
+          "url": "https://www.dawn.com/feeds/sport",
+          "section": "Sport"
+        },
+        {
+          "url": "https://www.dawn.com/feeds/opinion",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 68.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-express-tribune",
+      "name": "The Express Tribune",
+      "nameAr": "ذا إكسبرس تريبيون",
+      "homepage": "https://tribune.com.pk",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "News, business, technology, sports, and opinion from Pakistan.",
+      "descriptionAr": "أخبار وأعمال وتكنولوجيا ورياضة ومقالات رأي من باكستان.",
+      "feeds": [
+        {
+          "url": "https://tribune.com.pk/feed/pakistan",
+          "section": "Pakistan"
+        },
+        {
+          "url": "https://tribune.com.pk/feed/world",
+          "section": "World"
+        },
+        {
+          "url": "https://tribune.com.pk/feed/business",
+          "section": "Business"
+        },
+        {
+          "url": "https://tribune.com.pk/feed/technology",
+          "section": "Technology"
+        },
+        {
+          "url": "https://tribune.com.pk/feed/sports",
+          "section": "Sports"
+        },
+        {
+          "url": "https://tribune.com.pk/feed/opinion",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 3.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-news-international",
+      "name": "The News International",
+      "nameAr": "ذا نيوز إنترناشيونال",
+      "homepage": "https://www.thenews.com.pk",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "News, business, and sports from Pakistan.",
+      "descriptionAr": "أخبار وأعمال ورياضة من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.thenews.com.pk/rss/1/2",
+          "section": "World"
+        },
+        {
+          "url": "https://www.thenews.com.pk/rss/1/3",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.thenews.com.pk/rss/1/4",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 27.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "geo-news",
+      "name": "Geo News",
+      "nameAr": "جيو نيوز",
+      "homepage": "https://www.geo.tv",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "News, business, and sports from Pakistan.",
+      "descriptionAr": "أخبار وأعمال ورياضة من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.geo.tv/rss/1/1",
+          "section": "Pakistan"
+        },
+        {
+          "url": "https://www.geo.tv/rss/1/2",
+          "section": "World"
+        },
+        {
+          "url": "https://www.geo.tv/rss/1/3",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.geo.tv/rss/1/4",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 17.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "business-recorder",
+      "name": "Business Recorder",
+      "nameAr": "بيزنس ريكوردر",
+      "homepage": "https://www.brecorder.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "Business, finance, and technology news from Pakistan.",
+      "descriptionAr": "أخبار الأعمال والمال والتكنولوجيا من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.brecorder.com/feeds/latest-news",
+          "section": "Latest News"
+        },
+        {
+          "url": "https://www.brecorder.com/feeds/business-finance/companies",
+          "section": "Companies & Finance"
+        },
+        {
+          "url": "https://www.brecorder.com/feeds/technology",
+          "section": "Technology"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 55.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "propakistani",
+      "name": "ProPakistani",
+      "nameAr": "بروباكستاني",
+      "homepage": "https://propakistani.pk",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "Business and sports news from Pakistan.",
+      "descriptionAr": "أخبار الأعمال والرياضة من باكستان.",
+      "feeds": [
+        {
+          "url": "https://propakistani.pk/category/business/feed/",
+          "section": "Business"
+        },
+        {
+          "url": "https://propakistani.pk/category/sports/feed/",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 60.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techjuice",
+      "name": "TechJuice",
+      "nameAr": "تيك جوس",
+      "homepage": "https://www.techjuice.pk",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "Technology and startup news from Pakistan.",
+      "descriptionAr": "أخبار التكنولوجيا والشركات الناشئة من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.techjuice.pk/feed/",
+          "section": "Technology"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 18.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "phoneworld",
+      "name": "PhoneWorld",
+      "nameAr": "فون وورلد",
+      "homepage": "https://www.phoneworld.com.pk",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "Technology and telecom news from Pakistan.",
+      "descriptionAr": "أخبار التكنولوجيا والاتصالات من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.phoneworld.com.pk/feed/",
+          "section": "Tech & Telecom"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-nation-pk",
+      "name": "The Nation",
+      "nameAr": "ذا نيشن",
+      "homepage": "https://www.nation.com.pk",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "News from Pakistan.",
+      "descriptionAr": "أخبار من باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.nation.com.pk/rss/newspaper",
+          "section": "Newspaper"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 100.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-times",
+      "name": "Daily Times",
+      "nameAr": "ديلي تايمز",
+      "homepage": "https://dailytimes.com.pk",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "General and business news from Pakistan.",
+      "descriptionAr": "أخبار عامة واقتصادية من باكستان.",
+      "feeds": [
+        {
+          "url": "https://dailytimes.com.pk/pakistan/feed/",
+          "section": "Pakistan"
+        },
+        {
+          "url": "https://dailytimes.com.pk/business/feed/",
+          "section": "Business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 87.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "associated-press-of-pakistan",
+      "name": "Associated Press of Pakistan",
+      "nameAr": "وكالة الأنباء الباكستانية",
+      "homepage": "https://www.app.com.pk",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "pk",
+      "description": "State news agency of Pakistan.",
+      "descriptionAr": "وكالة الأنباء الرسمية في باكستان.",
+      "feeds": [
+        {
+          "url": "https://www.app.com.pk/feed/",
+          "section": "National & World"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 240.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-daily-star",
+      "name": "The Daily Star",
+      "nameAr": "ذا ديلي ستار",
+      "homepage": "https://www.thedailystar.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech",
+        "football",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "News, business, tech, sports, and opinion from Bangladesh.",
+      "descriptionAr": "أخبار عامة واقتصادية وتقنية ورياضية ومقالات رأي من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://www.thedailystar.net/business/rss.xml",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.thedailystar.net/tech-startup/rss.xml",
+          "section": "Tech & Startup"
+        },
+        {
+          "url": "https://www.thedailystar.net/sports/rss.xml",
+          "section": "Sports"
+        },
+        {
+          "url": "https://www.thedailystar.net/opinion/rss.xml",
+          "section": "Opinion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 281.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-business-standard",
+      "name": "The Business Standard",
+      "nameAr": "ذا بيزنس ستاندرد",
+      "homepage": "https://www.tbsnews.net",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "Business and general news from Bangladesh.",
+      "descriptionAr": "أخبار اقتصادية وعامة من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://www.tbsnews.net/top-news/rss.xml",
+          "section": "Top News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 130.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "dhaka-tribune",
+      "name": "Dhaka Tribune",
+      "nameAr": "دكا تريبيون",
+      "homepage": "https://www.dhakatribune.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "News from Bangladesh.",
+      "descriptionAr": "أخبار من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://www.dhakatribune.com/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 91.7,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "prothom-alo-english",
+      "name": "Prothom Alo English",
+      "nameAr": "بروثوم ألو",
+      "homepage": "https://en.prothomalo.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "English-language news from Bangladesh.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://en.prothomalo.com/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 57.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "netra-news",
+      "name": "Netra News",
+      "nameAr": "نيترا نيوز",
+      "homepage": "https://netra.news",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "Investigative journalism and analysis from Bangladesh.",
+      "descriptionAr": "صحافة استقصائية وتحليلات من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://netra.news/rss/",
+          "section": "Investigative & Analysis"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 0.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "future-startup",
+      "name": "Future Startup",
+      "nameAr": "فيوتشر ستارت أب",
+      "homepage": "https://futurestartup.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech",
+        "business"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "Startup, business, and technology news from Bangladesh.",
+      "descriptionAr": "أخبار الشركات الناشئة والأعمال والتكنولوجيا من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://futurestartup.com/feed/",
+          "section": "Startups & Technology"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.62,
+        "postsPerDay": 0.7,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "lanka-business-online",
+      "name": "Lanka Business Online",
+      "nameAr": "لانكا بيزنس أونلاين",
+      "homepage": "https://www.lankabusinessonline.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "Business and economic news from Sri Lanka.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://www.lankabusinessonline.com/feed/",
+          "section": "Business & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.79,
+        "postsPerDay": 3.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ada-derana",
+      "name": "Ada Derana",
+      "nameAr": "آدا ديرانا",
+      "homepage": "https://www.adaderana.lk",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "Breaking news from Sri Lanka.",
+      "descriptionAr": "أخبار عاجلة من سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://www.adaderana.lk/rss.php",
+          "section": "Breaking News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 6.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-island",
+      "name": "The Island",
+      "nameAr": "ذا آيلاند",
+      "homepage": "https://island.lk",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "News from Sri Lanka.",
+      "descriptionAr": "أخبار من سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://island.lk/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 106.5,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "newswire",
+      "name": "Newswire",
+      "nameAr": "نيوزواير",
+      "homepage": "https://www.newswire.lk",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "News from Sri Lanka.",
+      "descriptionAr": "أخبار من سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://www.newswire.lk/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 39.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-news-lk",
+      "name": "Daily News",
+      "nameAr": "ديلي نيوز",
+      "homepage": "https://www.dailynews.lk",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "State-owned national newspaper from Sri Lanka.",
+      "descriptionAr": "صحيفة وطنية حكومية من سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://www.dailynews.lk/feed/",
+          "section": "National News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 9.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "all-ceylon-jamiyyathul-ulama-acju",
+      "name": "All Ceylon Jamiyyathul Ulama (ACJU)",
+      "nameAr": "جمعية علماء سيلان",
+      "homepage": "https://www.acju.lk",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "islamic"
+      ],
+      "region": "asia",
+      "country": "lk",
+      "description": "News and statements from Sri Lanka's Islamic scholars council.",
+      "descriptionAr": "أخبار وبيانات مجلس علماء الإسلام في سريلانكا.",
+      "feeds": [
+        {
+          "url": "https://www.acju.lk/feed/",
+          "section": "Media Releases & News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.86,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "maldives-financial-review",
+      "name": "Maldives Financial Review",
+      "nameAr": "مالديفز فاينانشال ريفيو",
+      "homepage": "https://mfr.mv",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "mv",
+      "description": "Finance and economic news from the Maldives.",
+      "descriptionAr": "أخبار المال والاقتصاد من جزر المالديف.",
+      "feeds": [
+        {
+          "url": "https://mfr.mv/feed/",
+          "section": "Finance & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.64,
+        "postsPerDay": 1.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "amu-tv",
+      "name": "Amu TV",
+      "nameAr": "آمو تي في",
+      "homepage": "https://amu.tv",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "af",
+      "description": "News and current affairs from Afghanistan.",
+      "descriptionAr": "أخبار وشؤون جارية من أفغانستان.",
+      "feeds": [
+        {
+          "url": "https://amu.tv/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 10.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kabulnow",
+      "name": "KabulNow",
+      "nameAr": "كابل ناو",
+      "homepage": "https://kabulnow.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "af",
+      "description": "News and investigations from Afghanistan.",
+      "descriptionAr": "أخبار وتحقيقات من أفغانستان.",
+      "feeds": [
+        {
+          "url": "https://kabulnow.com/feed/",
+          "section": "News & Investigations"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.72,
+        "postsPerDay": 3.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "hasht-e-subh-daily-8am-media",
+      "name": "Hasht-e Subh Daily (8am Media)",
+      "nameAr": "هشت صبح",
+      "homepage": "https://8am.media/eng/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "af",
+      "description": "English-language news from Afghanistan.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من أفغانستان.",
+      "feeds": [
+        {
+          "url": "https://8am.media/eng/feed/",
+          "section": "English News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 52.3,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "zan-times",
+      "name": "Zan Times",
+      "nameAr": "زان تايمز",
+      "homepage": "https://zantimes.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "af",
+      "description": "Investigative journalism focused on women and human rights in Afghanistan.",
+      "descriptionAr": "صحافة استقصائية تركز على قضايا النساء وحقوق الإنسان في أفغانستان.",
+      "feeds": [
+        {
+          "url": "https://zantimes.com/feed/",
+          "section": "Investigative Journalism"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "rukhshana-media",
+      "name": "Rukhshana Media",
+      "nameAr": "رخشانة ميديا",
+      "homepage": "https://rukhshana.com/en",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "af",
+      "description": "News and reporting on women in Afghanistan.",
+      "descriptionAr": "أخبار وتقارير حول قضايا النساء في أفغانستان.",
+      "feeds": [
+        {
+          "url": "https://rukhshana.com/en/feed/",
+          "section": "English News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.7,
+        "postsPerDay": 0.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "trt-world",
+      "name": "TRT World",
+      "nameAr": "تي آر تي وورلد",
+      "homepage": "https://www.trtworld.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "International news from Türkiye's state broadcaster.",
+      "descriptionAr": "أخبار دولية من هيئة البث الحكومية التركية.",
+      "feeds": [
+        {
+          "url": "https://www.trtworld.com/feed/rss.xml",
+          "section": "General"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 33.9,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "turkish-minute",
+      "name": "Turkish Minute",
+      "nameAr": "تركش مينيت",
+      "homepage": "https://www.turkishminute.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Independent news from Türkiye.",
+      "descriptionAr": "أخبار مستقلة من تركيا.",
+      "feeds": [
+        {
+          "url": "https://www.turkishminute.com/feed/",
+          "section": "General"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 5.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "yeni-safak-english",
+      "name": "Yeni Şafak English",
+      "nameAr": "يني شفق",
+      "homepage": "https://www.yenisafak.com/en",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "world"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Turkish and international news in English.",
+      "descriptionAr": "أخبار تركية ودولية باللغة الإنجليزية.",
+      "feeds": [
+        {
+          "url": "https://www.yenisafak.com/en/rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 30.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "a-news",
+      "name": "A News",
+      "nameAr": "إيه نيوز",
+      "homepage": "https://www.anews.com.tr",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Turkish, world, economic, and sports news.",
+      "descriptionAr": "أخبار تركية وعالمية واقتصادية ورياضية.",
+      "feeds": [
+        {
+          "url": "https://www.anews.com.tr/rss/turkey.xml",
+          "section": "Turkey"
+        },
+        {
+          "url": "https://www.anews.com.tr/rss/world.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://www.anews.com.tr/rss/economy.xml",
+          "section": "Economy"
+        },
+        {
+          "url": "https://www.anews.com.tr/rss/sport.xml",
+          "section": "Sport"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 31.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "turkish-football",
+      "name": "Turkish Football",
+      "nameAr": "تركش فوتبول",
+      "homepage": "https://turkish-football.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "football"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Football news from Türkiye.",
+      "descriptionAr": "أخبار كرة القدم من تركيا.",
+      "feeds": [
+        {
+          "url": "https://turkish-football.com/feed/",
+          "section": "Football"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 13.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "nordic-monitor",
+      "name": "Nordic Monitor",
+      "nameAr": "نورديك مونيتور",
+      "homepage": "https://nordicmonitor.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Investigative reporting on Türkiye and security affairs.",
+      "descriptionAr": "تقارير استقصائية حول تركيا والشؤون الأمنية.",
+      "feeds": [
+        {
+          "url": "https://nordicmonitor.com/feed/",
+          "section": "Investigations"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.72,
+        "postsPerDay": 0.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "azernews",
+      "name": "AzerNews",
+      "nameAr": "أذيرنيوز",
+      "homepage": "https://www.azernews.az",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "az",
+      "description": "General and international news from Azerbaijan.",
+      "descriptionAr": "أخبار عامة ودولية من أذربيجان.",
+      "feeds": [
+        {
+          "url": "https://www.azernews.az/feed.php",
+          "section": "General"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 57.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "trend-news-agency",
+      "name": "Trend News Agency",
+      "nameAr": "وكالة ترند للأنباء",
+      "homepage": "https://en.trend.az",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business"
+      ],
+      "region": "asia",
+      "country": "az",
+      "description": "Regional news and economic coverage from Azerbaijan and Central Asia.",
+      "descriptionAr": "أخبار إقليمية وتغطية اقتصادية من أذربيجان وآسيا الوسطى.",
+      "feeds": [
+        {
+          "url": "https://en.trend.az/feeds/index.rss",
+          "section": "General"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 34.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "report-information-agency",
+      "name": "Report Information Agency",
+      "nameAr": "وكالة ريبورت للأنباء",
+      "homepage": "https://report.az/en",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "az",
+      "description": "News from Azerbaijan and the wider region.",
+      "descriptionAr": "أخبار من أذربيجان والمنطقة.",
+      "feeds": [
+        {
+          "url": "https://report.az/en/rss/",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 49.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "apa-azeri-press-agency",
+      "name": "APA (Azeri-Press Agency)",
+      "nameAr": "وكالة أبا للأنباء",
+      "homepage": "https://en.apa.az",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "az",
+      "description": "News from Azerbaijan and around the world.",
+      "descriptionAr": "أخبار من أذربيجان وحول العالم.",
+      "feeds": [
+        {
+          "url": "https://en.apa.az/rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 40.2,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "baku-research-institute",
+      "name": "Baku Research Institute",
+      "nameAr": "معهد باكو للأبحاث",
+      "homepage": "https://bakuresearchinstitute.org/en/",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "opinion",
+        "business"
+      ],
+      "region": "asia",
+      "country": "az",
+      "description": "Research and analysis on Azerbaijan's politics, economy, and society.",
+      "descriptionAr": "أبحاث وتحليلات حول السياسة والاقتصاد والمجتمع في أذربيجان.",
+      "feeds": [
+        {
+          "url": "https://bakuresearchinstitute.org/en/feed/",
+          "section": "Research & Analysis"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.33,
+        "postsPerDay": 0.3,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "jamnews",
+      "name": "JAMnews",
+      "nameAr": "جام نيوز",
+      "homepage": "https://jam-news.net",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "ge",
+      "description": "News and analysis from the South Caucasus.",
+      "descriptionAr": "أخبار وتحليلات من جنوب القوقاز.",
+      "feeds": [
+        {
+          "url": "https://jam-news.net/feed/",
+          "section": "South Caucasus"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 3.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "oc-media",
+      "name": "OC Media",
+      "nameAr": "أو سي ميديا",
+      "homepage": "https://oc-media.org",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "ge",
+      "description": "Independent news and analysis from the North and South Caucasus.",
+      "descriptionAr": "أخبار وتحليلات مستقلة من شمال وجنوب القوقاز.",
+      "feeds": [
+        {
+          "url": "https://oc-media.org/feed/",
+          "section": "Caucasus"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 6.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-astana-times",
+      "name": "The Astana Times",
+      "nameAr": "أستانا تايمز",
+      "homepage": "https://astanatimes.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "kz",
+      "description": "English-language news from Kazakhstan.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من كازاخستان.",
+      "feeds": [
+        {
+          "url": "https://astanatimes.com/feed/",
+          "section": "General"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 6.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "tengrinews-english",
+      "name": "Tengrinews English",
+      "nameAr": "تنغري نيوز",
+      "homepage": "https://en.tengrinews.kz",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "kz",
+      "description": "News from Kazakhstan.",
+      "descriptionAr": "أخبار من كازاخستان.",
+      "feeds": [
+        {
+          "url": "https://en.tengrinews.kz/news.rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 27.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kursiv-media-kazakhstan",
+      "name": "Kursiv Media Kazakhstan",
+      "nameAr": "كورسيف ميديا كازاخستان",
+      "homepage": "https://kz.kursiv.media/en/",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "kz",
+      "description": "Business, economic, and tech news from Kazakhstan.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد والتكنولوجيا من كازاخستان.",
+      "feeds": [
+        {
+          "url": "https://kz.kursiv.media/en/feed/",
+          "section": "Business & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 10.1,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-times-of-central-asia",
+      "name": "The Times of Central Asia",
+      "nameAr": "تايمز أوف سنترال آسيا",
+      "homepage": "https://timesca.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "kz",
+      "description": "Regional news and business coverage from Central Asia.",
+      "descriptionAr": "أخبار وتغطية اقتصادية إقليمية من آسيا الوسطى.",
+      "feeds": [
+        {
+          "url": "https://timesca.com/feed/",
+          "section": "Central Asia"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 4.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "uzdaily",
+      "name": "UzDaily",
+      "nameAr": "أوز ديلي",
+      "homepage": "https://www.uzdaily.uz/en/",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "Business and general news from Uzbekistan.",
+      "descriptionAr": "أخبار اقتصادية وعامة من أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://www.uzdaily.uz/en/rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 10.1,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kun-uz-english",
+      "name": "Kun.uz English",
+      "nameAr": "كون أوز",
+      "homepage": "https://kun.uz/en",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "English-language news from Uzbekistan.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://kun.uz/en/news/rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 14.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "gazeta-uz-english",
+      "name": "Gazeta.uz English",
+      "nameAr": "غازيتا أوز",
+      "homepage": "https://www.gazeta.uz/en/",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "English-language news from Uzbekistan.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://www.gazeta.uz/en/rss/",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.69,
+        "postsPerDay": 3.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daryo-uz-english",
+      "name": "Daryo.uz English",
+      "nameAr": "داريو أوز",
+      "homepage": "https://daryo.uz/en",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "English-language news from Uzbekistan.",
+      "descriptionAr": "أخبار باللغة الإنجليزية من أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://daryo.uz/en/feed",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 10.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "national-news-agency-of-uzbekistan-uza",
+      "name": "National News Agency of Uzbekistan (UzA)",
+      "nameAr": "وكالة الأنباء الوطنية الأوزبكية",
+      "homepage": "https://uza.uz/en",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "State news agency of Uzbekistan.",
+      "descriptionAr": "وكالة الأنباء الرسمية في أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://uza.uz/en/rss",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 12.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kursiv-media-uzbekistan",
+      "name": "Kursiv Media Uzbekistan",
+      "nameAr": "كورسيف ميديا أوزبكستان",
+      "homepage": "https://uz.kursiv.media/en/",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business",
+        "tech",
+        "world"
+      ],
+      "region": "asia",
+      "country": "uz",
+      "description": "Business, tech, and general news from Uzbekistan.",
+      "descriptionAr": "أخبار الأعمال والتكنولوجيا والأخبار العامة من أوزبكستان.",
+      "feeds": [
+        {
+          "url": "https://uz.kursiv.media/en/feed/",
+          "section": "Business & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 17.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-maverick",
+      "name": "Daily Maverick",
+      "nameAr": "ديلي مافريك",
+      "homepage": "https://www.dailymaverick.co.za",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Investigative news and analysis from South Africa.",
+      "descriptionAr": "أخبار استقصائية وتحليلات من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.dailymaverick.co.za/dmrss/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 5.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sanews",
+      "name": "SAnews",
+      "nameAr": "إس إيه نيوز",
+      "homepage": "https://www.sanews.gov.za",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Official government news agency of South Africa.",
+      "descriptionAr": "وكالة الأنباء الحكومية الرسمية في جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.sanews.gov.za/south-africa-news-stories.xml",
+          "section": "south-africa"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 31.2,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-citizen",
+      "name": "The Citizen",
+      "nameAr": "ذا سيتيزن",
+      "homepage": "https://www.citizen.co.za",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "News, business, and sports from South Africa.",
+      "descriptionAr": "أخبار عامة واقتصادية ورياضية من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.citizen.co.za/news/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://www.citizen.co.za/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://www.citizen.co.za/sport/feed/",
+          "section": "sport"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 42.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "bhekisisa-centre-for-health-journalism",
+      "name": "Bhekisisa Centre for Health Journalism",
+      "nameAr": "مركز بهيكيسيسا للصحافة الصحية",
+      "homepage": "https://bhekisisa.org",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "health",
+        "science"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Health journalism and analysis from South Africa.",
+      "descriptionAr": "صحافة وتحليلات صحية من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://bhekisisa.org/feed/",
+          "section": "health"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 0.8,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "moneyweb",
+      "name": "Moneyweb",
+      "nameAr": "موني ويب",
+      "homepage": "https://www.moneyweb.co.za",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Business and financial news from South Africa.",
+      "descriptionAr": "أخبار الأعمال والمال من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.moneyweb.co.za/feed/",
+          "section": "business"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 6.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techcentral",
+      "name": "TechCentral",
+      "nameAr": "تيك سنترال",
+      "homepage": "https://techcentral.co.za",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Technology and telecoms news from South Africa.",
+      "descriptionAr": "أخبار التكنولوجيا والاتصالات من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://techcentral.co.za/feed/",
+          "section": "tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 6.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "idiski-times",
+      "name": "iDiski Times",
+      "nameAr": "آي ديسكي تايمز",
+      "homepage": "https://www.idiskitimes.co.za",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Football news from South Africa.",
+      "descriptionAr": "أخبار كرة القدم من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.idiskitimes.co.za/feed/",
+          "section": "football"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 24.2,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "voice-of-the-cape",
+      "name": "Voice of the Cape",
+      "nameAr": "صوت الكيب",
+      "homepage": "https://www.vocfm.co.za",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "News and Islamic community reporting from South Africa.",
+      "descriptionAr": "أخبار وتقارير للمجتمع الإسلامي من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.vocfm.co.za/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.74,
+        "postsPerDay": 4.8,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "radio-islam-international",
+      "name": "Radio Islam International",
+      "nameAr": "راديو إسلام الدولي",
+      "homepage": "https://www.radioislam.org.za",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "za",
+      "description": "Islamic and current affairs radio news from South Africa.",
+      "descriptionAr": "أخبار إسلامية وشؤون جارية من جنوب أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.radioislam.org.za/a/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 10.6,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-daily-ittefaq",
+      "name": "The Daily Ittefaq",
+      "nameAr": "ذا ديلي إتفاق",
+      "homepage": "https://en.ittefaq.com.bd",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "General news from Bangladesh.",
+      "descriptionAr": "أخبار عامة من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://en.ittefaq.com.bd/feed/",
+          "section": "general"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 12.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "textile-today",
+      "name": "Textile Today",
+      "nameAr": "تيكستايل توداي",
+      "homepage": "https://www.textiletoday.com.bd",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "business"
+      ],
+      "region": "asia",
+      "country": "bd",
+      "description": "Textile and apparel industry news from Bangladesh.",
+      "descriptionAr": "أخبار صناعة النسيج والملابس من بنغلاديش.",
+      "feeds": [
+        {
+          "url": "https://www.textiletoday.com.bd/feed",
+          "section": "industry"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 4.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "voi-id",
+      "name": "VOI.id",
+      "nameAr": "في أو آي",
+      "homepage": "https://voi.id/en",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "General news from Indonesia.",
+      "descriptionAr": "أخبار عامة من إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://voi.id/en/rss",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 44.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "cabinet-secretariat-of-the-republic-of-indonesia-setkab",
+      "name": "Cabinet Secretariat of the Republic of Indonesia (Setkab)",
+      "nameAr": "أمانة مجلس الوزراء الإندونيسي",
+      "homepage": "https://setkab.go.id/en/",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "Official news from the Cabinet Secretariat of Indonesia.",
+      "descriptionAr": "أخبار رسمية من أمانة مجلس الوزراء في إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://setkab.go.id/en/feed/",
+          "section": "news"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.42,
+        "postsPerDay": 8.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "mina-news-agency",
+      "name": "MINA News Agency",
+      "nameAr": "وكالة مينا للأنباء",
+      "homepage": "https://en.minanews.net",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "islamic",
+        "world",
+        "football"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "Islamic and international news agency from Indonesia.",
+      "descriptionAr": "وكالة أنباء إسلامية ودولية من إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://en.minanews.net/category/indonesia/feed/",
+          "section": "indonesia"
+        },
+        {
+          "url": "https://en.minanews.net/category/international/feed/",
+          "section": "international"
+        },
+        {
+          "url": "https://en.minanews.net/category/sports/feed/",
+          "section": "sports"
+        },
+        {
+          "url": "https://en.minanews.net/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 70.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "muhammadiyah",
+      "name": "Muhammadiyah",
+      "nameAr": "المحمدية",
+      "homepage": "https://en.muhammadiyah.or.id",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "islamic",
+        "business",
+        "health"
+      ],
+      "region": "asia",
+      "country": "id",
+      "description": "News and articles from the Muhammadiyah Islamic organization in Indonesia.",
+      "descriptionAr": "أخبار ومقالات من جمعية المحمدية الإسلامية في إندونيسيا.",
+      "feeds": [
+        {
+          "url": "https://en.muhammadiyah.or.id/feed/",
+          "section": "all"
+        },
+        {
+          "url": "https://en.muhammadiyah.or.id/category/economy/feed/",
+          "section": "economy"
+        },
+        {
+          "url": "https://en.muhammadiyah.or.id/category/health/feed/",
+          "section": "health"
+        },
+        {
+          "url": "https://en.muhammadiyah.or.id/category/religion/feed/",
+          "section": "religion"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.69,
+        "postsPerDay": 3.0,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "ndtv",
+      "name": "NDTV",
+      "nameAr": "إن دي تي في",
+      "homepage": "https://www.ndtv.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "National and international news from India.",
+      "descriptionAr": "أخبار محلية ودولية من الهند.",
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+          "section": "India"
+        },
+        {
+          "url": "https://feeds.feedburner.com/ndtvnews-world-news",
+          "section": "World"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 148.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "deccan-herald",
+      "name": "Deccan Herald",
+      "nameAr": "ديكان هيرالد",
+      "homepage": "https://www.deccanherald.com",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Indian daily newspaper covering national, world, and sports news.",
+      "descriptionAr": "صحيفة يومية هندية تغطي الأخبار المحلية والعالمية والرياضية.",
+      "feeds": [
+        {
+          "url": "https://www.deccanherald.com/stories.rss?section=india",
+          "section": "India"
+        },
+        {
+          "url": "https://www.deccanherald.com/stories.rss?section=world",
+          "section": "World"
+        },
+        {
+          "url": "https://www.deccanherald.com/stories.rss?section=sports",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 200.8,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-tribune",
+      "name": "The Tribune",
+      "nameAr": "ذا تريبيون",
+      "homepage": "https://www.tribuneindia.com",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Indian newspaper covering national, world, business, and sports news.",
+      "descriptionAr": "صحيفة هندية تغطي الأخبار المحلية والعالمية والاقتصادية والرياضية.",
+      "feeds": [
+        {
+          "url": "https://publish.tribuneindia.com/newscategory/india/feed/",
+          "section": "India"
+        },
+        {
+          "url": "https://publish.tribuneindia.com/newscategory/world/feed/",
+          "section": "World"
+        },
+        {
+          "url": "https://publish.tribuneindia.com/newscategory/business/feed/",
+          "section": "Business"
+        },
+        {
+          "url": "https://publish.tribuneindia.com/newscategory/sports/feed/",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 215.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-new-indian-express",
+      "name": "The New Indian Express",
+      "nameAr": "ذا نيو إنديان إكسبريس",
+      "homepage": "https://www.newindianexpress.com",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Indian daily newspaper covering world and sports news.",
+      "descriptionAr": "صحيفة يومية هندية تغطي أخبار العالم والرياضة.",
+      "feeds": [
+        {
+          "url": "https://www.newindianexpress.com/stories.rss?section=world",
+          "section": "World"
+        },
+        {
+          "url": "https://www.newindianexpress.com/stories.rss?section=sport",
+          "section": "Sport"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 76.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "news18",
+      "name": "News18",
+      "nameAr": "نيوز 18",
+      "homepage": "https://www.news18.com",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world",
+        "business",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Indian news network covering national, world, business, and sports news.",
+      "descriptionAr": "شبكة إخبارية هندية تغطي الأخبار المحلية والعالمية والاقتصادية والرياضية.",
+      "feeds": [
+        {
+          "url": "https://www.news18.com/commonfeeds/v1/eng/rss/india.xml",
+          "section": "India"
+        },
+        {
+          "url": "https://www.news18.com/commonfeeds/v1/eng/rss/world.xml",
+          "section": "World"
+        },
+        {
+          "url": "https://www.news18.com/commonfeeds/v1/eng/rss/business.xml",
+          "section": "Business"
+        },
+        {
+          "url": "https://www.news18.com/commonfeeds/v1/eng/rss/sports.xml",
+          "section": "Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 130.4,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-news-minute",
+      "name": "The News Minute",
+      "nameAr": "ذا نيوز مينت",
+      "homepage": "https://www.thenewsminute.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "asia"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Independent digital news outlet covering South India.",
+      "descriptionAr": "منصة إخبارية رقمية مستقلة تغطي أخبار جنوب الهند.",
+      "feeds": [
+        {
+          "url": "https://www.thenewsminute.com/stories.rss",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 27.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "akashvani-news",
+      "name": "Akashvani News",
+      "nameAr": "أخبار أكاشفاني",
+      "homepage": "https://www.newsonair.gov.in",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "asia",
+        "world"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "National and international news from India's public radio broadcaster.",
+      "descriptionAr": "أخبار محلية ودولية من هيئة الإذاعة العامة الهندية.",
+      "feeds": [
+        {
+          "url": "https://www.newsonair.gov.in/category/national/feed/",
+          "section": "National"
+        },
+        {
+          "url": "https://www.newsonair.gov.in/category/international/feed/",
+          "section": "International"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 59.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "analytics-india-magazine",
+      "name": "Analytics India Magazine",
+      "nameAr": "أناليتكس إنديا ماغازين",
+      "homepage": "https://analyticsindiamag.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "asia",
+        "tech"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Artificial intelligence and technology news from India.",
+      "descriptionAr": "أخبار الذكاء الاصطناعي والتكنولوجيا من الهند.",
+      "feeds": [
+        {
+          "url": "https://analyticsindiamag.com/feed/",
+          "section": "AI & Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 12.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-bridge",
+      "name": "The Bridge",
+      "nameAr": "ذا بريدج",
+      "homepage": "https://thebridge.in",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "asia",
+        "football"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Indian sports news covering Olympic and national athletics.",
+      "descriptionAr": "أخبار الرياضة الهندية وتغطية الألعاب الأولمبية والبطولات الوطنية.",
+      "feeds": [
+        {
+          "url": "https://thebridge.in/feed/",
+          "section": "Indian Sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 11.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "maktoob-media",
+      "name": "Maktoob Media",
+      "nameAr": "مكتوب ميديا",
+      "homepage": "https://maktoobmedia.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "asia",
+        "islamic"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "Independent news from India focusing on minority and Muslim affairs.",
+      "descriptionAr": "أخبار مستقلة من الهند تركز على شؤون الأقليات والمسلمين.",
+      "feeds": [
+        {
+          "url": "https://maktoobmedia.com/feed/",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 8.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "clarion-india",
+      "name": "Clarion India",
+      "nameAr": "كلاريون إنديا",
+      "homepage": "https://clarionindia.net",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "asia",
+        "islamic",
+        "world",
+        "opinion"
+      ],
+      "region": "asia",
+      "country": "in",
+      "description": "News and commentary on Indian Muslim affairs and world events.",
+      "descriptionAr": "أخبار وتحليلات حول شؤون مسلمي الهند والأحداث العالمية.",
+      "feeds": [
+        {
+          "url": "https://clarionindia.net/feed/",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 25.1,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "people-daily",
+      "name": "People Daily",
+      "nameAr": "بيبول ديلي",
+      "homepage": "https://peopledaily.digital",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "General news from Kenya.",
+      "descriptionAr": "أخبار عامة من كينيا.",
+      "feeds": [
+        {
+          "url": "https://peopledaily.digital/feed/",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 116.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kenya-news-agency-kna",
+      "name": "Kenya News Agency (KNA)",
+      "nameAr": "وكالة الأنباء الكينية",
+      "homepage": "https://www.kenyanews.go.ke",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Official national news from the Kenya News Agency.",
+      "descriptionAr": "أخبار محلية رسمية من وكالة الأنباء الكينية.",
+      "feeds": [
+        {
+          "url": "https://www.kenyanews.go.ke/feed/",
+          "section": "National News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 96.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "kenyans-co-ke",
+      "name": "Kenyans.co.ke",
+      "nameAr": "كينيانز",
+      "homepage": "https://www.kenyans.co.ke",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "News and current affairs from Kenya.",
+      "descriptionAr": "أخبار وشؤون جارية من كينيا.",
+      "feeds": [
+        {
+          "url": "https://www.kenyans.co.ke/feeds/news",
+          "section": "News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 15.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-elephant",
+      "name": "The Elephant",
+      "nameAr": "ذا إليفانت",
+      "homepage": "https://www.theelephant.info",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa",
+        "opinion",
+        "world"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "In-depth analysis and opinion on Kenya and Africa.",
+      "descriptionAr": "تحليلات معمقة ومقالات رأي حول كينيا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://www.theelephant.info/feed/",
+          "section": "Analysis & Features"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 0.7,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "africa-uncensored",
+      "name": "Africa Uncensored",
+      "nameAr": "أفريكا أنسينسورد",
+      "homepage": "https://africauncensored.online",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "world"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Investigative journalism from Kenya and across Africa.",
+      "descriptionAr": "صحافة استقصائية من كينيا وأنحاء أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://africauncensored.online/feed/",
+          "section": "Investigations"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.61,
+        "postsPerDay": 0.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "soko-directory",
+      "name": "Soko Directory",
+      "nameAr": "سوكو دايركتوري",
+      "homepage": "https://sokodirectory.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Business and market news from Kenya and Africa.",
+      "descriptionAr": "أخبار الأعمال والأسواق من كينيا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://sokodirectory.com/feed/",
+          "section": "Business & Markets"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.84,
+        "postsPerDay": 120.6,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "khusoko",
+      "name": "Khusoko",
+      "nameAr": "خوسوكو",
+      "homepage": "https://khusoko.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Business and financial news from Kenya.",
+      "descriptionAr": "أخبار الأعمال والمال من كينيا.",
+      "feeds": [
+        {
+          "url": "https://khusoko.com/feed/",
+          "section": "Business & Finance"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 48.0,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "nairobi-business-monthly",
+      "name": "Nairobi Business Monthly",
+      "nameAr": "نيروبي بيزنس مانثلي",
+      "homepage": "https://nairobibusinessmonthly.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Business and economic news from Kenya.",
+      "descriptionAr": "أخبار الأعمال والاقتصاد من كينيا.",
+      "feeds": [
+        {
+          "url": "https://nairobibusinessmonthly.com/feed/",
+          "section": "Business & Economy"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.58,
+        "postsPerDay": 4.7,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "cio-africa",
+      "name": "CIO Africa",
+      "nameAr": "سي آي أو أفريكا",
+      "homepage": "https://cioafrica.co",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Enterprise technology and IT leadership news from Africa.",
+      "descriptionAr": "أخبار تكنولوجيا المؤسسات والقيادة التقنية من أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://cioafrica.co/feed/",
+          "section": "Enterprise Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.54,
+        "postsPerDay": 3.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techmoran",
+      "name": "TechMoran",
+      "nameAr": "تيك موران",
+      "homepage": "https://techmoran.com",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Startup and technology news from Kenya and Africa.",
+      "descriptionAr": "أخبار الشركات الناشئة والتكنولوجيا من كينيا وأفريقيا.",
+      "feeds": [
+        {
+          "url": "https://techmoran.com/feed/",
+          "section": "Startups & Tech"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.72,
+        "postsPerDay": 4.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "techarena",
+      "name": "TechArena",
+      "nameAr": "تيك أرينا",
+      "homepage": "https://www.techarena.co.ke",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa",
+        "tech"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Technology and fintech news from Kenya.",
+      "descriptionAr": "أخبار التكنولوجيا والتقنية المالية من كينيا.",
+      "feeds": [
+        {
+          "url": "https://www.techarena.co.ke/feed/",
+          "section": "Technology"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.54,
+        "postsPerDay": 3.3,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "science-africa",
+      "name": "Science Africa",
+      "nameAr": "ساينس أفريكا",
+      "homepage": "https://news.scienceafrica.co.ke",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa",
+        "science",
+        "health"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Science, health, and environment news from Africa.",
+      "descriptionAr": "أخبار العلوم والصحة والبيئة من أفريقيا.",
+      "feeds": [
+        {
+          "url": "https://news.scienceafrica.co.ke/feed/",
+          "section": "Science & Health"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.76,
+        "postsPerDay": 2.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "pepeta",
+      "name": "Pepeta",
+      "nameAr": "بيبيتا",
+      "homepage": "https://pepeta.co.ke",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "Football and sports news from Kenya.",
+      "descriptionAr": "أخبار كرة القدم والرياضة من كينيا.",
+      "feeds": [
+        {
+          "url": "https://pepeta.co.ke/category/latest-news/feed/",
+          "section": "Latest News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 11.6,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "horizon-tv-kenya",
+      "name": "Horizon TV Kenya",
+      "nameAr": "هورايزون تي في كينيا",
+      "homepage": "https://www.horizontv.co.ke",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "ke",
+      "description": "News and Islamic community coverage from Kenya.",
+      "descriptionAr": "أخبار وتغطية شؤون المجتمع الإسلامي من كينيا.",
+      "feeds": [
+        {
+          "url": "https://www.horizontv.co.ke/feed/",
+          "section": "Islamic & Community News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.57,
+        "postsPerDay": 0.0,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "thisday",
+      "name": "ThisDay",
+      "nameAr": "ذيس داي",
+      "homepage": "https://www.thisdaylive.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "National and business news from Nigeria.",
+      "descriptionAr": "أخبار محلية واقتصادية من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://www.thisdaylive.com/index.php/category/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://www.thisdaylive.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 58.5,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "nigerian-tribune",
+      "name": "Nigerian Tribune",
+      "nameAr": "نيجيريان تريبيون",
+      "homepage": "https://tribuneonlineng.com",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "National and business news from Nigeria.",
+      "descriptionAr": "أخبار محلية واقتصادية من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://tribuneonlineng.com/category/latest-news/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://tribuneonlineng.com/category/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://tribuneonlineng.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 176.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-sun-nigeria",
+      "name": "The Sun Nigeria",
+      "nameAr": "ذا صن نيجيريا",
+      "homepage": "https://thesun.ng",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "General news from Nigeria.",
+      "descriptionAr": "أخبار عامة من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://thesun.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 56.6,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "daily-post-nigeria",
+      "name": "Daily Post Nigeria",
+      "nameAr": "ديلي بوست نيجيريا",
+      "homepage": "https://dailypost.ng",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business",
+        "football"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "National, business, and sports news from Nigeria.",
+      "descriptionAr": "أخبار محلية واقتصادية ورياضية من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://dailypost.ng/hot-news/feed/",
+          "section": "news"
+        },
+        {
+          "url": "https://dailypost.ng/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://dailypost.ng/sport-news/feed/",
+          "section": "sports"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 92.0,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "peoples-gazette",
+      "name": "Peoples Gazette",
+      "nameAr": "بيبولز غازيت",
+      "homepage": "https://gazettengr.com",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Independent news and politics from Nigeria.",
+      "descriptionAr": "أخبار مستقلة وشؤون سياسية من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://gazettengr.com/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 122.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "international-centre-for-investigative-reporting-icir",
+      "name": "International Centre for Investigative Reporting (ICIR)",
+      "nameAr": "المركز الدولي للصحافة الاستقصائية",
+      "homepage": "https://www.icirnigeria.org",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Investigative journalism and accountability reporting from Nigeria.",
+      "descriptionAr": "صحافة استقصائية وتقارير مساءلة من نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://www.icirnigeria.org/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 5.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "news-agency-of-nigeria-nan",
+      "name": "News Agency of Nigeria (NAN)",
+      "nameAr": "وكالة الأنباء النيجيرية",
+      "homepage": "https://nannews.ng",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "africa",
+        "business"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Official national and business news from the News Agency of Nigeria.",
+      "descriptionAr": "أخبار محلية واقتصادية رسمية من وكالة الأنباء النيجيرية.",
+      "feeds": [
+        {
+          "url": "https://nannews.ng/category/business/feed/",
+          "section": "business"
+        },
+        {
+          "url": "https://nannews.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.38,
+        "postsPerDay": 99.9,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "voice-of-nigeria-von",
+      "name": "Voice of Nigeria (VON)",
+      "nameAr": "صوت نيجيريا",
+      "homepage": "https://von.gov.ng",
+      "logo": null,
+      "color": "#7C3AED",
+      "language": "en",
+      "categories": [
+        "africa"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "Official news from Nigeria's state international broadcaster.",
+      "descriptionAr": "أخبار رسمية من الإذاعة الدولية الحكومية في نيجيريا.",
+      "feeds": [
+        {
+          "url": "https://von.gov.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.5,
+        "postsPerDay": 74.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-muslim-voice-nigeria",
+      "name": "The Muslim Voice, Nigeria",
+      "nameAr": "ذا مسلم فويس نيجيريا",
+      "homepage": "https://muslimvoice.com.ng",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "africa",
+        "islamic"
+      ],
+      "region": "africa",
+      "country": "ng",
+      "description": "News on Muslim communities and Islamic affairs in Nigeria and worldwide.",
+      "descriptionAr": "أخبار المجتمعات المسلمة والشؤون الإسلامية في نيجيريا والعالم.",
+      "feeds": [
+        {
+          "url": "https://muslimvoice.com.ng/feed/",
+          "section": "all"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.65,
+        "postsPerDay": 1.8,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "agos",
+      "name": "Agos",
+      "nameAr": "أغوس",
+      "homepage": "https://www.agos.com.tr/en",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "opinion"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Armenian community newspaper from Istanbul.",
+      "descriptionAr": "صحيفة الجالية الأرمنية في إسطنبول.",
+      "feeds": [
+        {
+          "url": "https://www.agos.com.tr/rss/en",
+          "section": "English"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.73,
+        "postsPerDay": 1.4,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "turkey-recap",
+      "name": "Turkey Recap",
+      "nameAr": "تركي ريكاب",
+      "homepage": "https://www.turkeyrecap.com",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "opinion"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "News and analysis on Turkey.",
+      "descriptionAr": "أخبار وتحليلات عن تركيا.",
+      "feeds": [
+        {
+          "url": "https://www.turkeyrecap.com/feed",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 1.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "stockholm-center-for-freedom",
+      "name": "Stockholm Center for Freedom",
+      "nameAr": "مركز ستوكهولم للحرية",
+      "homepage": "https://stockholmcf.org",
+      "logo": null,
+      "color": "#BE185D",
+      "language": "en",
+      "categories": [
+        "middleeast"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Rights and press-freedom reporting on Turkey.",
+      "descriptionAr": "تقارير عن الحقوق وحرية الصحافة في تركيا.",
+      "feeds": [
+        {
+          "url": "https://stockholmcf.org/feed/",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 4.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "defence-turkey",
+      "name": "Defence Turkey",
+      "nameAr": "ديفنس تركي",
+      "homepage": "https://www.defenceturkey.com",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "business"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Turkish defence industry news.",
+      "descriptionAr": "أخبار صناعة الدفاع التركية.",
+      "feeds": [
+        {
+          "url": "https://www.defenceturkey.com/rss.xml",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.71,
+        "postsPerDay": 0.5,
+        "hasImages": true,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "raillynews",
+      "name": "RaillyNews",
+      "nameAr": "رايلي نيوز",
+      "homepage": "https://raillynews.com",
+      "logo": null,
+      "color": "#B45309",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "business"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Railway industry news from Turkey and the world.",
+      "descriptionAr": "أخبار صناعة السكك الحديدية من تركيا والعالم.",
+      "feeds": [
+        {
+          "url": "https://raillynews.com/feed/",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.75,
+        "postsPerDay": 45.6,
+        "hasImages": false,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "seanews-turkiye",
+      "name": "SeaNews Türkiye",
+      "nameAr": "سي نيوز تركيا",
+      "homepage": "https://www.seanews.com.tr",
+      "logo": null,
+      "color": "#A16207",
+      "language": "en",
+      "categories": [
+        "middleeast",
+        "business"
+      ],
+      "region": "mena",
+      "country": "tr",
+      "description": "Shipping and logistics news.",
+      "descriptionAr": "أخبار الشحن البحري والخدمات اللوجستية.",
+      "feeds": [
+        {
+          "url": "https://www.seanews.com.tr/rss",
+          "section": "All News"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.89,
+        "postsPerDay": 21.9,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
