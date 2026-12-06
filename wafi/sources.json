@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-06T11:23:21Z",
+  "version": 22,
+  "updatedAt": "2026-12-06T18:19:32Z",
   "categories": [
     {
       "id": "egypt",
@@ -157,11 +157,15 @@
         {
           "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
           "section": "Science"
+        },
+        {
+          "url": "https://www.bbc.com/future/feed.rss",
+          "section": "Future"
         }
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.2,
+        "postsPerDay": 18.6,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -257,7 +261,8 @@
         "science",
         "culture",
         "football",
-        "uk"
+        "uk",
+        "cars"
       ],
       "region": "uk",
       "description": "Independent journalism from the UK.",
@@ -286,11 +291,15 @@
         {
           "url": "https://www.theguardian.com/football/rss",
           "section": "Football"
+        },
+        {
+          "url": "https://www.theguardian.com/business/automotive-industry/rss",
+          "section": "Automotive"
         }
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 14.7,
+        "postsPerDay": 31.9,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -1545,7 +1554,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 8.2,
+        "postsPerDay": 5.2,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -1651,7 +1660,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 15.6,
+        "postsPerDay": 15.4,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -1716,7 +1725,7 @@
         }
       ],
       "quality": {
-        "score": 0.99,
+        "score": 0.98,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": true,
@@ -2280,7 +2289,7 @@
       ],
       "quality": {
         "score": 1.0,
-        "postsPerDay": 4.0,
+        "postsPerDay": 16.2,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -2347,11 +2356,11 @@
         }
       ],
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 13.5,
+        "score": 0.895,
+        "postsPerDay": 19.6,
         "hasImages": true,
         "fullText": true,
-        "lastOk": "2026-12-03"
+        "lastOk": "2026-12-06"
       },
       "hidden": false,
       "allowReader": true
@@ -2396,7 +2405,8 @@
       "color": "#BE185D",
       "language": "en",
       "categories": [
-        "business"
+        "business",
+        "cars"
       ],
       "region": "us",
       "description": "Business and markets.",
@@ -2405,11 +2415,15 @@
         {
           "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
           "section": "Top"
+        },
+        {
+          "url": "https://www.cnbc.com/id/10000101/device/rss/rss.html",
+          "section": "Autos"
         }
       ],
       "quality": {
-        "score": 0.75,
-        "postsPerDay": 16.2,
+        "score": 0.862,
+        "postsPerDay": 17.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -3242,7 +3256,7 @@
         }
       ],
       "quality": {
-        "score": 1.0,
+        "score": 0.98,
         "postsPerDay": 37.4,
         "hasImages": true,
         "fullText": true,
@@ -5402,7 +5416,7 @@
         }
       ],
       "quality": {
-        "score": 0.89,
+        "score": 0.895,
         "postsPerDay": 3.4,
         "hasImages": true,
         "fullText": true,
@@ -30928,9 +30942,9 @@
     },
     {
       "id": "cybersecurity-and-privacy-news",
-      "name": "Cybersecurity and Privacy News",
+      "name": "gHacks",
       "nameAr": "Cybersecurity and Privacy News",
-      "homepage": "https://www.ghacks.net/category/software/security/",
+      "homepage": "https://www.ghacks.net/",
       "logo": null,
       "color": "#1D4ED8",
       "language": "en",
@@ -30942,13 +30956,17 @@
       "descriptionAr": "أخبار ومقالات في التقنية والبرمجة.",
       "feeds": [
         {
+          "url": "https://www.ghacks.net/feed/",
+          "section": "All"
+        },
+        {
           "url": "https://www.ghacks.net/category/security/feed/",
           "section": "All"
         }
       ],
       "quality": {
-        "score": 0.61,
-        "postsPerDay": 0.3,
+        "score": 0.828,
+        "postsPerDay": 3.9,
         "hasImages": false,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -57011,8 +57029,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 5.0,
+        "score": 0.895,
+        "postsPerDay": 5.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -70831,8 +70849,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 12.2,
+        "score": 0.895,
+        "postsPerDay": 11.6,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -71348,7 +71366,7 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.85,
+        "score": 0.895,
         "postsPerDay": 0.0,
         "hasImages": true,
         "fullText": true,
@@ -71476,7 +71494,7 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
+        "score": 0.895,
         "postsPerDay": 3.3,
         "hasImages": true,
         "fullText": false,
@@ -71737,8 +71755,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.74,
-        "postsPerDay": 4.6,
+        "score": 0.839,
+        "postsPerDay": 4.2,
         "hasImages": false,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -71770,8 +71788,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 8.7,
+        "score": 0.895,
+        "postsPerDay": 8.1,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -71931,8 +71949,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 24.0,
+        "score": 0.895,
+        "postsPerDay": 22.5,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -72061,8 +72079,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 10.5,
+        "score": 0.895,
+        "postsPerDay": 10.0,
         "hasImages": true,
         "fullText": false,
         "lastOk": "2026-12-06"
@@ -99906,8 +99924,8 @@
       "hidden": false,
       "allowReader": true,
       "quality": {
-        "score": 0.89,
-        "postsPerDay": 20.5,
+        "score": 0.895,
+        "postsPerDay": 20.4,
         "hasImages": true,
         "fullText": true,
         "lastOk": "2026-12-06"
@@ -101119,6 +101137,314 @@
         "postsPerDay": 11.0,
         "hasImages": true,
         "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "electric-cars-report",
+      "name": "Electric Cars Report",
+      "nameAr": "إلكتريك كارز ريبورت",
+      "homepage": "https://electriccarsreport.com/",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "cars"
+      ],
+      "region": "global",
+      "description": "Electric vehicle, battery and charging news.",
+      "descriptionAr": "أخبار السيارات الكهربائية والبطاريات والشحن.",
+      "feeds": [
+        {
+          "url": "https://electriccarsreport.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.895,
+        "postsPerDay": 3.3,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "autoblog",
+      "name": "Autoblog",
+      "nameAr": "أوتوبلوج",
+      "homepage": "https://www.autoblog.com/",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "cars",
+        "northamerica"
+      ],
+      "region": "us",
+      "country": "us",
+      "description": "Car news, reviews and industry stories.",
+      "descriptionAr": "أخبار السيارات ومراجعاتها وأخبار الصناعة.",
+      "feeds": [
+        {
+          "url": "https://www.autoblog.com/.rss/feed/7a401613-317c-4892-acfb-6f19ee932643.xml",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.895,
+        "postsPerDay": 22.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "the-truth-about-cars",
+      "name": "The Truth About Cars",
+      "nameAr": "ذا تروث أباوت كارز",
+      "homepage": "https://www.thetruthaboutcars.com/",
+      "logo": null,
+      "color": "#B91C1C",
+      "language": "en",
+      "categories": [
+        "cars",
+        "northamerica"
+      ],
+      "region": "us",
+      "country": "us",
+      "description": "Car news, recalls and opinion.",
+      "descriptionAr": "أخبار السيارات واستدعاءاتها وآراء حولها.",
+      "feeds": [
+        {
+          "url": "https://www.thetruthaboutcars.com/rss/feed/all",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.895,
+        "postsPerDay": 3.9,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "automotive-world",
+      "name": "Automotive World",
+      "nameAr": "أوتوموتيف وورلد",
+      "homepage": "https://www.automotiveworld.com/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "cars",
+        "business"
+      ],
+      "region": "global",
+      "description": "Automotive industry news and analysis.",
+      "descriptionAr": "أخبار صناعة السيارات وتحليلاتها.",
+      "feeds": [
+        {
+          "url": "https://www.automotiveworld.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.862,
+        "postsPerDay": 39.1,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "securelist",
+      "name": "Securelist",
+      "nameAr": "سكيورليست",
+      "homepage": "https://securelist.com/",
+      "logo": null,
+      "color": "#15803D",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Threat research from Kaspersky.",
+      "descriptionAr": "أبحاث التهديدات الأمنية من كاسبرسكي.",
+      "feeds": [
+        {
+          "url": "https://securelist.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.816,
+        "postsPerDay": 0.5,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "sophos-blog",
+      "name": "Sophos Blog",
+      "nameAr": "مدونة سوفوس",
+      "homepage": "https://www.sophos.com/en-us/blog",
+      "logo": null,
+      "color": "#1D4ED8",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "Cybersecurity research and news from Sophos.",
+      "descriptionAr": "أبحاث وأخبار الأمن السيبراني من سوفوس.",
+      "feeds": [
+        {
+          "url": "https://www.sophos.com/en-us/blog/feed",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.655,
+        "postsPerDay": 4.5,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "darknet-org-uk",
+      "name": "Darknet",
+      "nameAr": "دارك نت",
+      "homepage": "https://www.darknet.org.uk/",
+      "logo": null,
+      "color": "#4338CA",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "uk",
+      "country": "gb",
+      "description": "Security tools, hacking history and infosec news.",
+      "descriptionAr": "أدوات الأمن وتاريخ الاختراق وأخبار أمن المعلومات.",
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/darknethackers",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.517,
+        "postsPerDay": 0.4,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "yanko-design",
+      "name": "Yanko Design",
+      "nameAr": "يانكو ديزاين",
+      "homepage": "https://www.yankodesign.com/",
+      "logo": null,
+      "color": "#C2410C",
+      "language": "en",
+      "categories": [
+        "culture",
+        "tech"
+      ],
+      "region": "global",
+      "description": "Industrial and product design.",
+      "descriptionAr": "التصميم الصناعي وتصميم المنتجات.",
+      "feeds": [
+        {
+          "url": "https://www.yankodesign.com/feed/",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.895,
+        "postsPerDay": 9.2,
+        "hasImages": true,
+        "fullText": true,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "next-big-future",
+      "name": "NextBigFuture",
+      "nameAr": "نكست بيغ فيوتشر",
+      "homepage": "https://www.nextbigfuture.com/",
+      "logo": null,
+      "color": "#0891B2",
+      "language": "en",
+      "categories": [
+        "tech",
+        "science"
+      ],
+      "region": "global",
+      "description": "Emerging technology, energy and space.",
+      "descriptionAr": "التقنيات الناشئة والطاقة والفضاء.",
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/blogspot/advancednano",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.805,
+        "postsPerDay": 3.2,
+        "hasImages": false,
+        "fullText": false,
+        "lastOk": "2026-12-06"
+      }
+    },
+    {
+      "id": "slashdot",
+      "name": "Slashdot",
+      "nameAr": "سلاش دوت",
+      "homepage": "https://slashdot.org/",
+      "logo": null,
+      "color": "#0F766E",
+      "language": "en",
+      "categories": [
+        "tech"
+      ],
+      "region": "global",
+      "description": "News for nerds: technology, science and the internet.",
+      "descriptionAr": "أخبار التقنية والعلوم والإنترنت.",
+      "feeds": [
+        {
+          "url": "https://rss.slashdot.org/Slashdot/slashdot",
+          "section": "All"
+        }
+      ],
+      "hidden": false,
+      "allowReader": true,
+      "quality": {
+        "score": 0.895,
+        "postsPerDay": 14.1,
+        "hasImages": true,
+        "fullText": true,
         "lastOk": "2026-12-06"
       }
     }
