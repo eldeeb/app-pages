@@ -15,7 +15,7 @@
 <body>
 <section lang="en" dir="ltr">
 <h1>Wafi Privacy Policy</h1>
-<p><strong>Effective date:</strong> 3 December 2026</p>
+<p><strong>Effective date:</strong> 7 December 2026</p>
 <p><a href="#ar">العربية</a></p>
 
 <p>Wafi (“the app”, package <code>app.wafi</code>) is a news reader. It fetches the latest stories from the news sites you choose, groups them, and ranks them on your device. This policy explains what data the app handles and where it goes.</p>
@@ -29,6 +29,7 @@
   <li><strong>The news sites you follow.</strong> Wafi downloads their public feeds, article pages and images. This is like visiting them in a browser: each site can see your IP address and the app's name and version, and its own privacy policy applies. Wafi sends no cookies, accounts or identifiers to these sites, and it does not run their scripts.</li>
   <li><strong>The source directory.</strong> About once a week, Wafi downloads the public list of suggested news sources from this website (<code>eldeeb.github.io</code>, hosted by GitHub). GitHub can see your IP address, as with any website visit. Nothing about you is sent.</li>
   <li><strong>Google ML Kit (only if you use translation or summaries).</strong> Translation and story summaries run on your device. The text of articles, translations and summaries is never sent to Google. Translation downloads language models from Google the first time you use it. On supported phones, summaries use Gemini Nano through Android's AICore. When these features are used, Google's ML Kit sends Google technical diagnostics: device model and Android version, the app's name and version, performance and error information, the languages chosen, and a per-installation identifier. Google uses this to maintain and improve ML Kit and to detect abuse. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><strong>Google Play, for the story-grouping model.</strong> On supported phones, Wafi downloads Google's EmbeddingGemma model (about 184 MB) once, through Google Play and only on Wi-Fi. It runs on your device to group stories about the same event; no article text or reading data is sent anywhere. Google Play handles the download under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
   <li><strong>Google Play (only for purchases).</strong> See “Purchases” below.</li>
 </ul>
 <p>When you open a story “in the browser” or use “Suggest a source”, the page opens in your browser and that website's own privacy policy applies.</p>
@@ -39,7 +40,7 @@
   <li>the sources you follow or block, your topics, languages, muted words and settings;</li>
   <li>downloaded stories and images, which are deleted automatically after about 30 days, unless you saved them;</li>
   <li>a record of how you interact with stories (opened, starred, skipped, “show less”), used only on your device to rank your “For You” list. Wafi deletes this record after 180 days;</li>
-  <li>the summaries it has made, any translation language models you downloaded, and your Pro or trial status.</li>
+  <li>the summaries it has made, the story-grouping model and any translation language models it downloaded, and your Pro or trial status.</li>
 </ul>
 <p>Wafi turns off Android backup, so this data is not copied to your Google account. In <em>You → Privacy</em> you can reset personalization or delete all data. Uninstalling the app also deletes it.</p>
 
@@ -57,13 +58,14 @@
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:eldeeb.m@gmail.com">eldeeb.m@gmail.com</a></p>
+<p>See also the <a href="terms.html">terms of use</a>.</p>
 </section>
 
 <hr>
 
 <section id="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية لتطبيق وافي</h1>
-<p><strong>تاريخ السريان:</strong> ٣ ديسمبر ٢٠٢٦</p>
+<p><strong>تاريخ السريان:</strong> ٧ ديسمبر ٢٠٢٦</p>
 
 <p>وافي («التطبيق»، الحزمة <code>app.wafi</code>) قارئ أخبار يجلب أحدث القصص من المواقع الإخبارية التي تختارها، ثم يجمعها ويرتّبها على جهازك. توضّح هذه السياسة البيانات التي يتعامل معها التطبيق وأين تذهب.</p>
 
@@ -76,6 +78,7 @@
   <li><strong>المواقع الإخبارية التي تتابعها:</strong> ينزّل وافي خلاصاتها العامة وصفحات مقالاتها وصورها، تمامًا كما لو زرتها بالمتصفح. يستطيع كل موقع أن يرى عنوان IP الخاص بك واسم التطبيق وإصداره، وتنطبق عليك سياسة الخصوصية الخاصة به. لا يرسل وافي إلى هذه المواقع ملفات تعريف ارتباط أو حسابات أو معرّفات، ولا يشغّل نصوصها البرمجية.</li>
   <li><strong>دليل المصادر:</strong> ينزّل وافي مرة في الأسبوع تقريبًا القائمة العامة للمصادر المقترحة من هذا الموقع (<code>eldeeb.github.io</code>، الذي تستضيفه GitHub). يستطيع GitHub أن يرى عنوان IP الخاص بك، كما في أي زيارة لموقع. لا يُرسَل أي شيء عنك.</li>
   <li><strong>ML Kit من Google (فقط عند استخدام الترجمة أو التلخيص):</strong> تعمل الترجمة وتلخيص القصص على جهازك، ولا يُرسَل نص المقالات أو الترجمات أو الملخّصات إلى Google أبدًا. عند أول استخدام للترجمة تُنزَّل نماذج اللغة من Google. وعلى الهواتف المدعومة يستخدم التلخيص نموذج Gemini Nano عبر خدمة AICore في Android. عند استخدام هذه الميزات ترسل مكتبة ML Kit إلى Google بيانات تشخيص تقنية: طراز الجهاز وإصدار Android، واسم التطبيق وإصداره، ومعلومات الأداء والأخطاء، واللغات المختارة، ومعرّفًا خاصًا بهذا التثبيت. تستخدم Google هذه البيانات لصيانة ML Kit وتحسينها واكتشاف إساءة الاستخدام. راجع <a href="https://developers.google.com/ml-kit/android-data-disclosure">إفصاح Google عن بيانات ML Kit</a> و<a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
+  <li><strong>Google Play، لتنزيل نموذج تجميع القصص:</strong> على الهواتف المدعومة، ينزّل وافي نموذج EmbeddingGemma من Google (نحو ١٨٤ ميغابايت) مرة واحدة عبر Google Play وعند الاتصال بشبكة Wi-Fi فقط. يعمل النموذج على جهازك لتجميع القصص التي تتناول الحدث نفسه، ولا يُرسَل نص أي مقال ولا أي بيانات عن قراءتك إلى أي جهة. تتولّى Google Play عملية التنزيل وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
   <li><strong>Google Play (للمشتريات فقط):</strong> راجع قسم «المشتريات» أدناه.</li>
 </ul>
 <p>عند فتح قصة «في المتصفح» أو استخدام «اقترح مصدرًا»، تُفتح الصفحة في متصفحك وتنطبق عليها سياسة خصوصية ذلك الموقع.</p>
@@ -86,7 +89,7 @@
   <li>المصادر التي تتابعها أو تحظرها، ومواضيعك ولغاتك والكلمات المكتومة وإعداداتك؛</li>
   <li>القصص والصور المنزّلة، وتُحذف تلقائيًا بعد نحو ٣٠ يومًا ما لم تحفظها؛</li>
   <li>سجلّ تفاعلك مع القصص (فتح، تمييز بنجمة، تجاوز، «أقل من هذا»)، ويُستخدم على جهازك فقط لترتيب قائمة «لك»، ويحذفه وافي بعد ١٨٠ يومًا؛</li>
-  <li>الملخّصات التي أعدّها، ونماذج لغات الترجمة التي نزّلتها، وحالة اشتراك برو أو الفترة التجريبية.</li>
+  <li>الملخّصات التي أعدّها، ونموذج تجميع القصص ونماذج لغات الترجمة التي نزّلها، وحالة اشتراك برو أو الفترة التجريبية.</li>
 </ul>
 <p>يعطّل وافي النسخ الاحتياطي في Android، لذلك لا تُنسخ هذه البيانات إلى حسابك في Google. من <em>أنت ← الخصوصية</em> يمكنك إعادة ضبط التخصيص أو حذف كل البيانات. وتُحذف البيانات أيضًا عند إلغاء تثبيت التطبيق.</p>
 
@@ -104,6 +107,7 @@
 
 <h2>التواصل</h2>
 <p>للاستفسارات: <a href="mailto:eldeeb.m@gmail.com">eldeeb.m@gmail.com</a></p>
+<p>راجع أيضًا <a href="terms.html#ar">شروط الاستخدام</a>.</p>
 </section>
 </body>
 </html>
