@@ -15,13 +15,13 @@
 <body>
 <section lang="en" dir="ltr">
 <h1>Wafi Privacy Policy</h1>
-<p><strong>Effective date:</strong> 7 December 2026</p>
+<p><strong>Effective date:</strong> 8 December 2026</p>
 <p><a href="#ar">العربية</a></p>
 
 <p>Wafi (“the app”, package <code>app.wafi</code>) is a news reader. It fetches the latest stories from the news sites you choose, groups them, and ranks them on your device. This policy explains what data the app handles and where it goes.</p>
 
 <h2>Summary</h2>
-<p>Wafi has no user accounts, no advertising, no analytics or tracking code, and no server of its own. Your reading history, interests, saved stories and settings stay on your device. The developer receives none of your data.</p>
+<p>Wafi has no user accounts, no advertising, no analytics or tracking code, and no server of its own. Your reading history, interests, saved stories and settings stay on your device, unless you turn on the optional Google Drive backup described below. The developer receives none of your data.</p>
 
 <h2>Connections the app makes</h2>
 <p>To work, Wafi connects to the following, and only to these:</p>
@@ -30,6 +30,7 @@
   <li><strong>The source directory.</strong> About once a week, Wafi downloads the public list of suggested news sources from this website (<code>eldeeb.github.io</code>, hosted by GitHub). GitHub can see your IP address, as with any website visit. Nothing about you is sent.</li>
   <li><strong>Google ML Kit (only if you use translation or summaries).</strong> Translation and story summaries run on your device. The text of articles, translations and summaries is never sent to Google. Translation downloads language models from Google the first time you use it. On supported phones, summaries use Gemini Nano through Android's AICore. When these features are used, Google's ML Kit sends Google technical diagnostics: device model and Android version, the app's name and version, performance and error information, the languages chosen, and a per-installation identifier. Google uses this to maintain and improve ML Kit and to detect abuse. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
   <li><strong>Google Play, for the story-grouping model.</strong> On supported phones, Wafi downloads Google's EmbeddingGemma model (about 184 MB) once, through Google Play and only on Wi-Fi. It runs on your device to group stories about the same event; no article text or reading data is sent anywhere. Google Play handles the download under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><strong>Google Drive (only if you turn on backup).</strong> See “Optional Google Drive backup” below.</li>
   <li><strong>Google Play (only for purchases).</strong> See “Purchases” below.</li>
 </ul>
 <p>When you open a story “in the browser” or use “Suggest a source”, the page opens in your browser and that website's own privacy policy applies.</p>
@@ -38,11 +39,22 @@
 <p>Wafi keeps the following in its private storage on your device, to show your news and learn what you like:</p>
 <ul>
   <li>the sources you follow or block, your topics, languages, muted words and settings;</li>
-  <li>downloaded stories and images, which are deleted automatically after about 30 days, unless you saved them;</li>
+  <li>downloaded stories and images, which are deleted automatically after about 30 days, unless you saved, starred or highlighted them;</li>
   <li>a record of how you interact with stories (opened, starred, skipped, “show less”), used only on your device to rank your “For You” list. Wafi deletes this record after 180 days;</li>
   <li>the summaries it has made, the story-grouping model and any translation language models it downloaded, and your Pro or trial status.</li>
 </ul>
-<p>Wafi turns off Android backup, so this data is not copied to your Google account. In <em>You → Privacy</em> you can reset personalization or delete all data. Uninstalling the app also deletes it.</p>
+<p>Wafi turns off Android's automatic backup, so this data is not copied to your Google account unless you turn on the optional Google Drive backup. In <em>You → Privacy</em> you can reset personalization or delete all data. Uninstalling the app also deletes it.</p>
+
+<h2>Optional Google Drive backup</h2>
+<p>Backup is off unless you turn it on in <em>You → Backup</em>. If you do, you choose a Google account and allow Wafi to use a private app folder in that account's Google Drive. Wafi can only see the files it puts there, not your other Drive files, and the folder does not appear in your Drive file list.</p>
+<ul>
+  <li><strong>What is backed up:</strong> the sources you follow or block (with their feed settings), your saved, starred and highlighted stories (title, link, summary and dates, not the full article text) with your highlights, muted words, followed keywords, settings and app language.</li>
+  <li><strong>What is never backed up:</strong> your reading history, the interests Wafi learned, and article text.</li>
+  <li><strong>When:</strong> daily or weekly, as you choose, and whenever you tap “Back up now”. Wafi keeps your 4 most recent backups and deletes older ones.</li>
+  <li><strong>Who can see it:</strong> the backup goes straight from your phone to your own Google Drive. The developer never receives it. Google stores it under <a href="https://policies.google.com/privacy">Google's privacy policy</a>, and Wafi shows the account's email address on the Backup screen.</li>
+  <li><strong>Stopping and deleting:</strong> “Turn off and disconnect” stops backups and removes Wafi's access to your account. To delete the backups, open Google Drive on the web, go to Settings → Manage apps → Wafi → Delete hidden app data. You can also remove Wafi's access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+</ul>
+<p>“Delete all data” in the app removes data from your phone only. It does not delete backups already in your Google Drive.</p>
 
 <h2>Notifications</h2>
 <p>If you turn on the daily digest, Wafi prepares it on your device and shows a notification at the time you choose. No notification service or server is involved.</p>
@@ -65,12 +77,12 @@
 
 <section id="ar" lang="ar" dir="rtl">
 <h1>سياسة الخصوصية لتطبيق وافي</h1>
-<p><strong>تاريخ السريان:</strong> ٧ ديسمبر ٢٠٢٦</p>
+<p><strong>تاريخ السريان:</strong> ٨ ديسمبر ٢٠٢٦</p>
 
 <p>وافي («التطبيق»، الحزمة <code>app.wafi</code>) قارئ أخبار يجلب أحدث القصص من المواقع الإخبارية التي تختارها، ثم يجمعها ويرتّبها على جهازك. توضّح هذه السياسة البيانات التي يتعامل معها التطبيق وأين تذهب.</p>
 
 <h2>باختصار</h2>
-<p>لا يحتاج وافي إلى حساب، ولا يحتوي على إعلانات أو أدوات تحليل أو تتبّع، وليس له خادم خاص. يبقى سجل قراءتك واهتماماتك وقصصك المحفوظة وإعداداتك على جهازك، ولا يتلقّى المطوّر أيًّا من بياناتك.</p>
+<p>لا يحتاج وافي إلى حساب، ولا يحتوي على إعلانات أو أدوات تحليل أو تتبّع، وليس له خادم خاص. يبقى سجل قراءتك واهتماماتك وقصصك المحفوظة وإعداداتك على جهازك، إلا إذا فعّلت النسخ الاحتياطي الاختياري إلى Google Drive الموضّح أدناه. ولا يتلقّى المطوّر أيًّا من بياناتك.</p>
 
 <h2>الاتصالات التي يُجريها التطبيق</h2>
 <p>يتصل وافي بما يلي فقط:</p>
@@ -79,6 +91,7 @@
   <li><strong>دليل المصادر:</strong> ينزّل وافي مرة في الأسبوع تقريبًا القائمة العامة للمصادر المقترحة من هذا الموقع (<code>eldeeb.github.io</code>، الذي تستضيفه GitHub). يستطيع GitHub أن يرى عنوان IP الخاص بك، كما في أي زيارة لموقع. لا يُرسَل أي شيء عنك.</li>
   <li><strong>ML Kit من Google (فقط عند استخدام الترجمة أو التلخيص):</strong> تعمل الترجمة وتلخيص القصص على جهازك، ولا يُرسَل نص المقالات أو الترجمات أو الملخّصات إلى Google أبدًا. عند أول استخدام للترجمة تُنزَّل نماذج اللغة من Google. وعلى الهواتف المدعومة يستخدم التلخيص نموذج Gemini Nano عبر خدمة AICore في Android. عند استخدام هذه الميزات ترسل مكتبة ML Kit إلى Google بيانات تشخيص تقنية: طراز الجهاز وإصدار Android، واسم التطبيق وإصداره، ومعلومات الأداء والأخطاء، واللغات المختارة، ومعرّفًا خاصًا بهذا التثبيت. تستخدم Google هذه البيانات لصيانة ML Kit وتحسينها واكتشاف إساءة الاستخدام. راجع <a href="https://developers.google.com/ml-kit/android-data-disclosure">إفصاح Google عن بيانات ML Kit</a> و<a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
   <li><strong>Google Play، لتنزيل نموذج تجميع القصص:</strong> على الهواتف المدعومة، ينزّل وافي نموذج EmbeddingGemma من Google (نحو ١٨٤ ميغابايت) مرة واحدة عبر Google Play وعند الاتصال بشبكة Wi-Fi فقط. يعمل النموذج على جهازك لتجميع القصص التي تتناول الحدث نفسه، ولا يُرسَل نص أي مقال ولا أي بيانات عن قراءتك إلى أي جهة. تتولّى Google Play عملية التنزيل وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
+  <li><strong>Google Drive (فقط إذا فعّلت النسخ الاحتياطي):</strong> راجع قسم «النسخ الاحتياطي الاختياري إلى Google Drive» أدناه.</li>
   <li><strong>Google Play (للمشتريات فقط):</strong> راجع قسم «المشتريات» أدناه.</li>
 </ul>
 <p>عند فتح قصة «في المتصفح» أو استخدام «اقترح مصدرًا»، تُفتح الصفحة في متصفحك وتنطبق عليها سياسة خصوصية ذلك الموقع.</p>
@@ -87,11 +100,22 @@
 <p>يحفظ وافي ما يلي في مساحته الخاصة على جهازك، ليعرض أخبارك ويتعلّم ما يهمّك:</p>
 <ul>
   <li>المصادر التي تتابعها أو تحظرها، ومواضيعك ولغاتك والكلمات المكتومة وإعداداتك؛</li>
-  <li>القصص والصور المنزّلة، وتُحذف تلقائيًا بعد نحو ٣٠ يومًا ما لم تحفظها؛</li>
+  <li>القصص والصور المنزّلة، وتُحذف تلقائيًا بعد نحو ٣٠ يومًا ما لم تحفظها أو تميّزها بنجمة أو تظلّل فيها نصًا؛</li>
   <li>سجلّ تفاعلك مع القصص (فتح، تمييز بنجمة، تجاوز، «أقل من هذا»)، ويُستخدم على جهازك فقط لترتيب قائمة «لك»، ويحذفه وافي بعد ١٨٠ يومًا؛</li>
   <li>الملخّصات التي أعدّها، ونموذج تجميع القصص ونماذج لغات الترجمة التي نزّلها، وحالة اشتراك برو أو الفترة التجريبية.</li>
 </ul>
-<p>يعطّل وافي النسخ الاحتياطي في Android، لذلك لا تُنسخ هذه البيانات إلى حسابك في Google. من <em>أنت ← الخصوصية</em> يمكنك إعادة ضبط التخصيص أو حذف كل البيانات. وتُحذف البيانات أيضًا عند إلغاء تثبيت التطبيق.</p>
+<p>يعطّل وافي النسخ الاحتياطي التلقائي في Android، لذلك لا تُنسخ هذه البيانات إلى حسابك في Google إلا إذا فعّلت النسخ الاحتياطي الاختياري إلى Google Drive. من <em>أنت ← الخصوصية</em> يمكنك إعادة ضبط التخصيص أو حذف كل البيانات. وتُحذف البيانات أيضًا عند إلغاء تثبيت التطبيق.</p>
+
+<h2>النسخ الاحتياطي الاختياري إلى Google Drive</h2>
+<p>النسخ الاحتياطي متوقف ما لم تفعّله من <em>أنت ← النسخ الاحتياطي</em>. عند تفعيله تختار حساب Google وتسمح لوافي باستخدام مجلد خاص بالتطبيق في Google Drive لذلك الحساب. لا يرى وافي إلا الملفات التي يضعها هناك، ولا يصل إلى ملفاتك الأخرى في Drive، ولا يظهر هذا المجلد في قائمة ملفاتك.</p>
+<ul>
+  <li><strong>ما يُنسخ:</strong> المصادر التي تتابعها أو تحظرها (مع إعدادات خلاصاتها)، والقصص التي حفظتها أو ميّزتها بنجمة أو ظلّلت فيها نصًا (العنوان والرابط والملخص والتواريخ، دون النص الكامل للمقال) مع تظليلاتك، والكلمات المكتومة، والكلمات المتابعة، والإعدادات، ولغة التطبيق.</li>
+  <li><strong>ما لا يُنسخ أبدًا:</strong> سجل قراءتك، والاهتمامات التي تعلّمها وافي، ونص المقالات.</li>
+  <li><strong>متى:</strong> يوميًا أو أسبوعيًا حسب اختيارك، وكلما ضغطت «انسخ الآن». يحتفظ وافي بأحدث ٤ نسخ ويحذف الأقدم.</li>
+  <li><strong>من يستطيع رؤيتها:</strong> تنتقل النسخة مباشرة من هاتفك إلى Google Drive الخاص بك، ولا يتلقّاها المطوّر أبدًا. تخزّنها Google وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>، ويعرض وافي البريد الإلكتروني للحساب في شاشة النسخ الاحتياطي.</li>
+  <li><strong>الإيقاف والحذف:</strong> «الإيقاف وقطع الاتصال» يوقف النسخ ويزيل وصول وافي إلى حسابك. لحذف النسخ افتح Google Drive على الويب ثم الإعدادات ← إدارة التطبيقات ← وافي ← حذف بيانات التطبيق المخفية. ويمكنك أيضًا إزالة وصول وافي من <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+</ul>
+<p>خيار «حذف كل البيانات» في التطبيق يحذف البيانات من هاتفك فقط، ولا يحذف النسخ الموجودة مسبقًا في Google Drive.</p>
 
 <h2>الإشعارات</h2>
 <p>إذا فعّلت الموجز اليومي، يُعدّه وافي على جهازك ويعرض إشعارًا في الوقت الذي تختاره، دون أي خدمة إشعارات أو خادم.</p>
