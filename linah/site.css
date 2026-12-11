@@ -106,7 +106,11 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .app .more span{transition:transform .2s ease}
 .app:hover .more span{transform:translateX(4px)}
 [dir=rtl] .app:hover .more span{transform:translateX(-4px)}
-.app .note{font-size:.9rem}
+.app .card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin-top:.4rem}
+.app .card-actions .more{margin-top:0}
+.app .store{position:relative;z-index:2;display:inline-flex;align-items:center;padding:.7rem 1.3rem;border-radius:50rem;background:var(--frond);color:#fff;font-weight:600;text-decoration:none}
+.app .store:hover{background:#0d6979}
+@media (prefers-color-scheme:dark){.app .store{background:var(--bright);color:var(--oasis)}.app .store:hover{background:#86e2b0}}
 
 .featured{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:auto}
 .values-section{padding-top:0}
