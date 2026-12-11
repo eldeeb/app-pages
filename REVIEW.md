@@ -82,31 +82,42 @@ python3 tools/validate_sources.py
 Then open `wafi/index.html`, `wafi/ar.html` and any policy page in a browser,
 in both light and dark mode, and at phone width.
 
-## New landing pages (Sanad, Nidaa, ByteDiet, Sirb)
+## New landing pages (Sanad, Nidaa, ByteDiet, Sirb, Qeyas)
 
 Each app now has `index.html` (English) and `ar.html` (Arabic) next to its
 privacy policy, built on the same layout as Wafi's page and sharing one
 stylesheet, `landing.css`. Each app has its own color theme
-(`theme-sanad`, `theme-nidaa`, `theme-bytediet`, `theme-sirb`), and every
+(`theme-sanad`, `theme-nidaa`, `theme-bytediet`, `theme-sirb`, `theme-qeyas`), and every
 color pair was checked against WCAG AA contrast. The footer links the apps
 to each other, and the Sanad, Nidaa and ByteDiet privacy pages now link
 back to their landing page.
 
-The feature text comes only from what the privacy policies (and, for Sirb,
-your own description) already say. Check it against the apps before
-publishing, and add anything they leave out, such as what Pro includes.
+The feature text comes from each app's screenshots, store listing, privacy
+policy and code. Nidaa's privacy line now says prayer times are calculated
+on the phone rather than that coordinates never leave it, because the
+city-name lookup uses Android's Geocoder, which may contact Google.
 
-**Screenshots to replace.** The images in each `assets/` folder are
-placeholders that show the number, caption and file name they stand for.
-Replace each with a real 648 × 1440 WebP screenshot under the same name
-(Wafi's use the same size):
+**Screenshots.** Every gallery image is now a real screenshot taken from
+the app's own repository, and each caption describes what its screenshot
+shows. Sanad and ByteDiet's store images were cropped to the phone screen,
+because their marketing frames already carry a headline and a phone
+outline.
 
-| App | English | Arabic | What each one shows |
+| App | Source in the app's repo | English | Arabic |
 | --- | --- | --- | --- |
-| Sanad | `en-1` … `en-6` | `ar-1` … `ar-6` | scanning, text recognition, search, folders and tags, export, PDF password |
-| Nidaa | `en-1` … `en-6` | `ar-1` … `ar-6` | today's times, Athan alert, Qibla compass, city and method, silent mode, nearby mosques |
-| ByteDiet | `en-1` … `en-6` | `ar-1` … `ar-6` | folders, quality, kept details, charging, savings, compress and share |
-| Sirb | `en-1` … `en-3` | `ar-1` … `ar-3` | photo ID, sound ID, offline |
+| Sanad | `fastlane/metadata/android/{en-US,ar}/images/phoneScreenshots` | 6, English | 6, Arabic |
+| Nidaa | `docs/store/screenshots` | 6 | the same 6, starting with the Arabic one |
+| ByteDiet | `docs/store/screenshots` | 6 | the English 6 (no Arabic set exists yet) |
+| Sirb | `store/screenshots/{en,ar}` | 8, English | 8, Arabic |
+| Qeyas | screenshot-test references in `app/src/screenshotTestDefaultDebug` | 3 | 3, starting with the Arabic home |
+
+Features with no screenshot moved out of the gallery into the "Features"
+cards or were dropped: Sanad's export formats and import, Nidaa's city and
+calculation method (nearby mosques was dropped), ByteDiet's kept details and
+replace-or-keep choice (folder picking and share were dropped), and Qeyas's
+compass, sound meter, GPS and projects. Qeyas's screenshots are partial
+screens from its screenshot tests, so its gallery uses wider frames; real
+screenshots of the AR tape, level and other tools would make a fuller page.
 
 The first two of each set also appear in the hero. The apps have no icons
 on the site yet, so the header shows a letter in the app's color. To use a
