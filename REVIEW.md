@@ -81,3 +81,40 @@ python3 tools/validate_sources.py
 
 Then open `wafi/index.html`, `wafi/ar.html` and any policy page in a browser,
 in both light and dark mode, and at phone width.
+
+## New landing pages (Sanad, Nidaa, ByteDiet, Sirb)
+
+Each app now has `index.html` (English) and `ar.html` (Arabic) next to its
+privacy policy, built on the same layout as Wafi's page and sharing one
+stylesheet, `landing.css`. Each app has its own color theme
+(`theme-sanad`, `theme-nidaa`, `theme-bytediet`, `theme-sirb`), and every
+color pair was checked against WCAG AA contrast. The footer links the apps
+to each other, and the Sanad, Nidaa and ByteDiet privacy pages now link
+back to their landing page.
+
+The feature text comes only from what the privacy policies (and, for Sirb,
+your own description) already say. Check it against the apps before
+publishing, and add anything they leave out, such as what Pro includes.
+
+**Screenshots to replace.** The images in each `assets/` folder are
+placeholders that show the number, caption and file name they stand for.
+Replace each with a real 648 × 1440 WebP screenshot under the same name
+(Wafi's use the same size):
+
+| App | English | Arabic | What each one shows |
+| --- | --- | --- | --- |
+| Sanad | `en-1` … `en-6` | `ar-1` … `ar-6` | scanning, text recognition, search, folders and tags, export, PDF password |
+| Nidaa | `en-1` … `en-6` | `ar-1` … `ar-6` | today's times, Athan alert, Qibla compass, city and method, silent mode, nearby mosques |
+| ByteDiet | `en-1` … `en-6` | `ar-1` … `ar-6` | folders, quality, kept details, charging, savings, compress and share |
+| Sirb | `en-1` … `en-3` | `ar-1` … `ar-3` | photo ID, sound ID, offline |
+
+The first two of each set also appear in the hero. The apps have no icons
+on the site yet, so the header shows a letter in the app's color. To use a
+real icon, swap `<span class="mark">…</span>` for an `<img>`, as Wafi does.
+
+Still missing: a Google Play button for each app (add it once its listing
+is public), a privacy policy and terms for Sirb before it ships, and Arabic
+versions of the Sanad, Nidaa and ByteDiet privacy policies, which the
+Arabic pages currently link to in English. Wafi keeps its own `site.css`
+for now; moving it onto `landing.css` with a `theme-wafi` block would leave
+one stylesheet for all five apps.
