@@ -1,0 +1,20 @@
+name: Validate Wafi sources
+
+on:
+  push:
+    paths: ["wafi/sources.json", "tools/validate_sources.py"]
+  pull_request:
+    paths: ["wafi/sources.json", "tools/validate_sources.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/validate_sources.py
