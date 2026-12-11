@@ -1,0 +1,28 @@
+.widget-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.widget-preview {
+  margin: 0;
+  padding: 1.35rem;
+  background: var(--paper);
+  border-radius: 1.2rem;
+}
+
+.widget-preview figcaption {
+  margin-block-end: .75rem;
+  font-weight: 700;
+}
+
+.widget-preview a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.widget-preview img {
+  height: auto;
+}
