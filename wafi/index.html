@@ -17,14 +17,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=DM+Serif+Text&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="../landing.css">
   <script>
   if (location.hash === '#ar' || location.hash === '#contact-ar') {
     location.replace('ar.html' + (location.hash === '#contact-ar' ? '#contact' : ''));
   }
 </script>
 </head>
-<body>
+<body class="theme-wafi">
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
     <div class="wrap topbar">
@@ -42,9 +42,9 @@
         <p>Wafi is an Android news reader that brings the publishers you choose into one feed and groups coverage of the same story. Read, listen, and catch up at your own pace.</p>
         <div class="actions">
           <a class="button" href="#screenshots">Explore Wafi</a>
-          <a class="button secondary" href="https://play.google.com/store/apps/details?id=app.wafi">View on Google Play</a>
+          <a class="button secondary" href="https://play.google.com/store/apps/details?id=app.wafi">Google Play (testers only)</a>
         </div>
-        <p class="availability">Android app · Public release pending</p>
+        <p class="availability">Android app · In testing</p>
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="phone back"><img src="assets/en-4.webp" width="648" height="1440" alt=""></div>
@@ -95,8 +95,8 @@
         </div>
       </div>
     </section>
-    <section class="section pro">
-      <div class="wrap pro-grid">
+    <section class="section dark">
+      <div class="wrap dark-grid">
         <div><h2>Wafi Pro</h2><p class="intro">Follow more publishers and customize your reading experience.</p></div>
         <ul>
           <li>Unlimited sources</li>
@@ -126,6 +126,12 @@
       <a href="terms.html">Terms of use</a>
       <a href="ar.html" lang="ar" hreflang="ar">العربية</a>
     </div>
+    <nav class="wrap family" aria-label="More apps">
+      <a href="../index.html">Linah</a>
+      <a href="../nidaa/index.html">Nidaa</a>
+      <a href="../sanad/index.html">Sanad</a>
+      <a href="../bytediet/index.html">ByteDiet</a>
+    </nav>
   </footer>
 </body>
 </html>
