@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ("nidaa", "sanad", "wafi", "bytediet")
+PUBLIC = ("nidaa", "sanad", "wafi", "bytediet", "sirb")
 LANDINGS = ("index.html", "ar.html")
 
 
@@ -62,7 +62,7 @@ def main():
             if target in pages and url.fragment and unquote(url.fragment) not in pages[target].ids:
                 errors.append(f"{name}: missing anchor {link}")
             if source.parent == ROOT or source.parent.name in PUBLIC:
-                if target.relative_to(ROOT).parts[0] in ("sirb", "qeyas"):
+                if target.relative_to(ROOT).parts[0] in ("qeyas",):
                     errors.append(f"{name}: link to unannounced app {link}")
                 if source.name == "ar.html" and target.name == "privacy-policy.html" and url.fragment != "ar":
                     errors.append(f"{name}: expected Arabic policy for {link}")

@@ -119,12 +119,13 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .featured .body{padding:clamp(1.8rem,4vw,3rem);align-content:center}
 .featured h3{font-size:clamp(2rem,3.5vw,2.6rem)}
 .featured .tagline{font-size:1.35rem}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
 
 .theme-nidaa{--night:#0e2a22;--accent:#f2cf7a}
 .theme-sanad{--night:#0f2a2e;--accent:#9fe3d6}
 .theme-wafi{--night:#142f27;--accent:#c9f19b}
 .theme-bytediet{--night:#151f38;--accent:#a6e3ff}
+.theme-sirb{--night:#2a2414;--accent:#f5c86b}
 
 /* Values */
 .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2.2rem}
