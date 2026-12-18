@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ("nidaa", "sanad", "wafi", "salis", "sirb", "qeyas")
+PUBLIC = ("nidaa", "sanad", "wafi", "salis", "sirb", "qeyas", "sari")
 LANDINGS = ("index.html", "ar.html")
 
 
