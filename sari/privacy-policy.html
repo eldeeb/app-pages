@@ -11,18 +11,18 @@
 <section id="en" lang="en" dir="ltr">
 <a class="home" href="index.html"><span aria-hidden="true">← </span>Sari</a>
 <h1>Sari Privacy Policy</h1>
-<p><strong>Effective date:</strong> 18 December 2026</p>
+<p><strong>Effective date:</strong> 19 December 2026</p>
 <p><a href="#ar" lang="ar" hreflang="ar">العربية</a></p>
 
 <p>Sari (“the app”, package <code>com.linah.sari</code>) is an Android file manager for browsing, searching, organizing, encrypting and sharing files on your device and optional drives you connect. This policy explains what data the app handles and what happens to it.</p>
 
 <h2>Summary</h2>
-<p>Sari does not collect, store on any developer server, share or sell your data. It has no user accounts, no advertising, no analytics and no crash reporting. Telemetry bundled in third-party libraries (including ONNX Runtime) is explicitly removed. Your files stay on your phone unless you choose to share them or connect a cloud or network drive.</p>
+<p>Sari does not collect, store on any developer server, share or sell your data. It has no user accounts, no advertising, no analytics and no crash reporting. Your files stay on your phone unless you choose to share them or connect a cloud or network drive.</p>
 
 <h2>What Sari accesses on your device</h2>
 <ul>
   <li><strong>All files access (<code>MANAGE_EXTERNAL_STORAGE</code>):</strong> lets Sari list, search, copy, move, archive and organize files across your phone’s storage directly. If you decline it, you can still use limited mode and pick individual folders or USB drives through Android’s folder picker.</li>
-  <li><strong>Local network, Wi-Fi and hotspot:</strong> used only when you start local Wi-Fi web or FTP sharing, transfer files directly between two Sari phones over a local hotspot, cast media to a DLNA TV on your Wi-Fi, connect a cloud or network drive, or download the optional on-device AI models.</li>
+  <li><strong>Local network, Wi-Fi and hotspot:</strong> used only when you start local Wi-Fi web or FTP sharing, transfer files directly between two Sari phones over a local hotspot, cast media to a DLNA TV on your Wi-Fi, or connect a cloud or network drive.</li>
   <li><strong>Notifications and foreground service:</strong> used to show progress and keep long copy, move, archive or sharing jobs running reliably in the background.</li>
   <li><strong>Biometrics (optional):</strong> if you turn on fingerprint unlock for the Vault, Android’s biometric prompt authenticates you on the device; Sari never sees your fingerprint data.</li>
 </ul>
@@ -30,6 +30,7 @@
 <h2>Data stored on your device</h2>
 <p>Sari stores its file-name search index, previews, settings, undo journal and 30-day Bin on your device. Android’s cloud backup and device-to-device transfer are turned off (<code>allowBackup="false"</code>) so Sari’s private data is not automatically copied off your phone.</p>
 <ul>
+  <li><strong>Search inside files:</strong> so that search can look inside PDFs, Office files and e-books, Sari reads their text on your phone and keeps it in its private storage. It never leaves your phone. When you delete a file in Sari or move it into the Vault, its saved text is removed; text of files removed by other apps is cleared the next time Sari updates this index.</li>
   <li><strong>Encrypted Vault (Pro):</strong> files you move into the Vault are encrypted on your phone with AES-256 using your password or recovery key. When you open a Vault file in another app, Sari decrypts a temporary copy in its private cache and wipes it automatically after you leave Sari.</li>
   <li><strong>Saved drive credentials (Pro):</strong> OAuth tokens for cloud drives and passwords or keys for network drives are encrypted with an AES-256-GCM key held in the Android Keystore and stored in Sari’s private no-backup folder. Disconnecting a drive deletes its stored credentials immediately.</li>
 </ul>
@@ -38,7 +39,6 @@
 <ul>
   <li><strong>Cloud drives (Pro):</strong> if you sign in to Google Drive, OneDrive or Dropbox, Sari connects directly from your phone to that provider using OAuth (PKCE). No Linah server sits in between. Your files and account activity there are governed by that provider’s privacy policy.</li>
   <li><strong>Network drives (Pro):</strong> if you add an SMB/NAS share, SFTP, FTP, WebDAV, Nextcloud, ownCloud, Yandex Disk or S3 drive, Sari connects directly to the server address you enter.</li>
-  <li><strong>On-device AI search (Pro):</strong> if you turn on Meaning search, Sari downloads the AI models (about 250 MB, once) from the configured model host and checks every file against its SHA-256 hash. Indexing and searching run strictly on your phone while charging; no photos, documents or search queries are uploaded. You can delete the models at any time in Settings.</li>
   <li><strong>Local sharing and Cast to TV:</strong> web sharing (protected by a PIN or QR token), the local FTP server, direct Sari-to-Sari transfers and DLNA casting stay on your local Wi-Fi or local hotspot and automatically stop after 30 minutes of inactivity.</li>
 </ul>
 
@@ -64,18 +64,18 @@
 <section id="ar" lang="ar" dir="rtl">
 <a class="home" href="ar.html"><span aria-hidden="true">→ </span>ساري</a>
 <h1>سياسة الخصوصية لتطبيق ساري</h1>
-<p><strong>تاريخ السريان</strong> ١٨ ديسمبر ٢٠٢٦</p>
+<p><strong>تاريخ السريان</strong> ١٩ ديسمبر ٢٠٢٦</p>
 <p><a href="#en" lang="en" hreflang="en">English</a></p>
 
 <p>ساري (اسم الحزمة <code dir="ltr">com.linah.sari</code>) مدير ملفات لأندرويد لتصفّح الملفات والبحث فيها وتنظيمها وتشفيرها ومشاركتها على جهازك وعلى محركات التخزين التي تختار ربطها. توضّح هذه السياسة البيانات التي يتعامل معها التطبيق وما يحدث لها.</p>
 
 <h2>الملخّص</h2>
-<p>لا يجمع ساري بياناتك ولا يخزّنها على أي خادم للمطوّر ولا يشاركها أو يبيعها. لا يتضمّن حسابات مستخدمين ولا إعلانات ولا تحليلات ولا تقارير أعطال، كما أُزيلت أدوات القياس المضمّنة في المكتبات الخارجية (بما فيها ONNX Runtime). تبقى ملفاتك على هاتفك ما لم تختر مشاركتها أو ربط محرك سحابي أو شبكي.</p>
+<p>لا يجمع ساري بياناتك ولا يخزّنها على أي خادم للمطوّر ولا يشاركها أو يبيعها. لا يتضمّن حسابات مستخدمين ولا إعلانات ولا تحليلات ولا تقارير أعطال. تبقى ملفاتك على هاتفك ما لم تختر مشاركتها أو ربط محرك سحابي أو شبكي.</p>
 
 <h2>ما يصل إليه ساري على جهازك</h2>
 <ul>
   <li><strong>الوصول إلى كل الملفات (<code dir="ltr">MANAGE_EXTERNAL_STORAGE</code>).</strong> يتيح لساري عرض الملفات والبحث فيها ونسخها ونقلها وضغطها وتنظيمها مباشرة على مساحة التخزين. وإذا رفضت الإذن، يمكنك استخدام الوضع المحدود واختيار مجلدات معيّنة أو ذاكرة USB عبر منتقي المجلدات في أندرويد.</li>
-  <li><strong>الشبكة المحلية والواي فاي ونقطة الاتصال.</strong> تُستخدم فقط عندما تبدأ مشاركة ملفات عبر صفحة الويب أو خادم FTP على الواي فاي، أو النقل المباشر بين هاتفَي ساري عبر نقطة اتصال محلية، أو البث إلى تلفاز DLNA على شبكتك، أو ربط محرك سحابي أو شبكي، أو تنزيل نماذج الذكاء الاصطناعي الاختيارية.</li>
+  <li><strong>الشبكة المحلية والواي فاي ونقطة الاتصال.</strong> تُستخدم فقط عندما تبدأ مشاركة ملفات عبر صفحة الويب أو خادم FTP على الواي فاي، أو النقل المباشر بين هاتفَي ساري عبر نقطة اتصال محلية، أو البث إلى تلفاز DLNA على شبكتك، أو ربط محرك سحابي أو شبكي.</li>
   <li><strong>الإشعارات والخدمة الأمامية.</strong> لعرض التقدّم وضمان استمرار مهام النسخ والنقل والضغط والمشاركة الطويلة في الخلفية بأمان.</li>
   <li><strong>البصمة (اختياري).</strong> عند تفعيل فتح الخزنة بالبصمة، يتولى نظام أندرويد التحقق من هويتك على الجهاز، ولا يطّلع ساري على بيانات بصمتك.</li>
 </ul>
@@ -83,6 +83,7 @@
 <h2>البيانات المخزّنة على جهازك</h2>
 <p>يحفظ ساري على جهازك فهرس أسماء الملفات والمعاينات والإعدادات وسجل التراجع وسلة المحذوفات لمدة ٣٠ يومًا. النسخ الاحتياطي السحابي في أندرويد والنقل بين الأجهزة معطّلان (<code dir="ltr">allowBackup="false"</code>) حتى لا تُنسخ بيانات ساري الخاصة خارج هاتفك تلقائيًا.</p>
 <ul>
+  <li><strong>البحث داخل الملفات.</strong> ليتمكن البحث من النظر داخل ملفات PDF وOffice والكتب الإلكترونية، يقرأ ساري نصوصها على هاتفك ويحفظها في مساحته الخاصة، ولا تغادر هاتفك أبدًا. وعند حذف ملف من ساري أو نقله إلى الخزنة يُحذف نصه المحفوظ، أما نصوص الملفات التي تحذفها تطبيقات أخرى فتُمسح عند التحديث التالي لهذا الفهرس.</li>
   <li><strong>الخزنة المشفّرة (برو).</strong> تُشفَّر الملفات التي تنقلها إلى الخزنة على هاتفك بمعيار AES-256 بكلمة مرورك أو مفتاح الاسترداد. وعند فتح ملف من الخزنة في تطبيق آخر، يفكّ ساري تشفير نسخة مؤقتة في ذاكرته الخاصة ويمسحها تلقائيًا بعد مغادرة التطبيق.</li>
   <li><strong>بيانات دخول المحركات المحفوظة (برو).</strong> تُشفَّر رموز الدخول للمحركات السحابية وكلمات المرور والمفاتيح لمحركات الشبكة بمفتاح AES-256-GCM محفوظ في مخزن مفاتيح أندرويد (Android Keystore) داخل مجلد خاص لا يُنسخ احتياطيًا. وعند قطع اتصال أي محرك تُحذف بيانات دخوله فورًا.</li>
 </ul>
@@ -91,7 +92,6 @@
 <ul>
   <li><strong>المحركات السحابية (برو).</strong> عند تسجيل الدخول إلى Google Drive أو OneDrive أو Dropbox، يتصل ساري مباشرة من هاتفك بالخدمة عبر OAuth (PKCE) دون أي خادم وسيط من لينة. وتخضع ملفاتك وحسابك هناك لسياسة خصوصية مزوّد الخدمة.</li>
   <li><strong>محركات الشبكة (برو).</strong> عند إضافة مجلد SMB/NAS أو SFTP أو FTP أو WebDAV أو Nextcloud أو ownCloud أو Yandex Disk أو S3، يتصل ساري مباشرة بعنوان الخادم الذي تدخله.</li>
-  <li><strong>البحث بالذكاء الاصطناعي على الجهاز (برو).</strong> عند تفعيل البحث بالمعنى، ينزّل ساري النماذج مرة واحدة (نحو ٢٥٠ ميجابايت) ويتحقق من كل ملف ببصمة SHA-256. تجري الفهرسة والبحث بالكامل على هاتفك أثناء الشحن، ولا تُرفع أي صور أو مستندات أو عبارات بحث. ويمكنك حذف النماذج في أي وقت من الإعدادات.</li>
   <li><strong>المشاركة المحلية والبث إلى التلفاز.</strong> تبقى مشاركة صفحة الويب (المحمية برمز PIN أو رمز QR) وخادم FTP المحلي والنقل المباشر بين هواتف ساري والبث عبر DLNA داخل شبكتك المحلية أو نقطة الاتصال، وتتوقف المشاركة تلقائيًا بعد ٣٠ دقيقة دون استخدام.</li>
 </ul>
 
