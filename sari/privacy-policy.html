@@ -17,7 +17,7 @@
 <p>Sari (“the app”, package <code>com.linah.sari</code>) is an Android file manager for browsing, searching, organizing, encrypting and sharing files on your device and optional drives you connect. This policy explains what data the app handles and what happens to it.</p>
 
 <h2>Summary</h2>
-<p>Sari does not collect, store on any developer server, share or sell your data. It has no user accounts, no advertising, no analytics and no crash reporting. Your files stay on your phone unless you choose to share them or connect a cloud or network drive.</p>
+<p>The developer does not receive, store, share or sell your data, and runs no server for Sari. The one case where your files leave your phone over the internet is when you connect a cloud or network drive yourself and send files to it; Google Play’s Data safety section calls this optional collection of “Files and docs”. Sari has no user accounts, no advertising, no analytics and no crash reporting. Your files stay on your phone unless you choose to share them or connect a cloud or network drive.</p>
 
 <h2>What Sari accesses on your device</h2>
 <ul>
@@ -37,8 +37,9 @@
 
 <h2>Optional network and cloud features</h2>
 <ul>
-  <li><strong>Cloud drives (Pro):</strong> if you sign in to Google Drive, OneDrive or Dropbox, Sari connects directly from your phone to that provider using OAuth (PKCE). No Linah server sits in between. Your files and account activity there are governed by that provider’s privacy policy.</li>
+  <li><strong>Cloud drives (Pro):</strong> if you sign in to Google Drive, OneDrive or Dropbox, Sari connects directly from your phone to that provider using OAuth (PKCE). No Linah server sits in between. Your files and account activity there are governed by that provider’s privacy policy. Cloud drives appear only in versions of Sari where they are turned on.</li>
   <li><strong>Network drives (Pro):</strong> if you add an SMB/NAS share, SFTP, FTP, WebDAV, Nextcloud, ownCloud, Yandex Disk or S3 drive, Sari connects directly to the server address you enter.</li>
+  <li><strong>What is sent to a drive:</strong> only the files you choose to copy, move or save there, their names and folders, and your sign-in details for that drive. This is optional, is used only to do what you asked, and is never sent to the developer. Whether the connection is encrypted depends on the drive: SFTP and HTTPS are encrypted, while plain FTP, plain HTTP and some SMB/NAS shares are not, so use those only on networks you trust. To delete files you sent, delete them on the drive, in Sari or with the drive’s own tools.</li>
   <li><strong>Local sharing:</strong> web sharing (protected by a PIN or QR token), the local FTP server and direct Sari-to-Sari transfers stay on your local Wi-Fi or local hotspot and automatically stop after 30 minutes of inactivity.</li>
 </ul>
 
@@ -49,7 +50,7 @@
 <p>When you share a file through Android’s share sheet or open it in another app, Android passes that file to the app you picked. What happens next is governed by that app’s privacy policy.</p>
 
 <h2>Children</h2>
-<p>Sari does not collect any information from anyone, including children.</p>
+<p>The developer does not receive any information from anyone, including children.</p>
 
 <h2>Disclaimer</h2>
 <p>Sari is provided &ldquo;as is&rdquo;, without warranty of any kind. You are responsible for keeping backups of important files and for saving your Vault recovery key outside your phone—Sari cannot recover a locked Vault if both the password and recovery key are lost. Optional root and Shizuku write actions modify system or app folders directly, bypass Sari’s bin and cannot be undone. To the extent permitted by law, the developer isn&rsquo;t liable for any loss of data or other damage arising from use of the app.</p>
@@ -70,7 +71,7 @@
 <p>ساري (اسم الحزمة <code dir="ltr">com.linah.sari</code>) مدير ملفات لأندرويد لتصفّح الملفات والبحث فيها وتنظيمها وتشفيرها ومشاركتها على جهازك وعلى محركات التخزين التي تختار ربطها. توضّح هذه السياسة البيانات التي يتعامل معها التطبيق وما يحدث لها.</p>
 
 <h2>الملخّص</h2>
-<p>لا يجمع ساري بياناتك ولا يخزّنها على أي خادم للمطوّر ولا يشاركها أو يبيعها. لا يتضمّن حسابات مستخدمين ولا إعلانات ولا تحليلات ولا تقارير أعطال. تبقى ملفاتك على هاتفك ما لم تختر مشاركتها أو ربط محرك سحابي أو شبكي.</p>
+<p>لا يتلقى المطوّر بياناتك ولا يخزّنها ولا يشاركها ولا يبيعها، ولا يشغّل أي خادم لتطبيق ساري. الحالة الوحيدة التي تغادر فيها ملفاتك هاتفك عبر الإنترنت هي عندما تربط بنفسك محركًا سحابيًا أو شبكيًا وترسل إليه ملفات، ويسمّي قسم «أمان البيانات» في Google Play ذلك جمعًا اختياريًا لـ«الملفات والمستندات». لا يتضمّن ساري حسابات مستخدمين ولا إعلانات ولا تحليلات ولا تقارير أعطال. تبقى ملفاتك على هاتفك ما لم تختر مشاركتها أو ربط محرك سحابي أو شبكي.</p>
 
 <h2>ما يصل إليه ساري على جهازك</h2>
 <ul>
@@ -90,8 +91,9 @@
 
 <h2>مزايا الشبكة والسحابة الاختيارية</h2>
 <ul>
-  <li><strong>المحركات السحابية (برو).</strong> عند تسجيل الدخول إلى Google Drive أو OneDrive أو Dropbox، يتصل ساري مباشرة من هاتفك بالخدمة عبر OAuth (PKCE) دون أي خادم وسيط من لينة. وتخضع ملفاتك وحسابك هناك لسياسة خصوصية مزوّد الخدمة.</li>
+  <li><strong>المحركات السحابية (برو).</strong> عند تسجيل الدخول إلى Google Drive أو OneDrive أو Dropbox، يتصل ساري مباشرة من هاتفك بالخدمة عبر OAuth (PKCE) دون أي خادم وسيط من لينة. وتخضع ملفاتك وحسابك هناك لسياسة خصوصية مزوّد الخدمة. لا تظهر المحركات السحابية إلا في إصدارات ساري المفعّلة فيها.</li>
   <li><strong>محركات الشبكة (برو).</strong> عند إضافة مجلد SMB/NAS أو SFTP أو FTP أو WebDAV أو Nextcloud أو ownCloud أو Yandex Disk أو S3، يتصل ساري مباشرة بعنوان الخادم الذي تدخله.</li>
+  <li><strong>ما يُرسل إلى المحرك.</strong> الملفات التي تختار نسخها أو نقلها أو حفظها هناك فقط، مع أسمائها ومجلداتها وبيانات دخولك إلى ذلك المحرك. هذا اختياري، ويُستخدم لتنفيذ ما طلبته فقط، ولا يُرسل إلى المطوّر أبدًا. ويعتمد تشفير الاتصال على المحرك: اتصالات SFTP وHTTPS مشفّرة، أما FTP وHTTP العاديان وبعض مجلدات SMB/NAS فغير مشفّرة، فاستخدمها على الشبكات التي تثق بها فقط. ولحذف ملفات أرسلتها، احذفها من المحرك عبر ساري أو بأدوات المحرك نفسه.</li>
   <li><strong>المشاركة المحلية.</strong> تبقى مشاركة صفحة الويب (المحمية برمز PIN أو رمز QR) وخادم FTP المحلي والنقل المباشر بين هواتف ساري داخل شبكتك المحلية أو نقطة الاتصال، وتتوقف المشاركة تلقائيًا بعد ٣٠ دقيقة دون استخدام.</li>
 </ul>
 
@@ -102,7 +104,7 @@
 <p>عند مشاركة ملف عبر قائمة المشاركة في أندرويد أو فتحه في تطبيق آخر، يمرّره أندرويد إلى التطبيق الذي اخترته، ويخضع ما يحدث له بعد ذلك لسياسة خصوصية ذلك التطبيق.</p>
 
 <h2>الأطفال</h2>
-<p>لا يجمع ساري أي معلومات من أي شخص، بمن في ذلك الأطفال.</p>
+<p>لا يتلقى المطوّر أي معلومات من أي شخص، بمن في ذلك الأطفال.</p>
 
 <h2>إخلاء المسؤولية</h2>
 <p>يُقدَّم ساري «كما هو» دون أي ضمان. تقع عليك مسؤولية الاحتفاظ بنسخ احتياطية لملفاتك المهمة وحفظ مفتاح استرداد الخزنة خارج هاتفك، إذ لا يستطيع ساري فتح خزنة مقفلة إذا فُقدت كلمة المرور ومفتاح الاسترداد معًا. كما أن التعديلات الاختيارية بصلاحيات الجذر أو Shizuku تعدّل مجلدات النظام أو التطبيقات مباشرة وتتجاوز سلة ساري ولا يمكن التراجع عنها. وفي حدود ما يسمح به القانون، لا يتحمّل المطوّر المسؤولية عن فقدان البيانات أو أي ضرر آخر ينشأ عن استخدام التطبيق.</p>
