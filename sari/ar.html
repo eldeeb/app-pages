@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ساري مدير ملفات سريع لأندرويد مبني على نواة بلغة Rust. تصفّح ملفاتك وابحث فيها ونظّفها وشاركها مع سلة محذوفات لمدة 30 يومًا وتحقق من كل نسخة، بلا إعلانات ولا تتبّع.">
+  <meta name="description" content="افتح ملفات هاتفك في أي متصفح بلا كابل. ساري مدير ملفات سريع لأندرويد مع مشاركة الويب والتحقق من كل نسخة وسلة محذوفات لمدة 30 يومًا، بلا إعلانات ولا تتبّع.">
   <meta name="theme-color" content="#082a31">
   <title>ساري — مدير ملفات سريع لأندرويد</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ساري">
   <meta property="og:title" content="ساري — مدير ملفات سريع لأندرويد">
-  <meta property="og:description" content="ساري مدير ملفات سريع لأندرويد مبني على نواة بلغة Rust. تصفّح ملفاتك وابحث فيها ونظّفها وشاركها مع سلة محذوفات لمدة 30 يومًا وتحقق من كل نسخة، بلا إعلانات ولا تتبّع.">
+  <meta property="og:description" content="افتح ملفات هاتفك في أي متصفح بلا كابل. ساري مدير ملفات سريع لأندرويد مع مشاركة الويب والتحقق من كل نسخة وسلة محذوفات لمدة 30 يومًا، بلا إعلانات ولا تتبّع.">
   <meta property="og:locale" content="ar_AR">
   <meta property="og:locale:alternate" content="en_US">
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=DM+Serif+Text&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap">
-  <link rel="stylesheet" href="../landing.css?v=2">
+  <link rel="stylesheet" href="../landing.css?v=3">
 </head>
 <body class="theme-sari">
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -27,6 +27,7 @@
         <a class="by" href="../ar.html"><img src="../linah/img/linah-mark-reverse.svg" width="128" height="128" alt="">من لينة</a>
       </div>
       <nav class="nav" aria-label="الأقسام">
+        <a href="#web-share">مشاركة الويب</a>
         <a href="#screenshots">لقطات الشاشة</a>
         <a href="#features">المزايا</a>
         <a href="#contact">تواصل معنا</a>
@@ -35,28 +36,44 @@
     </div>
     <div class="wrap hero">
       <div>
-        <h1>ملفاتك بسرعة. <span>دون أن تفقد شيئًا.</span></h1>
-        <p>ساري مدير ملفات سريع لأندرويد مبني على نواة بلغة Rust. افتح المجلدات الضخمة في لمحة، وتحقق من كل نسخة، وتراجع عن التعديلات من سلة تحفظ المحذوفات ٣٠ يومًا.</p>
+        <h1>ملفات هاتفك <span>في أي متصفح.</span></h1>
+        <p>اعرض رمز QR وافتح ملفاتك على أي كمبيوتر بلا كابل. وساري أيضًا مدير ملفات سريع لأندرويد يتحقق من كل نسخة ويحفظ المحذوفات في السلة ٣٠ يومًا.</p>
         <div class="actions">
-          <a class="button" href="#screenshots">استكشف التطبيق</a>
+          <a class="button" href="#web-share">كيف تعمل مشاركة الويب</a>
           <a class="button secondary" href="https://play.google.com/store/apps/details?id=com.linah.sari&amp;hl=ar">للمختبرين فقط على Google Play</a>
         </div>
         <p class="availability">تطبيق لأندرويد · قيد الاختبار</p>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <div class="phone back"><img src="assets/ar-2.webp" width="648" height="1440" alt=""></div>
-        <div class="phone front"><img src="assets/ar-1.webp" width="648" height="1440" alt="" fetchpriority="high"></div>
+        <div class="phone back"><img src="assets/ar-1.webp" width="648" height="1440" alt=""></div>
+        <div class="phone front"><img src="assets/ar-web.webp" width="648" height="1440" alt="" fetchpriority="high"></div>
       </div>
     </div>
   </header>
   <main id="main">
-    <div class="factbar"><div class="wrap facts"><span>سرعة نواة Rust</span><span>سلة ٣٠ يومًا وتراجع</span><span>بلا إعلانات أو أدوات تتبّع</span></div></div>
+    <div class="factbar"><div class="wrap facts"><span>ملفاتك في أي متصفح</span><span>سرعة نواة Rust</span><span>سلة ٣٠ يومًا وتراجع</span><span>بلا إعلانات أو أدوات تتبّع</span></div></div>
+    <section class="webshare" id="web-share">
+      <div class="wrap">
+        <h2>مشاركة الويب: هاتفك في أي متصفح</h2>
+        <p class="intro">افتح ملفات هاتفك على كمبيوتر أو جهاز لوحي أو هاتف آخر. بلا كابل ولا حساب، ولا شيء تثبّته على الجهاز الآخر.</p>
+        <div class="webshare-visual">
+          <a class="browser" href="assets/ar-browser.webp"><span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/ar-browser.webp" width="1440" height="968" loading="lazy" alt="الصفحة المشاركة في متصفح الكمبيوتر، وتعرض مجلد الكاميرا في الهاتف مع زر تنزيل الكل"></a>
+          <a class="phone" href="assets/ar-web.webp"><img src="assets/ar-web.webp" width="648" height="1440" loading="lazy" alt="شاشة مشاركة الويب في ساري وفيها رمز QR والرابط والرقم السري"></a>
+        </div>
+        <ol class="steps">
+          <li><h3>اعرض رمز QR</h3><p>اضغط عليه في الشاشة الرئيسية لمشاركة الهاتف كله، أو اختر مجلدًا أو بعض الملفات أولًا.</p></li>
+          <li><h3>امسحه أو اكتب الرقم السري</h3><p>امسح الرمز بهاتف أو جهاز لوحي. وعلى الكمبيوتر افتح الرابط واكتب الرقم السري المكوّن من ٦ أرقام.</p></li>
+          <li><h3>تصفّح ونزّل</h3><p>شاهد الصور مصغّرة، وابحث داخل المجلد، واحفظ ملفات مفردة أو مجلدًا كاملًا في ملف zip واحد.</p></li>
+        </ol>
+        <p class="webshare-note">مشاركة الويب مجانية. تعمل عبر شبكة الواي فاي لديك باتصال مشفّر، فلا يمر شيء عبر الإنترنت، وتتوقف تلقائيًا بعد ٣٠ دقيقة دون استخدام. أما إرسال الملفات من المتصفح إلى الهاتف فمن مزايا برو. في المرة الأولى يحذّر المتصفح من شهادة ساري الخاصة، ويوضح لك التطبيق ما تضغط عليه.</p>
+      </div>
+    </section>
     <section class="wrap section" id="screenshots">
       <h2>تعرّف على ساري عن قرب</h2>
       <p class="intro">تصفّح ملفاتك وابحث فيها ونظّف المساحة وشاركها دون تعقيد. اختر أي لقطة لعرضها بالحجم الكامل.</p>
       <div class="gallery">
         <figure class="scene">
-          <figcaption><h3>كل شيء في لمحة</h3><p>ابحث من أعلى الرئيسية، وافتح أحدث ملفاتك، واطّلع على المساحة المتاحة، وانتقل إلى التنزيلات أو الصور أو المستندات أو الرسائل الصوتية.</p></figcaption>
+          <figcaption><h3>كل شيء في لمحة</h3><p>ابدأ مشاركة الويب بلمسة، وابحث من أعلى الرئيسية، وافتح أحدث ملفاتك، واطّلع على المساحة المتاحة، وانتقل إلى التنزيلات أو الصور أو المستندات أو الرسائل الصوتية.</p></figcaption>
           <a href="assets/ar-1.webp"><span class="phone"><img src="assets/ar-1.webp" width="648" height="1440" loading="lazy" alt="لقطة بالحجم الكامل: كل شيء في لمحة"></span></a>
         </figure>
         <figure class="scene">
@@ -72,7 +89,7 @@
           <a href="assets/ar-4.webp"><span class="phone"><img src="assets/ar-4.webp" width="648" height="1440" loading="lazy" alt="لقطة بالحجم الكامل: اعرف ما يمكنك إخلاؤه"></span></a>
         </figure>
         <figure class="scene">
-          <figcaption><h3>مشاركة دون السحابة</h3><p>اختر «إرسال» أو «استقبال» لنقل الملفات بين هاتفين عليهما ساري عبر الواي فاي أو نقطة اتصال محلية. ولأي هاتف أو كمبيوتر آخر، افتح صفحة ويب برمز QR أو شغّل خادم FTP (برو).</p></figcaption>
+          <figcaption><h3>مشاركة دون السحابة</h3><p>اختر «إلى كمبيوتر» لفتح ملفاتك في المتصفح. وانقل الملفات بين هاتفين عليهما ساري عبر الواي فاي أو نقطة اتصال محلية، أو شغّل خادم FTP (برو).</p></figcaption>
           <a href="assets/ar-5.webp"><span class="phone"><img src="assets/ar-5.webp" width="648" height="1440" loading="lazy" alt="لقطة بالحجم الكامل: مشاركة دون السحابة"></span></a>
         </figure>
         <figure class="scene">
@@ -84,7 +101,7 @@
     <section class="section details" id="features">
       <div class="wrap">
         <h2>أدوات متقدمة عند حاجتك إليها</h2>
-        <p class="intro">يبقى التصفح والنسخ والبحث والمشاركة برمز QR ومحلل التخزين والسلة مجانية. ويضيف برو أدوات للمهام الأكبر.</p>
+        <p class="intro">يبقى التصفح والنسخ والبحث ومشاركة الويب ومحلل التخزين والسلة مجانية. ويضيف برو أدوات للمهام الأكبر.</p>
         <div class="detailgrid">
           <article><h3>خزنة مشفّرة بـ AES-256</h3><p>احفظ ملفاتك الخاصة مشفّرة على هاتفك بكلمة مرور ومفتاح استرداد وبصمة. تُقفل تلقائيًا عند مغادرة ساري (برو).</p></article>
           <article><h3>أرشيفات محمية وخادم FTP</h3><p>أنشئ أرشيفات 7z وtar.zst بكلمة مرور، وافتح ملفات هاتفك لحاسوب على شبكة الواي فاي نفسها عبر خادم FTP (برو).</p></article>

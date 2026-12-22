@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sari is a fast Android file manager built on a Rust core. Browse, search, clean up and share your files with a 30-day bin, verified copies and no ads or trackers.">
+  <meta name="description" content="Open your phone’s files in any browser, with no cable. Sari is a fast Android file manager with Web Share, verified copies, a 30-day bin and no ads or trackers.">
   <meta name="theme-color" content="#082a31">
   <title>Sari — Fast file manager for Android</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sari">
   <meta property="og:title" content="Sari — Fast file manager for Android">
-  <meta property="og:description" content="Sari is a fast Android file manager built on a Rust core. Browse, search, clean up and share your files with a 30-day bin, verified copies and no ads or trackers.">
+  <meta property="og:description" content="Open your phone’s files in any browser, with no cable. Sari is a fast Android file manager with Web Share, verified copies, a 30-day bin and no ads or trackers.">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
   <link rel="alternate" hreflang="ar" href="ar.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=DM+Serif+Text&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap">
-  <link rel="stylesheet" href="../landing.css?v=2">
+  <link rel="stylesheet" href="../landing.css?v=3">
 </head>
 <body class="theme-sari">
   <a class="skip" href="#main">Skip to content</a>
@@ -27,6 +27,7 @@
         <a class="by" href="../index.html"><img src="../linah/img/linah-mark-reverse.svg" width="128" height="128" alt="">by Linah</a>
       </div>
       <nav class="nav" aria-label="Sections">
+        <a href="#web-share">Web Share</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
         <a href="#contact">Contact</a>
@@ -35,28 +36,44 @@
     </div>
     <div class="wrap hero">
       <div>
-        <h1>Fast files. <span>Nothing lost.</span></h1>
-        <p>Sari is a fast Android file manager built on a Rust core. Open huge folders in a blink, verify every copy, and undo changes from a 30-day bin.</p>
+        <h1>Your phone’s files, <span>in any browser.</span></h1>
+        <p>Show a QR code and open your files on any computer, with no cable. Sari is also a fast Android file manager that verifies every copy and keeps a 30-day bin.</p>
         <div class="actions">
-          <a class="button" href="#screenshots">See it in action</a>
+          <a class="button" href="#web-share">See how Web Share works</a>
           <a class="button secondary" href="https://play.google.com/store/apps/details?id=com.linah.sari">Google Play (testers only)</a>
         </div>
         <p class="availability">Android app · In testing</p>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <div class="phone back"><img src="assets/en-2.webp" width="648" height="1440" alt=""></div>
-        <div class="phone front"><img src="assets/en-1.webp" width="648" height="1440" alt="" fetchpriority="high"></div>
+        <div class="phone back"><img src="assets/en-1.webp" width="648" height="1440" alt=""></div>
+        <div class="phone front"><img src="assets/en-web.webp" width="648" height="1440" alt="" fetchpriority="high"></div>
       </div>
     </div>
   </header>
   <main id="main">
-    <div class="factbar"><div class="wrap facts"><span>Rust-powered speed</span><span>30-day bin &amp; undo</span><span>No ads or trackers</span></div></div>
+    <div class="factbar"><div class="wrap facts"><span>Files in any browser</span><span>Rust-powered speed</span><span>30-day bin &amp; undo</span><span>No ads or trackers</span></div></div>
+    <section class="webshare" id="web-share">
+      <div class="wrap">
+        <h2>Web Share: your phone, in any browser</h2>
+        <p class="intro">Open your phone’s files on a computer, tablet or another phone. No cable, no account, and nothing to install on the other side.</p>
+        <div class="webshare-visual">
+          <a class="browser" href="assets/en-browser.webp"><span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/en-browser.webp" width="1440" height="968" loading="lazy" alt="The shared page in a computer’s browser, showing the phone’s Camera folder with a Download all button"></a>
+          <a class="phone" href="assets/en-web.webp"><img src="assets/en-web.webp" width="648" height="1440" loading="lazy" alt="Sari’s Web Share screen with the QR code, the link and the PIN"></a>
+        </div>
+        <ol class="steps">
+          <li><h3>Show the QR code</h3><p>Tap it on Sari’s Home screen to share the whole phone, or choose a folder or a few files first.</p></li>
+          <li><h3>Scan it, or type the PIN</h3><p>Scan with a phone or tablet. On a computer, open the link and type the 6-digit PIN.</p></li>
+          <li><h3>Browse and download</h3><p>See photo thumbnails, search a folder, and save single files or a whole folder as one zip.</p></li>
+        </ol>
+        <p class="webshare-note">Web Share is free. It works over your own Wi-Fi with an encrypted connection, so nothing goes through the internet, and it stops by itself after 30 minutes with no use. Sending files from the browser to the phone is part of Pro. The first time, the browser warns about Sari’s own certificate; the app shows what to tap.</p>
+      </div>
+    </section>
     <section class="wrap section" id="screenshots">
       <h2>See Sari in action</h2>
       <p class="intro">Browse, search, clean up and share your files without clutter. Select any screenshot to see it full size.</p>
       <div class="gallery">
         <figure class="scene">
-          <figcaption><h3>Everything at a glance</h3><p>Search from the top of Home, reopen your newest files, check free storage, and jump to downloads, photos, documents or voice notes.</p></figcaption>
+          <figcaption><h3>Everything at a glance</h3><p>Start Web Share in one tap, search from the top of Home, reopen your newest files, check free storage, and jump to downloads, photos, documents or voice notes.</p></figcaption>
           <a href="assets/en-1.webp"><span class="phone"><img src="assets/en-1.webp" width="648" height="1440" loading="lazy" alt="Full-size screenshot: Everything at a glance"></span></a>
         </figure>
         <figure class="scene">
@@ -72,7 +89,7 @@
           <a href="assets/en-4.webp"><span class="phone"><img src="assets/en-4.webp" width="648" height="1440" loading="lazy" alt="Full-size screenshot: See what you can clear"></span></a>
         </figure>
         <figure class="scene">
-          <figcaption><h3>Share without the cloud</h3><p>Choose Send or Receive to pass files between two phones with Sari, over Wi-Fi or a local hotspot. For any other phone or computer, open a web page with a QR code, or start an FTP server (Pro).</p></figcaption>
+          <figcaption><h3>Share without the cloud</h3><p>Pick To a computer to open your files in a browser. Pass files between two phones with Sari over Wi-Fi or a local hotspot, or start an FTP server (Pro).</p></figcaption>
           <a href="assets/en-5.webp"><span class="phone"><img src="assets/en-5.webp" width="648" height="1440" loading="lazy" alt="Full-size screenshot: Share without the cloud"></span></a>
         </figure>
         <figure class="scene">
@@ -84,7 +101,7 @@
     <section class="section details" id="features">
       <div class="wrap">
         <h2>Power tools when you need them</h2>
-        <p class="intro">Everyday browsing, copying, search, QR sharing, storage analysis and the bin stay free. Pro adds tools for heavier workflows.</p>
+        <p class="intro">Everyday browsing, copying, search, Web Share, storage analysis and the bin stay free. Pro adds tools for heavier workflows.</p>
         <div class="detailgrid">
           <article><h3>AES-256 encrypted vault</h3><p>Lock private files on your phone with a password, recovery key and fingerprint. Auto-locks when you leave Sari (Pro).</p></article>
           <article><h3>Protected archives &amp; FTP server</h3><p>Make 7z and tar.zst archives with a password, and open your phone to a computer on your Wi-Fi with an FTP server (Pro).</p></article>
