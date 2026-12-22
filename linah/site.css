@@ -127,6 +127,7 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .theme-salis{--night:#151f38;--accent:#a6e3ff}
 .theme-sirb{--night:#2a2414;--accent:#f5c86b}
 .theme-sari{--night:#082a31;--accent:#f4c668}
+.theme-hudu{--night:#0b313a;--accent:#5ed394}
 
 /* Values */
 .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-top:2.2rem}
