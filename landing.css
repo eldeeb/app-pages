@@ -80,7 +80,17 @@ img{display:block;max-width:100%;height:auto}
 footer{border-top:1px solid var(--line);padding-block:1.35rem}
 .footlinks{justify-content:space-between;flex-wrap:wrap}
 .family{flex-wrap:wrap;gap:.4rem 1.2rem;color:var(--muted);font-size:.95rem;padding-block:0 1.35rem}
+.brandrow{display:flex;align-items:center;gap:.85rem}
+.by{display:inline-flex;align-items:center;gap:.4rem;padding:.3rem 0 .3rem;padding-inline-start:.85rem;border-inline-start:1px solid #ffffff40;color:var(--hero-text);font-size:.95rem;text-decoration:none;white-space:nowrap}
+.by img{width:1.25rem;height:1.25rem}
+.by:hover{color:#fff;text-decoration:underline}
+.maker{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.5rem;margin-block-start:1.35rem;padding-block:1.35rem 1rem;border-top:1px solid var(--line)}
+.maker-logo img{width:9.5rem}
+.maker p{margin:0;color:var(--muted)}
+.maker-all{margin-inline-start:auto;font-weight:600;text-underline-offset:.2em}
+.family h2{flex-basis:100%;font-family:inherit;font-size:.95rem;font-weight:700;letter-spacing:0;line-height:1.4;color:var(--ink)}
 @media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:1rem;padding-block:3.5rem}.hero-visual .phone{width:48%}.hero-visual .front{inset-inline-start:5%}.hero-visual .back{inset-inline-end:3%}}
 @media(min-width:601px) and (max-width:850px){:is(.theme-wafi,.theme-nidaa,.theme-sanad,.theme-salis,.theme-sirb,.theme-qeyas,.theme-sari,.theme-hudu) .hero-visual .back{inset-inline-end:6%}}
 @media(max-width:600px){.wrap{width:calc(100% - 2rem)}.topbar{min-height:4.3rem}.nav{gap:.8rem}.nav a:not(.lang):not([href="#contact"]){display:none}.hero{grid-template-columns:1fr;padding-block:2.7rem 2rem}.hero h1{font-size:clamp(3rem,13vw,4.4rem)}.hero-visual{min-height:25rem}.hero-visual .phone{width:42%;max-width:10.4rem}.hero-visual .front{inset-inline-start:12%}.hero-visual .back{inset-inline-end:9%}.facts{gap:.3rem 1rem}.gallery,.detailgrid{grid-template-columns:1fr}.scene figcaption{min-height:0}.dark-grid,.contact{grid-template-columns:1fr;gap:1rem}.contact{padding-block:3rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:600px){.brandrow{flex-direction:column;align-items:flex-start;gap:0;padding-block:.5rem}.brand{line-height:1.2}.by{border:0;padding-block:.15rem;padding-inline-start:2.9rem;font-size:.85rem}.by img{width:1rem;height:1rem}.maker-all{margin-inline-start:0;flex-basis:100%}}

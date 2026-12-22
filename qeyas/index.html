@@ -16,13 +16,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=DM+Serif+Text&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap">
-  <link rel="stylesheet" href="../landing.css">
+  <link rel="stylesheet" href="../landing.css?v=2">
 </head>
 <body class="theme-qeyas">
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
     <div class="wrap topbar">
-      <a class="brand" href="./index.html"><img src="assets/qeyas-icon.png" width="128" height="128" alt="">Qeyas</a>
+      <div class="brandrow">
+        <a class="brand" href="./index.html"><img src="assets/qeyas-icon.png" width="128" height="128" alt="">Qeyas</a>
+        <a class="by" href="../index.html"><img src="../linah/img/linah-mark-reverse.svg" width="128" height="128" alt="">by Linah</a>
+      </div>
       <nav class="nav" aria-label="Sections">
         <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
@@ -124,8 +127,13 @@
       <a href="privacy-policy.html">Privacy policy</a>
       <a href="ar.html" lang="ar" hreflang="ar">العربية</a>
     </div>
-    <nav class="wrap family" aria-label="More apps">
-      <a href="../index.html">Linah</a>
+    <div class="wrap maker">
+      <a class="maker-logo" href="../index.html"><img src="../linah/img/linah-horizontal-bilingual-color.svg" width="491" height="128" alt="Linah home"></a>
+      <p>Careful apps for everyday life.</p>
+      <a class="maker-all" href="../index.html#apps">All Linah apps</a>
+    </div>
+    <nav class="wrap family" aria-labelledby="more-h">
+      <h2 id="more-h">More from Linah</h2>
       <a href="../nidaa/index.html">Nidaa</a>
       <a href="../sanad/index.html">Sanad</a>
       <a href="../wafi/index.html">Wafi</a>

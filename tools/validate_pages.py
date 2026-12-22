@@ -80,7 +80,9 @@ def main():
                 home_links.add(f"{app}/")
             if home_links.isdisjoint(pages[home].links):
                 errors.append(f"{filename}: missing link to {app}")
-            expected = [f"../{filename}"] + [f"../{a}/{filename}" for a in PUBLIC if a != app]
+            if pages[path].links.count(f"../{filename}") < 2:
+                errors.append(f"{app}/{filename}: expected Linah links in the header and footer")
+            expected = [f"../{a}/{filename}" for a in PUBLIC if a != app]
             if pages[path].family != expected:
                 errors.append(f"{app}/{filename}: expected footer links {expected}")
 
