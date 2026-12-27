@@ -39,6 +39,7 @@ img{display:block;max-width:100%;height:auto}
 .hero h1{font-size:clamp(3.4rem,7vw,6.4rem)}
 .hero h1 span{color:var(--accent);display:block}
 .hero p{color:var(--hero-text);max-width:43ch;font-size:1.12rem;margin-block:1.5rem}
+.hero .origin{font-size:1rem;margin-block:1.4rem 0;padding-inline-start:.9rem;border-inline-start:3px solid var(--accent)}
 .hero .availability{font-size:.9rem;margin-block:.75rem 0}
 .actions{flex-wrap:wrap}
 .button{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:var(--night);font-weight:700;border-radius:50rem;text-decoration:none;padding:.78rem 1.3rem}
