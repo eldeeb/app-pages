@@ -64,6 +64,7 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .slim h1{font-size:clamp(2.4rem,5vw,3.9rem)}
 .slim p{margin:1rem 0 0}
 .slim .badge-tile{width:11rem}
+.mast:has(.wall)::after{opacity:.3}
 .withwall{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
 .withwall h1{font-size:clamp(2.4rem,4.4vw,3.4rem)}
 .wall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.4rem .6rem}
