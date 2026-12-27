@@ -23,40 +23,50 @@
   <link rel="apple-touch-icon" href="linah/img/apple-touch-icon.png">
   <link rel="manifest" href="linah/img/site.webmanifest">
   <link rel="preload" href="linah/fonts/tajawal-extrabold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="linah/site.css?v=8">
+  <link rel="stylesheet" href="linah/site.css?v=9">
+  <script>if (location.hash === '#about' || location.hash === '#contact') location.replace('about/ar.html' + (location.hash === '#contact' ? '#contact' : ''));</script>
 </head>
 <body>
-  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <a class="skip" href="#apps">انتقل إلى المحتوى</a>
   <header class="mast dark">
     <div class="wrap topbar">
       <a class="logo" href="ar.html"><img src="linah/img/linah-horizontal-bilingual-reverse.svg" width="491" height="128" alt="لينة، Linah"></a>
       <nav class="nav" aria-label="الأقسام">
         <a href="#apps">التطبيقات</a>
-        <a href="#about">عن لينة</a>
-        <a class="keep" href="#contact">تواصل</a>
+        <a href="about/ar.html">عن لينة</a>
+        <a class="keep" href="about/ar.html#contact">تواصل</a>
         <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
       </nav>
     </div>
-    <div class="wrap hero">
+    <div class="wrap hero slim withwall">
       <div>
         <h1>تطبيقات متقنة <span>لحياتك اليومية.</span></h1>
         <p>تصنع لينة تطبيقات أندرويد يؤدي كل منها مهمة واحدة بإتقان، بلا حساب ولا إعلانات ولا أدوات تتبّع.</p>
-        <div class="actions">
-          <a class="button" href="#apps">تعرّف على تطبيقاتنا</a>
-          <a class="button ghost" href="#contact">تواصل معنا</a>
-        </div>
       </div>
-      <div class="badge-tile" aria-hidden="true"><img src="linah/img/linah-mark-reverse.svg" width="128" height="128" alt=""></div>
+      <section id="apps" aria-labelledby="apps-h">
+        <h2 class="sr" id="apps-h">تطبيقاتنا</h2>
+        <ul class="wall">
+          <li><a href="nidaa/ar.html"><img src="nidaa/assets/nidaa-icon.png" width="128" height="128" alt=""><span>نداء</span></a></li>
+          <li><a href="salis/ar.html"><img src="salis/assets/salis-icon.png" width="128" height="128" alt=""><span>سلس</span></a></li>
+          <li><a href="wafi/ar.html"><img src="wafi/assets/wafi-icon.png" width="128" height="128" alt=""><span>وافي</span></a></li>
+          <li><a class="testing" href="sanad/ar.html"><img src="sanad/assets/sanad-icon.png" width="128" height="128" alt=""><span>سند<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="sirb/ar.html"><img src="sirb/assets/sirb-icon.png" width="128" height="128" alt=""><span>سرب<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="qeyas/ar.html"><img src="qeyas/assets/qeyas-icon.png" width="128" height="128" alt=""><span>قياس<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="sari/ar.html"><img src="sari/assets/sari-icon.png" width="128" height="128" alt=""><span>ساري<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="hudu/ar.html"><img src="hudu/assets/hudu-icon.png" width="128" height="128" alt=""><span>هدوء<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="jabr/ar.html"><img src="jabr/assets/jabr-icon.png" width="128" height="128" alt=""><span>جبر<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="wasm/ar.html"><img src="wasm/assets/wasm-icon.png" width="128" height="128" alt=""><span>وسم QR<span class="sr"> (قيد الاختبار)</span></span></a></li>
+          <li><a class="testing" href="rawi/ar.html"><img src="rawi/assets/rawi-icon.png" width="128" height="128" alt=""><span>راوي<span class="sr"> (قيد الاختبار)</span></span></a></li>
+        </ul>
+        <p class="key" aria-hidden="true">قيد الاختبار</p>
+      </section>
     </div>
   </header>
   <div class="band"><ul class="wrap"><li>تطبيقات أندرويد</li><li>بدون حساب</li><li>بلا إعلانات أو أدوات تتبّع</li><li>٣ تطبيقات متاحة و٨ قيد الاختبار</li></ul></div>
   <main id="main">
-    <section class="wrap section" id="apps" aria-labelledby="apps-h">
-      <h2 id="apps-h">تطبيقاتنا</h2>
-      <p class="intro">لكل تطبيق صفحته الخاصة بلقطات الشاشة والمزايا وسياسة الخصوصية.</p>
-      <h3 class="group-title">متاح الآن</h3>
-      <div class="grid">
-        <article class="app theme-nidaa">
+    <section class="wrap section" aria-labelledby="featured-h">
+      <h2 id="featured-h">تطبيق مختار</h2>
+      <article class="app featured theme-nidaa">
           <div class="shot" aria-hidden="true"><span class="phone"><img src="nidaa/assets/ar-1.webp" width="648" height="1440" alt="" loading="lazy"></span><span class="phone second"><img src="nidaa/assets/ar-3.webp" width="648" height="1440" alt="" loading="lazy"></span></div>
           <div class="body">
             <div class="title"><span class="icon"><img src="nidaa/assets/nidaa-icon.png" width="128" height="128" alt=""></span><h3><a href="nidaa/ar.html">نداء</a></h3><span class="status live">متاح</span></div>
@@ -64,110 +74,11 @@
             <p>يحسب نداء مواقيت الصلاة، ويرفع الأذان، ويدلّك على اتجاه القبلة، كل ذلك على هاتفك ودون اتصال بالإنترنت.</p><ul class="facts"><li>يعمل دون إنترنت</li><li>بدون حساب</li><li>بلا إعلانات أو أدوات تتبّع</li></ul>
             <div class="card-actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.linah.nidaa&amp;hl=ar">احصل عليه من Google Play</a><span class="more" aria-hidden="true">زيارة صفحة نداء <span>←</span></span></div>
           </div>
-        </article><article class="app theme-salis">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="salis/assets/ar-1.webp?v=10517" width="648" height="1296" alt="" loading="lazy"></span><span class="phone second"><img src="salis/assets/ar-2.webp?v=10517" width="648" height="1296" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="salis/assets/salis-icon.png" width="128" height="128" alt=""></span><h3><a href="salis/ar.html">سلس</a></h3><span class="status live">متاح</span></div>
-            <p class="tagline">احتفظ بذكرياتك. وفّر المساحة.</p>
-            <p>يعيد ترميز صورك ومقاطع الفيديو إلى ملفات أصغر على هاتفك، ويحتفظ بتواريخها وأماكنها ومفضّلاتها.</p>
-            <div class="card-actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.linah.bytediet&amp;hl=ar">احصل عليه من Google Play</a><span class="more" aria-hidden="true">زيارة صفحة سلس <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-wafi">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="wafi/assets/ar-1.webp?v=10404" width="648" height="1296" alt="" loading="lazy"></span><span class="phone second"><img src="wafi/assets/ar-2.webp?v=10404" width="648" height="1296" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="wafi/assets/wafi-icon.png" width="128" height="128" alt=""></span><h3><a href="wafi/ar.html">وافي</a></h3><span class="status live">متاح</span></div>
-            <p class="tagline">أخبار هادئة. من مصادرك.</p>
-            <p>قارئ أخبار يجمع أخبار المصادر التي تختارها في قائمة واحدة، ويضمّ التغطيات التي تتناول الحدث نفسه.</p>
-            <div class="card-actions"><a class="store" href="https://play.google.com/store/apps/details?id=app.wafi&amp;hl=ar">احصل عليه من Google Play</a><span class="more" aria-hidden="true">زيارة صفحة وافي <span>←</span></span></div>
-          </div>
         </article>
-      </div>
-      <h3 class="group-title">قيد الاختبار</h3>
-      <p class="intro group-intro">نختبر هذه التطبيقات الآن، ولم تُطرح للعامة بعد.</p>
-      <div class="grid">
-        <article class="app theme-sanad">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="sanad/assets/ar-1.webp" width="648" height="1440" alt="" loading="lazy"></span><span class="phone second"><img src="sanad/assets/ar-2.webp" width="648" height="1440" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="sanad/assets/sanad-icon.png" width="128" height="128" alt=""></span><h3><a href="sanad/ar.html">سند</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">من الورق إلى نصّ تبحث فيه.</p>
-            <p>يحوّل مستنداتك الورقية إلى ملفات PDF وصور واضحة، ويقرأ نصوصها بما فيها العربية، وينظّمها على هاتفك.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة سند <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-sirb">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="sirb/assets/ar-1.webp" width="648" height="1440" alt="" loading="lazy"></span><span class="phone second"><img src="sirb/assets/ar-2.webp" width="648" height="1440" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="sirb/assets/sirb-icon.png" width="128" height="128" alt=""></span><h3><a href="sirb/ar.html">سرب</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">اعرف ما تراه وتسمعه.</p>
-            <p>يتعرّف على الطيور والحشرات من صورة أو من تسجيل لصوتها، على هاتفك مباشرة ودون اتصال بالإنترنت.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة سرب <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-qeyas">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="qeyas/assets/ar-1.webp" width="648" height="1152" alt="" loading="lazy"></span><span class="phone second"><img src="qeyas/assets/ar-2.webp" width="648" height="1152" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="qeyas/assets/qeyas-icon.png" width="128" height="128" alt=""></span><h3><a href="qeyas/ar.html">قياس</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">أدوات قياس في جيبك.</p>
-            <p>تحقّق من الميل وقِس القطع الصغيرة واحسب كميات المواد بثماني أدوات تعمل دون إنترنت.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة قياس <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-sari">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="sari/assets/ar-1.webp" width="648" height="1440" alt="" loading="lazy"></span><span class="phone second"><img src="sari/assets/ar-2.webp" width="648" height="1440" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="sari/assets/sari-icon.png" width="128" height="128" alt=""></span><h3><a href="sari/ar.html">ساري</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">ملفات هاتفك في أي متصفح.</p>
-            <p>افتح ملفاتك على أي كمبيوتر برمز QR وبلا كابل. مدير ملفات سريع لأندرويد مع تحقق من كل نسخة وسلة محذوفات ٣٠ يومًا.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة ساري <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-hudu">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="hudu/assets/ar-1.webp" width="648" height="1152" alt="" loading="lazy"></span><span class="phone second"><img src="hudu/assets/ar-2.webp" width="648" height="1152" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="hudu/assets/hudu-icon.png" width="128" height="128" alt=""></span><h3><a href="hudu/ar.html">هدوء</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">ضجيج أقل. دون أن يفوتك شيء.</p>
-            <p>يحتجز الإشعارات المزعجة ويقدّمها لك في ملخص قصير، وتصلك المكالمات ورسائل من تختارهم والتنبيهات العاجلة فورًا.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة هدوء <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-jabr">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="jabr/assets/ar-1.webp" width="648" height="1404" alt="" loading="lazy"></span><span class="phone second"><img src="jabr/assets/ar-2.webp" width="648" height="1404" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="jabr/assets/jabr-icon.png" width="128" height="128" alt=""></span><h3><a href="jabr/ar.html">جبر</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">الرياضيات كما تكتبها.</p>
-            <p>آلة حاسبة علمية تكتب كما في الكتاب، بنتائج دقيقة ورسوم ومعادلات وإحصاء ومصفوفات. كل المزايا مجانية.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة جبر <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-wasm">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="wasm/assets/ar-1.webp" width="648" height="1440" alt="" loading="lazy"></span><span class="phone second"><img src="wasm/assets/ar-2.webp" width="648" height="1440" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="wasm/assets/wasm-icon.png" width="128" height="128" alt=""></span><h3><a href="wasm/ar.html">وسم QR</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">افحص قبل أن تفتح.</p>
-            <p>قارئ وصانع رموز QR يُريك إلى أين يقود الرمز فعلًا، ولماذا قد يكون فخًا، قبل أن يُفتح أي شيء. كل المزايا مجانية.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة وسم QR <span>←</span></span></div>
-          </div>
-        </article><article class="app theme-rawi">
-          <div class="shot" aria-hidden="true"><span class="phone"><img src="rawi/assets/ar-1.webp" width="648" height="1404" alt="" loading="lazy"></span><span class="phone second"><img src="rawi/assets/ar-4.webp" width="648" height="1404" alt="" loading="lazy"></span></div>
-          <div class="body">
-            <div class="title"><span class="icon"><img src="rawi/assets/rawi-icon.png" width="128" height="128" alt=""></span><h3><a href="rawi/ar.html">راوي</a></h3><span class="status test">قيد الاختبار</span></div>
-            <p class="tagline">مرّر إصبعك. راوي يجد الكلمة.</p>
-            <p>لوحة مفاتيح للكتابة بالسحب بالعربية والإنجليزية حتى لو لم يكن السحب دقيقًا، مع كلمات مصرية اختيارية واقتراحات للتشكيل. دون إنترنت أبدًا.</p>
-            <div class="card-actions"><span class="more" aria-hidden="true">زيارة صفحة راوي <span>←</span></span></div>
-          </div>
-        </article>
-      </div>
     </section>
     <section class="wrap section values-section" aria-labelledby="values-h">
       <h2 id="values-h">كيف نصنع تطبيقاتنا</h2>
-      <p class="intro">الوعود نفسها في كل تطبيق من لينة.</p>
       <div class="values"><div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/></svg><h3>بدون حساب</h3><p>افتح التطبيق واستخدمه، فلا شيء تحتاج إلى التسجيل فيه.</p></div><div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>بلا إعلانات أو تتبّع</h3><p>وقتك وبياناتك ملكك، لا ملك المعلنين.</p></div><div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-2-2.6-5-3.4-8-2.6 1.4 2.8 4.6 4 8 2.6z"/><path d="M12 13c2-2.6 5-3.4 8-2.6-1.4 2.8-4.6 4-8 2.6z"/><path d="M12 8.5c2-1.6 2-3.9 0-5.5-2 1.6-2 3.9 0 5.5z"/></svg><h3>مهمة واحدة بإتقان</h3><p>يؤدي كل تطبيق مهمة واحدة، ونواصل تحسينه.</p></div></div>
-    </section>
-    <section class="dark section about" id="about" aria-labelledby="about-h">
-      <div class="wrap name">
-        <figure lang="ar" dir="rtl"><blockquote>مَا قَطَعْتُم مِّن لِّينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَةً عَلَىٰ أُصُولِهَا فَبِإِذْنِ اللَّهِ</blockquote><figcaption><cite lang="ar" dir="rtl">سورة الحشر، الآية ٥</cite></figcaption></figure>
-        <div><h2 id="about-h">لماذا «لينة»؟</h2><p>اللينة في سورة الحشر (٥٩:٥) هي النخلة، وفي الحروف نفسها <span class="word">اللين</span>.</p><p>شجرة راسخة، وأنواع كثيرة من أصل واحد، ولمسة لطيفة. شعارنا سعفة نخل لا تتوقف عن النمو، وفي أعلاها ورقة جديدة لما سنطلقه بعد ذلك.</p></div>
-      </div>
-    </section>
-    <section class="wrap section" id="contact" aria-labelledby="contact-h">
-      <div class="contact">
-        <div><h2 id="contact-h">لديك سؤال أو ملاحظة؟</h2><p>راسلنا بخصوص أي من تطبيقاتنا. صف ما فعلته وما حدث، وسنرد عليك.</p></div>
-        <a class="button" href="mailto:linah@duck.com">راسلنا <span dir="ltr">linah@duck.com</span></a>
-      </div>
     </section>
   </main>
   <footer class="dark">
@@ -177,7 +88,7 @@
         <p>تطبيقات متقنة لحياتك اليومية.</p>
         <p>© 2026 لينة</p>
       </div>
-      <nav aria-label="اللغة"><div><h2>اللغة</h2><ul><li><a href="index.html" lang="en" hreflang="en">English</a></li><li><a href="ar.html" lang="ar" hreflang="ar">العربية</a></li></ul></div>
+      <nav aria-label="لينة"><div><h2>لينة</h2><ul><li><a href="about/ar.html">عن لينة</a></li><li><a href="about/ar.html#contact">تواصل</a></li></ul></div><div><h2>اللغة</h2><ul><li><a href="index.html" lang="en" hreflang="en">English</a></li><li><a href="ar.html" lang="ar" hreflang="ar">العربية</a></li></ul></div>
       </nav>
     </div>
   </footer>
