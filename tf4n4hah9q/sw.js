@@ -1,5 +1,5 @@
 // Keeps a copy of the game on the device, so it opens without internet after the first visit.
-const NAME = 'sifr-6230d4ae86', FILES = ['./', 'three.module.min.js', 'tajawal-500.woff2', 'tajawal-700.woff2', 'tajawal-800.woff2'];
+const NAME = 'sifr-4d0c36d63d', FILES = ['./', 'three.module.min.js', 'tajawal-500.woff2', 'tajawal-700.woff2', 'tajawal-800.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('sifr-') && n !== NAME).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 const kept = r => caches.open(NAME).then(c => c.match(r, { ignoreSearch: true }));

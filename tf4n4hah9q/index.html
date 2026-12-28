@@ -43,8 +43,9 @@ html,body{height:100%;margin:0;background:#0b2a33;color:#fff3d9;font:500 17px/1.
 </main>
 <script>
 // If the 3D library or this browser's graphics can't start, say so instead of leaving a blank page.
-window.sifrFail = m => { const p = document.getElementById('wait'); if (p && !window.sifrReady) p.textContent = m; };
-addEventListener('error', () => sifrFail('The game could not start here. Reload the page, or try another browser.'), true);
+let why = '';
+window.sifrFail = (m, detail) => { const p = document.getElementById('wait'); if (!p || window.sifrReady || why) return; p.textContent = m; if (detail) { why = detail; const s = document.createElement('small'); s.style.cssText = 'opacity:.6;font-size:13px'; s.textContent = detail; p.after(s); } };
+addEventListener('error', e => sifrFail('The game could not start here. Reload the page, or try another browser.', e.message || 'A file did not load: ' + (e.target?.src || e.target?.href || '').split('/').pop()), true);
 setTimeout(() => sifrFail('Still loading. Check the connection, or reload the page.'), 20000);
 </script>
 <script type="module">
@@ -822,7 +823,7 @@ const tween = (d, fn = () => {}, e = io, wait = 0) => new Promise(r => tasks.pus
 const rest = d => tween(d);
 // ---------- state ----------
 let gl; try { gl = $('gl').getContext('webgl2', { antialias: true, alpha: false, powerPreference: 'high-performance', stencil: false }); } catch {}
-if (!gl) { window.sifrFail('This browser has no WebGL 2, which the 3D drawing needs. Try Chrome on your phone.'); throw new Error('no webgl2'); }
+if (!gl) { window.sifrFail('This browser has no WebGL 2, which the 3D drawing needs. Try Chrome on your phone.', 'WebGL 2 is off or missing'); throw new Error('no webgl2'); }
 const st = new Stage($('gl'), gl), knot = st.knot, ones = st.ones, sf = st.sifr, packs = st.bundles;
 let W = 390, H = 800, rackH = 120, view = 'home', G = null, zones = [], cap = null, floats = [], coach = null, tip = '', fps = 60, dirty = true, fade = 1, res = 1;
 let mapW = 1, tab = 0, ptab = 0, chosen = null, make = null, year = '', gateNo = false, adultTill = 0, note = '', sureTill = 0, sess = 0, after = null, labels = [], idle = 0, came = 'home';
