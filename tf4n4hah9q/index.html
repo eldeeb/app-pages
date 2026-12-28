@@ -780,9 +780,10 @@ const stillAsked = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // ---------- what is saved: settings, and one record per child. All of it stays in this browser. ----------
 const KEY = 'sifr-save-1';
-const SAVE = { v: 1, opt: { lang: /^ar/i.test(navigator.language || '') ? 'ar' : 'en', digits: '', sound: true, music: true, calm: false, still: false, meter: false, stop: 15 }, kids: [], cur: 0 };
+const SAVE = { v: 1, opt: { lang: /^ar/i.test(navigator.language || '') ? 'ar' : 'en', digits: '', sound: true, music: false, musicAsked: true, calm: false, still: false, meter: false, stop: 15 }, kids: [], cur: 0 };
 let kept = true, lastSaved = '';
-try { const old = JSON.parse(localStorage.getItem('sifr-preview') || 'null'); if (old) for (const k of ['lang', 'sound', 'meter']) if (k in old) SAVE.opt[k] = old[k]; const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s?.v === 1) { Object.assign(SAVE.opt, s.opt); SAVE.kids = (s.kids || []).slice(0, 4); SAVE.cur = min(s.cur || 0, max(0, SAVE.kids.length - 1)); } localStorage.setItem(KEY + '-test', '1'); localStorage.removeItem(KEY + '-test'); } catch { kept = false; }
+try { const old = JSON.parse(localStorage.getItem('sifr-preview') || 'null'); if (old) for (const k of ['lang', 'sound', 'meter']) if (k in old) SAVE.opt[k] = old[k]; const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s?.v === 1) { Object.assign(SAVE.opt, s.opt); if (!s.opt?.musicAsked) SAVE.opt.music = false;   // music was on by itself in the first version; now only when someone turns it on
+  SAVE.kids = (s.kids || []).slice(0, 4); SAVE.cur = min(s.cur || 0, max(0, SAVE.kids.length - 1)); } localStorage.setItem(KEY + '-test', '1'); localStorage.removeItem(KEY + '-test'); } catch { kept = false; }
 const opt = SAVE.opt;
 const save = () => { try { const s = JSON.stringify(SAVE); if (s !== lastSaved) { localStorage.setItem(KEY, s); lastSaved = s; } kept = true; } catch { kept = false; } };
 const newKid = (a, c) => ({ id: Date.now().toString(36) + floor(random() * 1e4), a, c, rounds: {}, rec: {}, sq: {}, gems: [], met: {}, time: {}, night: 0, avg: 5, carry: [], tips: {}, run: null, all: false });
