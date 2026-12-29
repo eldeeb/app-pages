@@ -131,16 +131,16 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .featured h3{font-size:clamp(2rem,3.5vw,2.6rem)}
 .featured .tagline{font-size:1.35rem}
 
-.theme-nidaa{--night:#0e2a22;--accent:#f2cf7a}
+.theme-nidaa{--night:#00516c;--accent:#ffe14d}
 .theme-sanad{--night:#0f2a2e;--accent:#9fe3d6}
-.theme-wafi{--night:#142f27;--accent:#c9f19b}
-.theme-salis{--night:#151f38;--accent:#a6e3ff}
+.theme-wafi{--night:#a00b2b;--accent:#ffd84a}
+.theme-salis{--night:#5f12ae;--accent:#8fe3ff}
 .theme-sirb{--night:#2a2414;--accent:#f5c86b}
-.theme-sari{--night:#082a31;--accent:#f4c668}
+.theme-sari{--night:#b34000;--accent:#ffe9a3}
 .theme-hudu{--night:#0b313a;--accent:#5ed394}
-.theme-jabr{--night:#0a3a44;--accent:#8fd0db}
+.theme-jabr{--night:#005f69;--accent:#ffd93b}
 .theme-wasm{--night:#0c3f3e;--accent:#5ee699}
-.theme-rawi{--night:#102a38;--accent:#f3c463}
+.theme-rawi{--night:#35109f;--accent:#ffa64d}
 .theme-rawi .phone img{height:100%;object-fit:cover;object-position:bottom}
 
 /* Values: one plain row */
