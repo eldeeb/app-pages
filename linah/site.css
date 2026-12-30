@@ -132,14 +132,14 @@ h1,h2,h3{font-family:var(--head-font);font-weight:800;line-height:1.15;margin:0;
 .featured .tagline{font-size:1.35rem}
 
 .theme-nidaa{--night:#1c2b3d;--accent:#ecd083}
-.theme-sanad{--night:#0f2a2e;--accent:#9fe3d6}
+.theme-sanad{--night:#1f362b;--accent:#ecd084}
 .theme-wafi{--night:#38222a;--accent:#f0ca7c}
 .theme-salis{--night:#2e2539;--accent:#a9d3e6}
 .theme-sirb{--night:#2a2414;--accent:#f5c86b}
 .theme-sari{--night:#33241c;--accent:#f2b27a}
-.theme-hudu{--night:#0b313a;--accent:#5ed394}
+.theme-hudu{--night:#21344c;--accent:#a6d3f3}
 .theme-jabr{--night:#1d3438;--accent:#ecd07a}
-.theme-wasm{--night:#0c3f3e;--accent:#5ee699}
+.theme-wasm{--night:#2d2f1e;--accent:#ecd873}
 .theme-rawi{--night:#25223a;--accent:#f0b67c}
 .theme-rawi .phone img{height:100%;object-fit:cover;object-position:bottom}
 
